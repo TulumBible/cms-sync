@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T20:31:11.737Z",
+  "syncedAt": "2026-12-01T20:57:13.036Z",
   "citySlug": "tulum",
   "faqs": [
     {
@@ -9833,6 +9833,138 @@
         "es": {
           "answer": "<p>Algunos venues siguen operando, mientras que otros reducen su programación o cierran temporalmente. Bagatelle y Bonbonniere cerraron en la temporada baja de 2026, así que las guías antiguas que los presentan como opciones todo el año ya no son fiables.</p>",
           "name": "¿La vida nocturna sigue abierta en temporada baja?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "where-is-ux-arena-located"
+      },
+      "convexId": "k577ms741k7xemapdpmmjaxxs98k962x",
+      "lastUpdated": "2026-12-01T20:46:58.047Z",
+      "locales": {
+        "en": {
+          "answer": "UX Arena is on Federal Highway 307 at Km 237, in the jungle between Tulum and Playa del Carmen, near Chemuyil. The entrance is directly on the highway on the Playa del Carmen side, about 5 km from the Tren Maya Tulum station and 28 km from Tulum International Airport.",
+          "name": "Where is UX Arena located?"
+        },
+        "es": {
+          "answer": "UX Arena se encuentra en la Carretera Federal 307, en el km 237, en la selva entre Tulum y Playa del Carmen, cerca de Chemuyil. La entrada está justo en la carretera, por el lado de Playa del Carmen, a unos 5 km de la estación del Tren Maya de Tulum y a 28 km del Aeropuerto Internacional de Tulum.",
+          "name": "¿Dónde se encuentra UX Arena?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "how-do-i-get-tickets-for-ux-arena"
+      },
+      "convexId": "k5718s6nwm2y6nmd8wqppv748n8k9qzn",
+      "lastUpdated": "2026-12-01T20:46:58.047Z",
+      "locales": {
+        "en": {
+          "answer": "Tickets for the opening Zamna Tulum season are sold by individual date or as a three-day Multipass, and VIP tables are available at each stage. You can book tickets and tables through the venue page on Tulum Bible.",
+          "name": "How do I get tickets for UX Arena?"
+        },
+        "es": {
+          "answer": "Las entradas para la temporada inaugural de Zamna Tulum se venden por fecha individual o como un Multipass de tres días, y hay mesas VIP disponibles en cada escenario. Puedes reservar entradas y mesas a través de la página del recinto en Tulum Bible.",
+          "name": "¿Cómo puedo conseguir entradas para la UX Arena?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "what-is-the-capacity-of-ux-arena"
+      },
+      "convexId": "k57bxfyf7gj92xvq168y0xrqjs8k8df5",
+      "lastUpdated": "2026-12-01T20:46:58.047Z",
+      "locales": {
+        "en": {
+          "answer": "The venue holds up to 40,000 people across a site of more than 1.2 million square metres. It is laid out as three separate stages connected by jungle walking paths around a central food court.",
+          "name": "What is the capacity of UX Arena?"
+        },
+        "es": {
+          "answer": "El recinto tiene capacidad para 40 000 personas y ocupa una superficie de más de 1,2 millones de metros cuadrados. Está organizado en tres escenarios independientes conectados por senderos que atraviesan la selva y rodean una zona de restauración central.",
+          "name": "¿Cuál es el aforo de UX Arena?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "what-are-the-three-stages-at-ux-arena"
+      },
+      "convexId": "k575kmm0mma8qs8k5a7trgyvs58k97z2",
+      "lastUpdated": "2026-12-01T20:46:58.047Z",
+      "locales": {
+        "en": {
+          "answer": "Arena Stage is the main stage, built for stadium-size concerts. Garden Stage sits in the jungle for daytime and sunset sessions and wellness events, and Island Stage stands beside one of the quarry lakes for smaller showcases and private events.",
+          "name": "What are the three stages at UX Arena?"
+        },
+        "es": {
+          "answer": "El Arena Stage es el escenario principal, construido para conciertos con aforo de estadio. El Garden Stage se encuentra en la selva y acoge sesiones diurnas y al atardecer, así como eventos de bienestar, mientras que el Island Stage se encuentra junto a uno de los lagos de la cantera y está destinado a actuaciones más pequeñas y eventos privados.",
+          "name": "¿Cuáles son las tres fases de UX Arena?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "is-there-parking-at-ux-arena"
+      },
+      "convexId": "k5753v695qnahfp4n8101grryd8k8beq",
+      "lastUpdated": "2026-12-01T20:46:58.047Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. The venue has 65,000 square metres of parking split into General, VIP and Tables lots, all linked to the Main Access. There is also a taxi bay working on agreed fixed fares and an ADO bus area.",
+          "name": "Is there parking at UX Arena?"
+        },
+        "es": {
+          "answer": "Sí. El recinto cuenta con 65 000 metros cuadrados de aparcamiento, divididos en zonas de aparcamiento general, VIP y para mesas, todas ellas conectadas con el acceso principal. También hay una zona de taxis que opera con tarifas fijas acordadas y una zona para autobuses de la ADO.",
+          "name": "¿Hay aparcamiento en el UX Arena?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "when-does-ux-arena-open"
+      },
+      "convexId": "k579sy8cj6ddh12aes405p1fc58k81hf",
+      "lastUpdated": "2026-12-01T20:46:58.047Z",
+      "locales": {
+        "en": {
+          "answer": "UX Arena opens on New Year's Eve, December 31, 2026, with Zamna Tulum's 10th anniversary season running six nights through January 10, 2027. Doors for the opening shows open at 10:00.",
+          "name": "When does UX Arena open?"
+        },
+        "es": {
+          "answer": "UX Arena abre sus puertas en Nochevieja, el 31 de diciembre de 2026, con la temporada del décimo aniversario de Zamna Tulum, que se prolongará durante seis noches hasta el 10 de enero de 2027. Las puertas para los espectáculos de inauguración se abrirán a las 10:00.",
+          "name": "¿A qué hora abre UX Arena?"
         }
       }
     }
