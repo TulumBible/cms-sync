@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T20:57:13.340Z",
+  "syncedAt": "2026-12-01T21:05:54.946Z",
   "citySlug": "tulum",
   "events": [
     {
@@ -4362,6 +4362,10 @@
         "buyLink": "https://tf.link/lr02bl3r",
         "categoryIds": [],
         "cta": "Tickets",
+        "discount": {
+          "code": "TULUMBIBLE",
+          "percent": 10
+        },
         "displayPrice": "USD $110",
         "endDate": "2027-01-02T23:59",
         "eventType": "Festival",
@@ -4551,10 +4555,6 @@
         "vipPrice": null
       },
       "convexId": "j5773mf6zq0hq4amfjv4hfe6n98j1q82",
-      "discount": {
-        "code": "TULUMBIBLE",
-        "percent": 10
-      },
       "lastUpdated": "2026-12-01T20:19:11.270Z",
       "locales": {
         "en": {
@@ -7178,6 +7178,10 @@
         "buyLink": "https://tf.link/pkuac8zk",
         "categoryIds": [],
         "cta": "Tickets",
+        "discount": {
+          "code": "TULUMBIBLE",
+          "percent": 10
+        },
         "displayPrice": "USD $144",
         "endDate": "2027-01-07T08:00",
         "eventType": "Festival",
@@ -7371,10 +7375,6 @@
         "vipPrice": null
       },
       "convexId": "j579txd9ghtsjaj7xn03a0vrqd8g92jv",
-      "discount": {
-        "code": "TULUMBIBLE",
-        "percent": 10
-      },
       "lastUpdated": "2026-12-01T20:19:19.780Z",
       "locales": {
         "en": {
@@ -8114,6 +8114,10 @@
         "buyLink": "https://tf.link/ti1enqwr",
         "categoryIds": [],
         "cta": "Tickets",
+        "discount": {
+          "code": "TULUMBIBLE",
+          "percent": 10
+        },
         "displayPrice": "USD $110",
         "endDate": "2026-12-31T23:59",
         "eventType": "NYE",
@@ -8335,10 +8339,6 @@
         "vipPrice": null
       },
       "convexId": "j575xmftqy93w7s1g67ah531858fg32w",
-      "discount": {
-        "code": "TULUMBIBLE",
-        "percent": 10
-      },
       "lastUpdated": "2026-12-01T20:19:07.040Z",
       "locales": {
         "en": {
@@ -8365,6 +8365,10 @@
         "buyLink": "https://tf.link/sfl6pi6f",
         "categoryIds": [],
         "cta": "Tickets",
+        "discount": {
+          "code": "TULUMBIBLE",
+          "percent": 10
+        },
         "displayPrice": "USD $144",
         "endDate": "2027-01-09T08:00",
         "eventType": "Festival",
@@ -8594,10 +8598,6 @@
         "vipPrice": null
       },
       "convexId": "j57bh4efvcnn24cp5t8a7qdwnn8fdrjf",
-      "discount": {
-        "code": "TULUMBIBLE",
-        "percent": 10
-      },
       "lastUpdated": "2026-12-01T20:19:24.688Z",
       "locales": {
         "en": {
@@ -11177,6 +11177,10 @@
         "buyLink": "https://tf.link/pe7oblea",
         "categoryIds": [],
         "cta": "Tickets",
+        "discount": {
+          "code": "TULUMBIBLE",
+          "percent": 10
+        },
         "displayPrice": "USD $110",
         "endDate": "2027-01-10T23:59",
         "eventType": "Festival",
@@ -11399,10 +11403,6 @@
         "vipPrice": null
       },
       "convexId": "j575fz035hxrajz1m34dace5dn8emsww",
-      "discount": {
-        "code": "TULUMBIBLE",
-        "percent": 10
-      },
       "lastUpdated": "2026-12-01T20:19:28.727Z",
       "locales": {
         "en": {
@@ -11544,6 +11544,10 @@
         "buyLink": "https://tf.link/8th6btmv",
         "categoryIds": [],
         "cta": "Tickets",
+        "discount": {
+          "code": "TULUMBIBLE",
+          "percent": 10
+        },
         "displayPrice": "USD $190",
         "endDate": "2027-01-05T08:00",
         "eventType": "Festival",
@@ -11747,10 +11751,6 @@
         "vipPrice": null
       },
       "convexId": "j57dwzanttrdb0pgs36kkh1y858e2zh3",
-      "discount": {
-        "code": "TULUMBIBLE",
-        "percent": 10
-      },
       "lastUpdated": "2026-12-01T20:19:14.929Z",
       "locales": {
         "en": {
