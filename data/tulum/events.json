@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T16:00:57.558Z",
+  "syncedAt": "2026-12-01T17:13:21.884Z",
   "citySlug": "tulum",
   "events": [
     {
@@ -3922,7 +3922,7 @@
         "buyLink": "https://tf.link/4yz7wowo",
         "categoryIds": [],
         "cta": "Tickets",
-        "displayPrice": "MXN $339",
+        "displayPrice": "Free",
         "endDate": "2026-12-06T23:59",
         "eventType": "BeachClub",
         "faqIds": [],
@@ -3949,42 +3949,43 @@
         "ticketTiers": [
           {
             "currency": "MXN",
-            "id": "DyR0tBa2xyYxBTFBB3nrJmrKypjMrv22Vz1bJXwlpv7S3wCsEaPC3dEBD+NWl7a5Ec6+vjhBULnWRVCw4lsHyg==",
-            "isTable": false,
-            "name": "Early Bird",
-            "price": 299,
-            "priceWithFees": 339,
-            "sortOrder": 1,
-            "status": "on_sale",
-            "symbol": "Mex$"
-          },
-          {
-            "currency": "MXN",
-            "id": "P9nT2PeQBCMn6mbmHKEwEKjjxeVyaSlqJDLEWq90uczkPe+uAhFHwXkkGjUeEvoI1q48rgNKBAmSvKk6k2RFIA==",
+            "id": "bf/TxiVwErqihE8+7ptqFCUGgZWroh19qBMX1G79y1nFJYDYd/a1iWn22DD2ZwKlcMh/BLbTcyqRoCeuIJZQ7Q==",
             "isTable": true,
             "maxGuests": 2,
             "minGuests": 1,
             "name": "Single Sunbed",
             "price": 1000,
             "priceWithFees": 1100,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "3tlrtyEjJUtYYDAjpuvGalvoFINsK7zMXxYzn0XpNJdpy70LqpfFN4h5pS2mj7/foQ0gJ9z+yUl7ubRD84jdDw==",
+            "isTable": false,
+            "name": "Free Before 1pm",
+            "price": 0,
+            "priceWithFees": 0,
+            "replacementText": "Free",
             "sortOrder": 2,
             "status": "on_sale",
             "symbol": "Mex$"
           },
           {
             "currency": "MXN",
-            "id": "FIOzbhzEVyOZsnV62WczkdUt4sJNYVwWJNeSC2Rb0/4Rd+EGsJd6dM7T/rq8AKhZRyD3HPCnm4WB31zWjLqRSA==",
+            "id": "AhlwC59ev4EaMTC6cmlk3LxYKsUND6zfO7uFnu534jU152/hKyHwqc7fLl8iQXwxgb0rLfqtk0rlVvPEtgtrcA==",
             "isTable": false,
-            "name": "First Release",
-            "price": 399,
-            "priceWithFees": 439,
+            "name": "Advanced Ticket",
+            "price": 199,
+            "priceWithFees": 239,
             "sortOrder": 3,
-            "status": "upcoming",
+            "status": "on_sale",
             "symbol": "Mex$"
           },
           {
             "currency": "MXN",
-            "id": "RuAeEu9SBTG8EHNPygHiDg/5IPWCv6eSvbSVrewQiEey3i+HmNKfbBzjW8+7IZja5C7YmW7GaKjWwqp3QZMZpg==",
+            "id": "M/Df4kxZiF+qmevsU/1uxUDQWDz5TUHMqvgvPLHpPGiTPI1hQqAH/8+vkdhuNi6oQj0raTjRsnb7H3kVSwtZ5A==",
             "isTable": true,
             "maxGuests": 4,
             "minGuests": 2,
@@ -3997,31 +3998,31 @@
           },
           {
             "currency": "MXN",
-            "id": "jXrmKP1Je424VNhXZNpPKGNnCMFW6s0oBrZzaVLQTOGKEQQ9QVXWfGu2Ido75L4cvmsXcx110+10bgoCn64aSg==",
-            "isTable": false,
-            "name": "Final Release",
-            "price": 499,
-            "priceWithFees": 548.9,
-            "sortOrder": 5,
-            "status": "upcoming",
-            "symbol": "Mex$"
-          },
-          {
-            "currency": "MXN",
-            "id": "NuoW7gmtmDzfONfXo9vkXsr2ESuXWX8mzpNl/KpfxzwPURXbPD2m0Y4E8arEDdRqwStV/xgqeUEv0nJ3yprupw==",
+            "id": "udzKt/R2DA9QCDfDVw+cGH2LPY/hyG8E8Z8HVnLJD9JIH+G4Ek561l+1jZy9fDOBBlPGKaIwyDMMTJhWfqWM9Q==",
             "isTable": true,
             "maxGuests": 5,
             "minGuests": 3,
             "name": "Lounge B (+VIP)",
             "price": 3000,
             "priceWithFees": 3300,
-            "sortOrder": 6,
+            "sortOrder": 5,
             "status": "on_sale",
             "symbol": "Mex$"
           },
           {
             "currency": "MXN",
-            "id": "TW5efuxMflrQoL4ShqDLc1Rd9HMn2JpME0xo2TZhUk17Kvdq7uO3dVdP+pcnrWBuWjszuNtqmZp1aciM8wGBbA==",
+            "id": "MYBgpZ1EfIa5vgnggjm+NiSN0bVGOGwlktiFtmzHI3Gf554wVdRxvQPBvTb4qtgmysE1D0zPZd25IdrIXdK8Hw==",
+            "isTable": false,
+            "name": "Door Price",
+            "price": 299,
+            "priceWithFees": 339,
+            "sortOrder": 6,
+            "status": "upcoming",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "NSWw7RtMg+0NO3vO1V/rpWzowiAo7BEMQeh/5duHZMjviuIYg2b19wEsg1LDL1uGTclaj/FhrlpSYFm2fWwZ2A==",
             "isTable": true,
             "maxGuests": 8,
             "minGuests": 6,
@@ -4034,7 +4035,7 @@
           },
           {
             "currency": "MXN",
-            "id": "t++IPVWs29ABOs8HNb6FuBQATruR9SDWb6gkDvCgFUbYqmomVvSEBW7qzavHEhDo31upKXLMkPSaZ8il1vqIGg==",
+            "id": "YQC7yKBLxIcWpjeAUyqgdJJJB5M1ZXXxEu7h2CMukzz6js3viaMjkaeNWSS6/aCCG54t1oUKdAsR0nVBUOSoXw==",
             "isTable": true,
             "maxGuests": 8,
             "minGuests": 6,
@@ -4047,7 +4048,7 @@
           },
           {
             "currency": "MXN",
-            "id": "mFZWR35YTwtvOVMmeELRxoIxVG2ZykgXVXQV4sqNTvIoEVSNmONP1NsO4JnGCExp5WWR+WSX7OyWR1pXCugF0Q==",
+            "id": "cyJLcRBVeDp934M/2tCMvr46HH3f9j1zeDTAcGabTXMyE0rWyhQP9vboRJDI07bswuNaJW0OejAScg6HBzyZKQ==",
             "isTable": true,
             "maxGuests": 8,
             "minGuests": 6,
