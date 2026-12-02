@@ -1,7 +1,119 @@
 {
-  "syncedAt": "2026-12-02T00:21:32.230Z",
+  "syncedAt": "2026-12-02T00:26:08.384Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://www.eventbrite.ca/e/amarosa-a-seductive-affair-with-the-dancefloor-tulum-tickets-2005672295828",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "Free",
+        "endDate": "2027-01-08T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "AMAROSA flyer: a seductive affair with the dance floor, 12 DJs, Fri Jan 8, 9 PM to 3 AM at El Barrio, Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/f6c57a8f-09c4-4728-710f-0b487b259300/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "AMATISTA(441)",
+          "ANITA BONITA",
+          "BESHA",
+          "CINNEDI",
+          "DALL EA",
+          "FATIOPATRA",
+          "GLASSY",
+          "HANAN",
+          "INI",
+          "MADY MINTON",
+          "NAYARA",
+          "SUMANI"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h6m1 0h2m3 0h1m1 0h3m3 0h1m3 0h2m2 0h2m2 0h1m1 0h7M0 1.5h1m5 0h1m2 0h2m4 0h3m1 0h2m1 0h3m1 0h2m1 0h2m1 0h2m1 0h6m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h4m4 0h1m2 0h4m3 0h2m4 0h1m1 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h3m1 0h4m2 0h9m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h2m1 0h2m1 0h1m1 0h5m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m4 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h1m2 0h4m1 0h2m2 0h1m3 0h3m2 0h1m1 0h1m1 0h2m1 0h1m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h5m1 0h1m2 0h6m3 0h3m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1M0 8.5h2m1 0h2m1 0h1m4 0h3m3 0h2m1 0h1m1 0h5m2 0h2m1 0h1m1 0h2m4 0h1m1 0h1m5 0h1M1 9.5h1m1 0h1m3 0h10m2 0h2m1 0h5m1 0h1m2 0h3m2 0h2m3 0h1m2 0h1m1 0h3M2 10.5h1m2 0h2m5 0h1m1 0h2m1 0h4m3 0h2m1 0h2m7 0h4m3 0h3M4 11.5h2m1 0h1m1 0h1m2 0h2m1 0h2m1 0h6m3 0h1m2 0h3m1 0h1m2 0h1m1 0h2m1 0h1m1 0h3m1 0h1M1 12.5h2m3 0h1m1 0h14m2 0h1m1 0h1m1 0h2m2 0h1m3 0h1m1 0h1m3 0h1m1 0h1m3 0h1M0 13.5h2m2 0h2m1 0h2m1 0h2m2 0h5m4 0h2m2 0h1m1 0h2m2 0h1m1 0h5m1 0h3m3 0h1M1 14.5h1m3 0h3m1 0h2m1 0h2m1 0h1m1 0h1m1 0h2m1 0h2m7 0h1m1 0h1m2 0h3m1 0h2m2 0h1m1 0h3M0 15.5h2m2 0h1m3 0h5m1 0h2m2 0h2m5 0h3m1 0h4m2 0h1m1 0h2m2 0h4m3 0h1M2 16.5h1m2 0h2m1 0h2m4 0h1m1 0h1m1 0h1m4 0h1m2 0h3m1 0h1m4 0h1m1 0h2m3 0h1m3 0h1m1 0h1M1 17.5h2m4 0h1m5 0h4m4 0h1m2 0h2m1 0h2m1 0h1m5 0h3m4 0h1m2 0h1m1 0h1M1 18.5h3m2 0h1m1 0h4m4 0h1m2 0h1m1 0h1m1 0h1m1 0h1m6 0h1m1 0h1m1 0h1m1 0h1m1 0h3M2 19.5h4m3 0h2m1 0h2m1 0h1m3 0h3m4 0h1m1 0h4m9 0h3m3 0h2M0 20.5h3m1 0h5m2 0h1m2 0h1m1 0h2m3 0h1m2 0h1m2 0h4m3 0h6m3 0h1m3 0h1M0 21.5h5m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h5m5 0h3m1 0h10m1 0h3M1 22.5h2m1 0h6m3 0h2m3 0h10m1 0h1m1 0h4m4 0h6m3 0h1M0 23.5h1m1 0h1m1 0h1m3 0h1m2 0h1m4 0h1m1 0h1m3 0h1m3 0h3m2 0h1m1 0h2m1 0h1m2 0h2m3 0h5M2 24.5h1m1 0h1m1 0h1m1 0h2m2 0h1m2 0h1m2 0h1m2 0h2m1 0h1m1 0h2m2 0h2m2 0h1m3 0h3m1 0h1m1 0h1m3 0h1M2 25.5h1m1 0h1m3 0h1m2 0h1m1 0h3m4 0h1m1 0h1m3 0h2m4 0h1m1 0h4m2 0h1m3 0h1m1 0h2M3 26.5h6m2 0h3m4 0h1m1 0h7m1 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h6m1 0h1M1 27.5h1m1 0h2m6 0h4m2 0h3m2 0h4m1 0h1m1 0h1m1 0h1m1 0h1m4 0h1m1 0h1m2 0h2m1 0h1m1 0h1M4 28.5h4m1 0h1m4 0h2m1 0h2m1 0h1m2 0h2m5 0h3m3 0h2m2 0h1m1 0h1m1 0h4M1 29.5h1m2 0h2m1 0h7m1 0h1m2 0h3m2 0h1m3 0h2m1 0h1m2 0h2m1 0h2m4 0h1m1 0h2M0 30.5h2m4 0h3m1 0h4m1 0h1m3 0h1m4 0h4m1 0h1m2 0h2m1 0h3m6 0h1m1 0h1m1 0h1M0 31.5h1m1 0h4m2 0h2m3 0h6m2 0h1m1 0h1m1 0h1m2 0h2m2 0h1m1 0h1m3 0h3m1 0h2m1 0h2m1 0h1M1 32.5h1m1 0h1m2 0h10m2 0h3m4 0h1m1 0h1m1 0h4m1 0h1m4 0h4m1 0h3M1 33.5h1m1 0h2m3 0h1m5 0h3m2 0h10m2 0h3m1 0h11m2 0h1M0 34.5h3m3 0h3m3 0h2m2 0h1m2 0h1m1 0h5m3 0h4m2 0h3m1 0h2m1 0h2m2 0h3M0 35.5h2m2 0h1m3 0h1m2 0h1m2 0h1m1 0h2m1 0h2m1 0h2m1 0h1m3 0h2m1 0h1m1 0h2m3 0h3m1 0h1m2 0h1m1 0h1M0 36.5h5m1 0h2m1 0h1m2 0h1m3 0h1m3 0h2m6 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h2M3 37.5h1m6 0h1m1 0h3m3 0h3m1 0h3m1 0h2m1 0h2m1 0h1m2 0h1m1 0h2m1 0h3m2 0h2M1 38.5h1m3 0h4m2 0h2m1 0h1m1 0h2m5 0h2m2 0h2m4 0h1m1 0h1m1 0h2m1 0h3m3 0h3M1 39.5h3m4 0h2m2 0h3m1 0h3m1 0h1m1 0h4m2 0h3m1 0h1m1 0h4m1 0h1m1 0h1m1 0h2m2 0h2M0 40.5h3m3 0h5m1 0h2m1 0h2m1 0h1m2 0h8m1 0h1m4 0h1m1 0h8m1 0h2M8 41.5h2m1 0h2m2 0h2m2 0h1m2 0h1m3 0h4m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m3 0h2m2 0h1M0 42.5h7m2 0h1m2 0h3m1 0h5m1 0h1m1 0h1m1 0h3m2 0h2m3 0h1m2 0h2m1 0h1m1 0h1m2 0h2M0 43.5h1m5 0h1m2 0h2m3 0h1m1 0h3m3 0h1m3 0h1m1 0h4m1 0h2m4 0h2m3 0h2M0 44.5h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h2m1 0h2m1 0h6m1 0h1m5 0h1m1 0h1m1 0h7M0 45.5h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h3m1 0h3m1 0h2m2 0h2m2 0h3m1 0h6m1 0h2m1 0h1m1 0h1m1 0h2M0 46.5h1m1 0h3m1 0h1m4 0h1m1 0h1m1 0h2m1 0h1m5 0h3m2 0h1m2 0h1m1 0h1m1 0h1m2 0h3m1 0h2m3 0h1M0 47.5h1m5 0h1m1 0h3m3 0h2m1 0h4m2 0h2m1 0h1m1 0h1m1 0h1m2 0h1m2 0h2m1 0h2m1 0h4m1 0h2M0 48.5h7m1 0h1m3 0h1m1 0h2m2 0h2m2 0h1m1 0h1m5 0h1m3 0h2m2 0h1m5 0h1m1 0h1m1 0h1<!--vb:49-->",
+        "startDate": "2027-01-08",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_F3SUB5",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "CAD",
+            "id": "manual-amarosa27-free",
+            "isTable": false,
+            "name": "Free before 10 PM",
+            "price": 0,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "CAD",
+            "id": "manual-amarosa27-ga",
+            "isTable": false,
+            "name": "General Admission",
+            "price": 19.99,
+            "priceWithFees": 22.86,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "CAD",
+            "id": "manual-amarosa27-ga-final",
+            "isTable": false,
+            "name": "General Admission · Final Wave",
+            "price": 37.97,
+            "priceWithFees": 42.09,
+            "sortOrder": 2,
+            "status": "upcoming"
+          },
+          {
+            "currency": "CAD",
+            "id": "manual-amarosa27-rooftop-nest",
+            "isTable": true,
+            "maxGuests": 6,
+            "name": "Rooftop Nest Table (1 bottle, 6 passes)",
+            "price": 399.99,
+            "priceWithFees": 429.21,
+            "sortOrder": 3,
+            "status": "on_sale"
+          }
+        ],
+        "time": "21:00 - 03:00",
+        "url": null,
+        "venueName": "El Barrio",
+        "venueSlug": "el-barrio",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57491ep195fm0bp6y3mrhtc1h8k8we5",
+      "lastUpdated": "2026-12-02T00:25:40.588Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Twelve Women, Two Rooms, One Dance Floor</h2>\n<p>AMAROSA is billed as a seductive affair with the dance floor, and it runs across two spaces at El Barrio: the Rooftop Nest and the Cocktail Lounge. Twelve DJs, all women, play back to back from 9 PM to 3 AM. The sound stays in the house family all night, moving through tech house, afro house, disco house and into indie dance. Expect it bouncy, groovy and vocal-driven. You can move between the two rooms as the night builds, and entry is free before 10 PM.</p>\n<p>The venue it takes over is downtown rather than beachfront. El Barrio sits on Avenida Tulum in Tulum Centro, a craft beer garden and vinyl listening lounge with a rooftop pool deck above the taproom. The whole place is built around Chicago house roots, which makes it a fitting home for a night that runs house in all its forms.</p>\n<h3>The Full Lineup</h3>\n<p>The twelve DJs billed are Amatista (441), Anita Bonita, Besha, Cinnedi, Dall Ea, Fatiopatra, Glassy, Hanan, Ini, Mady Minton, Nayara and Sumani. They spread across the Rooftop Nest and the Cocktail Lounge over the six hours. Sumani has played El Barrio before, part of the album nights the venue has hosted on its rooftop. Across the group the style covers house, tech house, afro house, disco house and indie dance, so the floor shifts in texture as DJs hand over through the night.</p>\n<h3>Free Before Ten, Then General Admission</h3>\n<p>Entry is free before 10 PM, so arriving early is the cheapest way in and the simplest way to see the first sets. After that, General Admission starts at CAD $19.99 plus a CAD $2.87 fee, and that covers entry to both the rooftop and the lounge. A final wave of General Admission is priced at CAD $37.97 plus a CAD $4.12 fee and is not on sale yet, so the lower tier is the one to take while it lasts. Prices are set in Canadian dollars. For a group, the Rooftop Nest table runs CAD $399.99 plus a CAD $29.22 fee and comes with one bottle and six all-night passes. Tables and tickets are sold through the button on this page. Capacity is limited and there are no refunds.</p>\n<h3>The Room You're Dancing In</h3>\n<p>El Barrio is a Chicago-inspired craft beer garden and listening lounge, with plaques on the walls naming the original Chicago DJs who started house music. The ground-floor taproom pours local Quintana Roo craft beer and hard seltzers from Mundo Maya Brewing Company, and above it sits the rooftop pool deck and palapa bar. The kitchen leans Chicago too, built around deep-dish artisan pizza, with pasta, tacos and starters like parm truffle fries and prosciutto-wrapped grilled shrimp. It is an audio-focused, downtown alternative to the hotel zone beach clubs, and that identity carries into this night.</p>\n<h3>Doors, Dress and Who It's For</h3>\n<p>The night runs from 9 PM to 3 AM on Friday, January 8. Come before 10 PM and you walk in free. The event is 19 and over. The dress code is loose but intentional: come as you are, with intention, and confident. If you want a guaranteed spot upstairs on a busy night, the Rooftop Nest table is worth securing ahead. Otherwise, arrive early, take the free window, and buy your ticket or table through the button on this page before the lower General Admission wave closes.</p>",
+          "description": "AMAROSA brings twelve women DJs across El Barrio's rooftop and lounge, running house, tech, afro and disco house into indie dance from 9 PM to 3 AM.",
+          "hubBlurb": "<p><strong>AMAROSA brings twelve women DJs to El Barrio Tulum on January 8.</strong> Twelve women DJs play across El Barrio's Rooftop Nest and Cocktail Lounge, running house, tech house, afro house, disco house and indie dance over six hours. Entry is free before 10 PM, with General Admission covering both rooms and a Rooftop Nest table for groups.</p><p><strong>Date:</strong> Friday, January 8, 2027, from 9:00 PM<br><strong>Lineup:</strong> AMATISTA(441), ANITA BONITA, BESHA, CINNEDI, DALL EA, FATIOPATRA, GLASSY, HANAN, INI, MADY MINTON, NAYARA, SUMANI<br><strong>Tickets:</strong> From CAD $19.99 · General Admission · Final Wave CAD $37.97<br><strong>Tables:</strong> From CAD $399.99<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Amarosa at El Barrio Tulum",
+          "slug": "amarosa-el-barrio-tulum-2027",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Doce mujeres, dos salas, una pista de baile</h2>\n<p>AMAROSA se presenta como una velada seductora en la pista de baile y se celebra en dos espacios de El Barrio: el Rooftop Nest y el Cocktail Lounge. Doce DJ, todas mujeres, pinchan sin descanso desde las 21:00 hasta las 03:00. El sonido se mantiene dentro de la familia house toda la noche, pasando por el tech house, el afro house, el disco house y llegando hasta el indie dance. Prepárate para un ambiente animado, con mucho groove y marcado por las voces. Puedes moverte entre las dos salas a medida que avanza la noche, y la entrada es gratuita antes de las 22:00.</p>\n<p>El local que acoge el evento se encuentra en el centro de la ciudad, en lugar de frente a la playa. El Barrio está situado en la Avenida Tulum, en Tulum Centro; se trata de una cervecería artesanal al aire libre y un salón para escuchar vinilos con una terraza con piscina rooftop situada sobre la sala de degustación. Todo el local está inspirado en las raíces del house de Chicago, lo que lo convierte en el escenario perfecto para una noche dedicada al house en todas sus formas.</p>\n<h3>El cartel completo</h3>\n<p>Los doce DJ anunciados son Amatista (441), Anita Bonita, Besha, Cinnedi, Dall Ea, Fatiopatra, Glassy, Hanan, Ini, Mady Minton, Nayara y Sumani. Se repartirán entre el Rooftop</span> Nest y el Cocktail Lounge a lo largo de las seis horas. Sumani ya ha pinchado antes en El Barrio, en el marco de las noches dedicadas a álbumes que el local ha organizado en su rooftop. En conjunto, el estilo abarca el house, el tech house, el afro house, el disco house y el indie dance, por lo que la pista va cambiando de ambiente a medida que los DJ se van turnando a lo largo de la noche.</p>\n<h3>Entrada gratuita antes de las diez; después, entrada general</h3>\n<p>La entrada es gratuita antes de las 22:00, por lo que llegar temprano es la forma más económica de entrar y la más sencilla de ver las primeras sesiones. A partir de esa hora, la entrada general cuesta 19,99 CAD más 2,87 CAD de gastos de gestión, y da acceso tanto a la zona rooftop como al salón. La última tanda de entradas generales tiene un precio de 37,97 CAD más 4,12 CAD de gastos de gestión y aún no está a la venta, así que conviene aprovechar la tarifa más baja mientras dure. Los precios están fijados en dólares canadienses. Para un grupo, la mesa Rooftop de Nest cuesta 399,99 CAD más una tasa de 29,22 CAD e incluye una botella y seis pases para toda la noche. Las mesas y las entradas se venden a través del botón de esta página. El aforo es limitado y no se admiten devoluciones.</p>\n<h3>La sala en la que bailarás</h3>\n<p>El Barrio es una cervecería al aire libre y un salón musical de inspiración chicaguense, con placas en las paredes que rinden homenaje a los DJ originales de Chicago que dieron origen a la música house. La taberna de la planta baja sirve cerveza artesanal local de Quintana Roo y refrescos con alcohol de Mundo Maya Brewing Company, y encima de ella se encuentra la terraza con piscina rooftop y el bar bajo la palapa. La cocina también se inspira en Chicago, con la pizza artesanal de masa gruesa como protagonista, junto con pasta, tacos y entrantes como las patatas fritas con parmesano y trufa o las gambas a la plancha envueltas en prosciutto. Se trata de una alternativa en el centro de la ciudad, centrada en la música, a los locales de la zona hotelera <span class=\"notranslate\">beach clubs, y esa identidad se traslada a esta noche.</p>\n<h3>Entrada, código de vestimenta y a quién va dirigido</h3>\n<p>La noche se celebra de 21:00 a 03:00 el viernes 8 de enero. Si llegas antes de las 22:00, la entrada es gratuita. El evento es para mayores de 19 años. El código de vestimenta es informal pero con estilo: ven tal y como eres, con estilo y confianza. Si quieres asegurarte una plaza arriba en una noche concurrida, vale la pena reservar con antelación la mesa Rooftop de Nest. Si no, llega temprano, aprovecha la entrada gratuita y compra tu entrada o reserva tu mesa a través del botón de esta página antes de que se cierre la venta de entradas generales para la planta baja.</p>",
+          "description": "AMAROSA reúne a doce DJ femeninas en el rooftop y el salón de El Barrio, donde pinchan house, tech, afro y disco house con toques de indie dance desde las 21:00 hasta las 03:00.",
+          "hubBlurb": "<p><strong>AMAROSA trae a doce DJ femeninas a El Barrio Tulum el 8 de enero.</strong> Las doce DJ actuarán en el Rooftop Nest y en el Cocktail Lounge de El Barrio, pinchando house, tech house, afro house, disco house e indie dance durante seis horas. La entrada es gratuita antes de las 22:00 h; la entrada general da acceso a ambas salas y a una mesa en el Rooftop Nest para grupos.</p><p><strong>Fecha:</strong> viernes, 8 de enero de 2027, a partir de las 21:00 h<br><strong>Cartel:</strong> AMATISTA(441), ANITA BONITA, BESHA, CINNEDI, DALL EA, FATIOPATRA, GLASSY, HANAN, INI, MADY MINTON, NAYARA, SUMANI<br><strong>Entradas:</strong> desde 19,99 CAD · Entrada general · Última tanda: 37,97 CAD<br><strong>Mesas:</strong> desde 399,99 CAD<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Amarosa at El Barrio Tulum",
+          "slug": "amarosa-el-barrio-tulum-2027",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
