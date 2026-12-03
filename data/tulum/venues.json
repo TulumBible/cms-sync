@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T20:39:04.000Z",
+  "syncedAt": "2026-12-03T22:32:17.727Z",
   "citySlug": "tulum",
   "venues": [
     {
@@ -1789,9 +1789,9 @@
           {
             "capacity": null,
             "consumption": "1,500 MXN",
-            "key": "mia-vip-regular",
-            "note": "Nov 4 – Dec 24 and Jan 11 – Apr 30. Full price back as food and drink credit.",
-            "noteEs": "4 nov – 24 dic y 11 ene – 30 abr. El precio completo es crédito en comida y bebida.",
+            "key": "mia-vip",
+            "note": "Dec 25 – Jan 10: 3,000 MXN, 2,700 MXN consumable",
+            "noteEs": "25 dic – 10 ene: 3,000 MXN, 2,700 MXN consumibles",
             "price": "1,500 MXN",
             "title": "VIP",
             "titleEs": "VIP"
@@ -1799,9 +1799,9 @@
           {
             "capacity": null,
             "consumption": "1,000 MXN",
-            "key": "mia-sunbed-regular",
-            "note": "Nov 4 – Dec 24 and Jan 11 – Apr 30. Full price back as food and drink credit.",
-            "noteEs": "4 nov – 24 dic y 11 ene – 30 abr. El precio completo es crédito en comida y bebida.",
+            "key": "mia-sunbed",
+            "note": "Dec 25 – Jan 10: 2,500 MXN, 2,200 MXN consumable",
+            "noteEs": "25 dic – 10 ene: 2,500 MXN, 2,200 MXN consumibles",
             "price": "1,000 MXN",
             "title": "Sunbed",
             "titleEs": "Camastro"
@@ -1809,9 +1809,9 @@
           {
             "capacity": null,
             "consumption": "800 MXN",
-            "key": "mia-balinesa-regular",
-            "note": "Nov 4 – Dec 24 and Jan 11 – Apr 30. Full price back as food and drink credit.",
-            "noteEs": "4 nov – 24 dic y 11 ene – 30 abr. El precio completo es crédito en comida y bebida.",
+            "key": "mia-balinesa",
+            "note": "Dec 25 – Jan 10: 2,000 MXN, 1,700 MXN consumable",
+            "noteEs": "25 dic – 10 ene: 2,000 MXN, 1,700 MXN consumibles",
             "price": "800 MXN",
             "title": "Balinese bed",
             "titleEs": "Cama balinesa"
@@ -1819,9 +1819,9 @@
           {
             "capacity": null,
             "consumption": "500 MXN",
-            "key": "mia-bed-regular",
-            "note": "Nov 4 – Dec 24 and Jan 11 – Apr 30. Full price back as food and drink credit.",
-            "noteEs": "4 nov – 24 dic y 11 ene – 30 abr. El precio completo es crédito en comida y bebida.",
+            "key": "mia-bed",
+            "note": "Dec 25 – Jan 10: 1,300 MXN, 1,000 MXN consumable",
+            "noteEs": "25 dic – 10 ene: 1,300 MXN, 1,000 MXN consumibles",
             "price": "500 MXN",
             "title": "Bed",
             "titleEs": "Cama"
@@ -1829,62 +1829,12 @@
           {
             "capacity": null,
             "consumption": "500 MXN",
-            "key": "mia-lounge-regular",
-            "note": "Nov 4 – Dec 24 and Jan 11 – Apr 30. Full price back as food and drink credit.",
-            "noteEs": "4 nov – 24 dic y 11 ene – 30 abr. El precio completo es crédito en comida y bebida.",
+            "key": "mia-lounge",
+            "note": "Dec 25 – Jan 10: 1,300 MXN, 1,000 MXN consumable",
+            "noteEs": "25 dic – 10 ene: 1,300 MXN, 1,000 MXN consumibles",
             "price": "500 MXN",
             "title": "Lounge",
             "titleEs": "Lounge"
-          },
-          {
-            "capacity": null,
-            "consumption": "2,700 MXN",
-            "key": "mia-vip-holidays",
-            "note": "Holiday season, Dec 25 – Jan 10.",
-            "noteEs": "Temporada navideña, 25 dic – 10 ene.",
-            "price": "3,000 MXN",
-            "title": "VIP (holidays)",
-            "titleEs": "VIP (temporada navideña)"
-          },
-          {
-            "capacity": null,
-            "consumption": "2,200 MXN",
-            "key": "mia-sunbed-holidays",
-            "note": "Holiday season, Dec 25 – Jan 10.",
-            "noteEs": "Temporada navideña, 25 dic – 10 ene.",
-            "price": "2,500 MXN",
-            "title": "Sunbed (holidays)",
-            "titleEs": "Camastro (temporada navideña)"
-          },
-          {
-            "capacity": null,
-            "consumption": "1,700 MXN",
-            "key": "mia-balinesa-holidays",
-            "note": "Holiday season, Dec 25 – Jan 10.",
-            "noteEs": "Temporada navideña, 25 dic – 10 ene.",
-            "price": "2,000 MXN",
-            "title": "Balinese bed (holidays)",
-            "titleEs": "Cama balinesa (temporada navideña)"
-          },
-          {
-            "capacity": null,
-            "consumption": "1,000 MXN",
-            "key": "mia-bed-holidays",
-            "note": "Holiday season, Dec 25 – Jan 10.",
-            "noteEs": "Temporada navideña, 25 dic – 10 ene.",
-            "price": "1,300 MXN",
-            "title": "Bed (holidays)",
-            "titleEs": "Cama (temporada navideña)"
-          },
-          {
-            "capacity": null,
-            "consumption": "1,000 MXN",
-            "key": "mia-lounge-holidays",
-            "note": "Holiday season, Dec 25 – Jan 10.",
-            "noteEs": "Temporada navideña, 25 dic – 10 ene.",
-            "price": "1,300 MXN",
-            "title": "Lounge (holidays)",
-            "titleEs": "Lounge (temporada navideña)"
           }
         ],
         "drinkMenuUrl": "",
@@ -1930,14 +1880,14 @@
         "openingHoursHtml": "<p>11:00 - 19:00</p><p>11:00 - 19:00</p><p>11:00 - 19:00</p><p>11:00 - 19:00</p><p>11:00 - 19:00</p><p>11:00 - 19:00</p><p>11:00 - 19:00</p>",
         "priority": 5,
         "promotion": "normal",
-        "publishedAt": "2026-11-16T00:01:22.520Z",
+        "publishedAt": "2026-12-03T20:38:49.864Z",
         "reelUrl": "",
         "reviewIds": [],
         "tableLayoutImage": null,
         "tags": []
       },
       "convexId": "jh71wfpc46ysmqy16eme40ke857qzqg4",
-      "lastUpdated": "2026-12-03T20:38:49.864Z",
+      "lastUpdated": "2026-12-03T22:32:01.174Z",
       "locales": {
         "en": {
           "address": "Hotel Selina los Lirios, Carr. Tulum-Boca Paila KM 7.5-Interior, Tulum Beach, Punta Piedra, 77780 Tulum, Q.R.",
