@@ -1,7 +1,141 @@
 {
-  "syncedAt": "2026-12-04T04:00:48.685Z",
+  "syncedAt": "2026-12-04T04:03:19.055Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/hecphjms",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "USD $17",
+        "endDate": "2026-12-28T23:59",
+        "eventType": null,
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b91540bd-fdf5-4c52-19c9-d1c864a84d00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "EDUARDO CASTILLO",
+          "OSO",
+          "LORENA BELLAVIA"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": "2026-12-04T04:02:56.522Z",
+        "qrCode": "M0 0.5h7m1 0h1m2 0h2m1 0h1m3 0h1m2 0h2m2 0h1m4 0h7M0 1.5h1m5 0h1m2 0h2m2 0h2m4 0h2m1 0h1m3 0h1m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m1 0h3m1 0h1m2 0h4m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m5 0h2m2 0h1m4 0h1m2 0h2m4 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h1m6 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h1m1 0h2m6 0h1m1 0h2m1 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h2m1 0h4m2 0h1m2 0h1m2 0h1m1 0h2M0 8.5h2m1 0h2m1 0h1m2 0h3m2 0h1m2 0h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m5 0h1M1 9.5h1m2 0h1m7 0h3m3 0h2m3 0h1m2 0h2m3 0h2m2 0h1M1 10.5h2m2 0h4m1 0h2m3 0h2m1 0h1m1 0h4m3 0h10M2 11.5h1m1 0h1m2 0h1m1 0h4m4 0h1m1 0h2m5 0h3m2 0h1m2 0h1M0 12.5h1m2 0h2m1 0h1m1 0h5m3 0h1m2 0h2m5 0h2m2 0h2m1 0h1m1 0h2M1 13.5h1m2 0h2m4 0h1m2 0h4m1 0h1m1 0h2m5 0h3m2 0h4M2 14.5h1m1 0h4m1 0h1m1 0h5m2 0h4m3 0h3m2 0h2m3 0h2M2 15.5h1m2 0h1m4 0h2m15 0h1m2 0h1m3 0h1m1 0h1M1 16.5h2m1 0h7m3 0h3m3 0h1m3 0h2m2 0h1m1 0h1m2 0h4M0 17.5h1m2 0h1m1 0h1m1 0h1m2 0h4m1 0h1m2 0h4m4 0h1m2 0h1m1 0h1m1 0h1M2 18.5h2m2 0h1m2 0h1m1 0h1m3 0h3m1 0h1m1 0h1m1 0h5m1 0h1m6 0h1M0 19.5h2m2 0h1m5 0h1m1 0h1m1 0h1m1 0h1m5 0h1m2 0h1m2 0h1m1 0h1m2 0h1m2 0h1M0 20.5h1m1 0h2m1 0h2m1 0h1m3 0h3m1 0h2m1 0h1m6 0h1m1 0h5m2 0h2M1 21.5h4m9 0h2m3 0h1m2 0h2m3 0h1m4 0h4M0 22.5h2m1 0h4m2 0h1m2 0h1m1 0h5m2 0h3m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1M0 23.5h1m3 0h2m1 0h3m4 0h1m2 0h2m4 0h1m5 0h1m2 0h5M0 24.5h3m3 0h2m5 0h3m3 0h2m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1M0 25.5h1m1 0h4m1 0h2m1 0h1m1 0h1m2 0h2m1 0h1m3 0h2m3 0h2m3 0h2m1 0h1M0 26.5h3m2 0h3m2 0h1m3 0h3m1 0h2m4 0h1m1 0h2m1 0h1m1 0h3m1 0h2M0 27.5h1m1 0h3m2 0h2m3 0h3m5 0h1m1 0h2m5 0h3m2 0h1m1 0h1M0 28.5h1m2 0h6m1 0h3m2 0h2m5 0h4m1 0h9M8 29.5h4m3 0h1m2 0h3m1 0h1m1 0h1m2 0h2m3 0h2m1 0h1M0 30.5h7m2 0h2m1 0h4m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h1M0 31.5h1m5 0h1m2 0h3m1 0h1m2 0h1m5 0h1m2 0h1m1 0h2m3 0h2M0 32.5h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m2 0h1m3 0h1m1 0h8M0 33.5h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h2m1 0h1m2 0h3m1 0h3m1 0h2m2 0h1m1 0h2M0 34.5h1m1 0h3m1 0h1m4 0h1m1 0h1m1 0h1m4 0h1m1 0h4m2 0h1m2 0h3m2 0h1M0 35.5h1m5 0h1m1 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m1 0h3m1 0h4M0 36.5h7m1 0h2m1 0h3m2 0h1m2 0h1m3 0h2m2 0h2m2 0h1m1 0h1m2 0h1<!--vb:37-->",
+        "startDate": "2026-12-28",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_2FM4F3",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "USD",
+            "id": "A06ZtJn/5buAPuuhB3ZLT8t8bGo5qxZbQQKEX2VUs6I0S/kiI5d3Iy4HvUaxBEW24ow+mteqbGC0bNd3ADT6zQ==",
+            "isTable": false,
+            "name": "PRIX FIXE DINNER & PARTY",
+            "price": 77,
+            "priceWithFees": 77,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "US$"
+          },
+          {
+            "currency": "USD",
+            "id": "vnKyn+nkp1pY5dqRkJcyetVr1sKQ7FL4c+WJ0ZZwfAgumLuSu88X3E0LwuOgWpSAeEunPG9+qw0foKiKjnJYhw==",
+            "isTable": true,
+            "maxGuests": 7,
+            "minGuests": 1,
+            "name": "Backstage Table 10 Pax",
+            "price": 2200,
+            "priceWithFees": 2200,
+            "sortOrder": 2,
+            "status": "on_sale",
+            "symbol": "US$"
+          },
+          {
+            "currency": "USD",
+            "id": "TNaVBXpEmXXOd9KhO6SHAL0ySLX3V6YYMk1WbJ9gJBoj6ZAD+WzTyo/JCmKs39db1hndu4wsGUaLWvMtjAo8RA==",
+            "isTable": false,
+            "name": "EARLY BIRD GENERAL ACCESS",
+            "price": 17,
+            "priceWithFees": 17,
+            "sortOrder": 3,
+            "status": "on_sale",
+            "symbol": "US$"
+          },
+          {
+            "currency": "USD",
+            "id": "NmWQkHVfNtT4U+eijIZlgJAasH9nHgmFRqa84tgfEUrM77KseV02JrmOt5HciOxqdLLGZ14/s18LaUJmpcyFKA==",
+            "isTable": true,
+            "maxGuests": 5,
+            "minGuests": 1,
+            "name": "Table 8 Pax",
+            "price": 1760,
+            "priceWithFees": 1760,
+            "sortOrder": 4,
+            "status": "on_sale",
+            "symbol": "US$"
+          },
+          {
+            "currency": "USD",
+            "id": "4mGWA2AEtMO/DJHn0v65JaLXTspvRU+Mbl/saF5w/kJBq4aFPF5PEgOt+YNbUwKkvCSMMZmM+beFDAJUDKatrA==",
+            "isTable": false,
+            "name": "GENERAL ACCESS TIER 1",
+            "price": 22,
+            "priceWithFees": 22,
+            "sortOrder": 5,
+            "status": "on_sale",
+            "symbol": "US$"
+          },
+          {
+            "currency": "USD",
+            "id": "VZwXudgjXUzaa5J2bG+JB/5AMkeeHDn6vDLLfnP9hfukIE7S1i7urVAsvSE2FHiFsJZ7tAMOAC165PAkhVbWug==",
+            "isTable": true,
+            "maxGuests": 5,
+            "minGuests": 1,
+            "name": "Table 5 Pax",
+            "price": 1100,
+            "priceWithFees": 1100,
+            "sortOrder": 6,
+            "status": "on_sale",
+            "symbol": "US$"
+          }
+        ],
+        "time": "17:00",
+        "url": "https://tf.link/hecphjms",
+        "venueName": "Ahau Tulum",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j577ck9pg5sxdp3ck7fe92d4gh8kcyb9",
+      "lastUpdated": "2026-12-04T04:03:04.979Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Ahau Opens the Season on the Beach</h2>\n<p>Ahau opens the season on the beach in Tulum, and this year the night is built around one ticket that covers both halves of the evening. It runs from 8PM to 1AM, starting with a seated prix fixe dinner under the palms and ending with the dancefloor open until close. David Graziano, the founder of Ahau, put the night together, and SET Underground produces it. It is also JP's birthday, so the room doubles as a celebration. One price, $70, gets you the dinner and the party both. The dress code is Boho Chic, and the night is 18+.</p>\n<h3>Dinner First, Then the Dancefloor</h3>\n<p>The evening splits cleanly in two. From 8PM to 10PM you sit down to a prix fixe table under the palms while Lorena Bellavia plays live, carrying jazz, blues and soul through the room as the light goes. At 10PM the dancefloor opens and the music changes gear. Eduardo Castillo headlines, with Oso alongside him, and the two take it from 10PM through to the 1AM close. You can treat the first two hours as a long meal and the last three as a party, or stay in your seat and let it turn over around you. The same wristband covers both.</p>\n<h3>Eduardo Castillo and Oso After 10</h3>\n<p>Eduardo Castillo is the headline name on the night, taking the floor once dinner wraps. He shares the party set with Oso, and together they run the room from 10PM until the 1AM close. This is the half of the evening built for dancing, after Lorena Bellavia's live set has set the tone over dinner. The beach setting at Ahau is the backdrop for it, with the music carrying through until close.</p>\n<h3>VIP Table Service on the Viewing Deck</h3>\n<p>If you want the seated option through the party, Ahau runs VIP table service on a premier viewing deck with main stage views. A VIP table books private service for you and your friends, and the wristband also gives you access to all the general admission and VIP areas across the event. Every member of your party must be 18 or over and bring valid photo ID along with their QR code at the entrance. Table requests are arranged separately from the standard ticket.</p>\n<h3>Doors, Dress Code and What to Know</h3>\n<p>The night is Monday, December 28, at Ahau Tulum on Carretera Tulum a Boca Paila Km 7.5 in the Zona Costera. Dinner begins at 8PM and the whole thing runs to 1AM. The dress code is Boho Chic, and the event is strictly 18+, so bring valid photo ID. There are no refunds for cancellations or no-shows once you have your ticket, and entry is at door discretion. The $70 prix fixe covers both the dinner and the party, so secure your place using the buy button on this page.</p>",
+          "description": "Eduardo Castillo and Oso play Ahau's beach season opener, after a prix fixe dinner under the palms with Lorena Bellavia live on jazz, blues and soul.",
+          "hubBlurb": "<p><strong>Ahau opens its season on the beach in Tulum on December 28.</strong> Ahau's season opener runs one ticket across two halves: a prix fixe dinner under the palms with Lorena Bellavia live on jazz, blues and soul, then Eduardo Castillo and Oso on the dancefloor until close. Put together by founder David Graziano and produced by SET Underground. Boho Chic dress code, 18+.</p><p><strong>Date:</strong> Monday, December 28, 2026, from 5:00 PM<br><strong>Lineup:</strong> EDUARDO CASTILLO, OSO, LORENA BELLAVIA<br><strong>Tickets:</strong> From USD $17 · GENERAL ACCESS TIER 1 USD $22 · PRIX FIXE DINNER &amp; PARTY USD $77<br><strong>Tables:</strong> From USD $1,100<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Ahau Opening Season Party",
+          "slug": "ahau-opening-season-party-with-eduardo-castillo-28dec2026",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Ahau inaugura la temporada en la playa</h2>\n<p>Ahau inaugura la temporada en la playa de Tulum, y este año la velada gira en torno a una única entrada que cubre ambas partes de la noche. El evento se celebra de 20:00 a 01:00, comenzando con una cena de menú fijo servida en mesa bajo las palmeras y terminando con la pista de baile abierta hasta el cierre. David Graziano, fundador de Ahau, ha organizado la velada, y SET Underground se encarga de la producción. Además, es el cumpleaños de JP, por lo que el local se convierte también en un lugar de celebración. Por un precio único de 70 dólares, podrás disfrutar tanto de la cena como de la fiesta. El código de vestimenta es boho chic y la entrada es para mayores de 18 años.</p>\n<h3>Primero la cena, luego la pista de baile</h3>\n<p>La velada se divide claramente en dos partes. De las 20:00 a las 22:00, te sientas a disfrutar de un menú fijo bajo las palmeras mientras Lorena Bellavia toca en directo, llenando la sala de jazz, blues y soul a medida que se va apagando la luz. A las 22:00 se abre la pista de baile y la música cambia de registro. Eduardo Castillo es el cabeza de cartel, acompañado por Oso, y los dos se encargarán de animar la noche desde las 22:00 hasta el cierre, a la 01:00. Puedes considerar las dos primeras horas como una cena prolongada y las tres últimas como una fiesta, o quedarte en tu asiento y dejar que todo suceda a tu alrededor. La misma pulsera te da acceso a ambas partes.</p>\n<h3>Eduardo Castillo y Oso a partir de las 22:00</h3>\n<p>Eduardo Castillo es el cabeza de cartel de la noche y se hace con la pista una vez que termina la cena. Comparte el set de fiesta con Oso y, juntos, animan la sala desde las 22:00 hasta el cierre a la 01:00. Esta es la parte de la velada pensada para bailar, después de que el set en directo de Lorena Bellavia haya marcado el tono durante la cena. El entorno playero de Ahau sirve de telón de fondo, con la música sonando hasta el cierre.</p>\n<h3>Servicio de mesa VIP en la terraza panorámica</h3>\n<p>Si prefieres la opción de estar sentado durante toda la fiesta, Ahau ofrece servicio de mesa VIP en una terraza privilegiada con vistas al escenario principal. Una mesa VIP te garantiza un servicio privado para ti y tus amigos, y la pulsera también te da acceso a todas las zonas de entrada general y VIP del evento. Todos los miembros de tu grupo deben ser mayores de 18 años y presentar un documento de identidad válido con fotografía, junto con su código QR, en la entrada. Las reservas de mesa se gestionan por separado de la entrada estándar.</p>\n<h3>Apertura de puertas, código de vestimenta e información importante</h3>\n<p>La velada tendrá lugar el lunes 28 de diciembre en Ahau Tulum, en la Carretera Tulum a Boca Paila, km 7,5, en la Zona Costera. La cena comienza a las 20:00 y el evento se prolongará hasta la 01:00. El código de vestimenta es boho chic, y el evento es estrictamente para mayores de 18 años, así que trae un documento de identidad válido con fotografía. No se admiten reembolsos por cancelaciones o ausencias una vez que tengas tu entrada, y la admisión queda a discreción de la puerta. El menú fijo de 70 $ incluye tanto la cena como la fiesta, así que asegura tu plaza utilizando el botón de compra de esta página.</p>",
+          "description": "Eduardo Castillo y Oso tocan en la fiesta de inauguración de la temporada de playa de Ahau, tras una cena de menú fijo bajo las palmeras con Lorena Bellavia, que ofrece un concierto en directo de jazz, blues y soul.",
+          "hubBlurb": "<p><strong>Ahau inaugura su temporada en la playa de Tulum el 28 de diciembre.</strong> La inauguración de la temporada de Ahau ofrece dos partes con una sola entrada: una cena de menú fijo bajo las palmeras con Lorena Bellavia en directo interpretando jazz, blues y soul, y después Eduardo Castillo y Oso en la pista de baile hasta el cierre. Organizado por el fundador David Graziano y producido por SET Underground. Código de vestimenta boho chic, mayores de 18 años.</p><p><strong>Fecha:</strong> lunes, 28 de diciembre de 2026, a partir de las 17:00 h<br><strong>Cartel:</strong> EDUARDO CASTILLO, OSO, LORENA BELLAVIA<br><strong>Entradas:</strong> desde 17 USD · ACCESO GENERAL NIVEL 1: 22 USD · CENA DE MENÚ FIJO Y FIESTA: 77 USD<br><strong>Mesas:</strong> desde 1.100 dólares<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Ahau Opening Season Party",
+          "slug": "ahau-opening-season-party-with-eduardo-castillo-28dec2026",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
