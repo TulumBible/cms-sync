@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-18T14:03:14.612Z",
+  "syncedAt": "2026-12-05T17:00:03.039Z",
   "citySlug": "tulum",
   "redirects": [
     {
@@ -9565,6 +9565,32 @@
       },
       "convexId": "kx77y3f096ersm6788cgs25pnx8jebq0",
       "lastUpdated": "2026-11-18T14:03:00.954Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/zamna",
+        "statusCode": 301,
+        "toPath": "/post/zamna-tulum"
+      },
+      "convexId": "kx7ed1xedewjfrtmhp4vsh41358kggtf",
+      "lastUpdated": "2026-12-05T16:59:23.298Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/zamna",
+        "statusCode": 301,
+        "toPath": "/es-mx/post/zamna-tulum"
+      },
+      "convexId": "kx77sawybgqwvr2s17vhe8svs58kg2nr",
+      "lastUpdated": "2026-12-05T16:59:23.298Z",
       "locales": {
         "en": {},
         "es": {}
