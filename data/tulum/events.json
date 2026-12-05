@@ -1,7 +1,84 @@
 {
-  "syncedAt": "2026-12-05T16:00:43.633Z",
+  "syncedAt": "2026-12-05T16:41:02.282Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/g6wjd7lc",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "discount": {
+          "code": "TULUMBIBLE",
+          "percent": 10
+        },
+        "displayPrice": "USD $87",
+        "endDate": "2027-01-04T23:59",
+        "eventType": null,
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/bb2a3a8b-5d73-4422-7694-22629405bb00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "MARCO FARAONE",
+          "MAR-T",
+          "LUCA DONZELLI"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h3m1 0h1m1 0h5m4 0h1m1 0h1m1 0h2m1 0h7M0 1.5h1m5 0h1m1 0h3m2 0h2m4 0h2m1 0h1m3 0h1m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m1 0h3m1 0h5m2 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h6m1 0h1m2 0h1m1 0h3m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m6 0h5m3 0h1m1 0h1m1 0h4m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m2 0h2m1 0h1m1 0h2m1 0h1m6 0h1m1 0h1m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m2 0h1m4 0h2m1 0h2m1 0h2m1 0h1M0 8.5h2m2 0h3m4 0h1m3 0h3m1 0h1m1 0h4m2 0h1m3 0h1m1 0h4M2 9.5h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h2m1 0h5m2 0h1m1 0h2M1 10.5h2m1 0h1m1 0h2m1 0h4m1 0h2m5 0h1m1 0h2m1 0h2m4 0h2m1 0h1M0 11.5h1m1 0h1m2 0h1m5 0h1m3 0h1m1 0h5m2 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1M0 12.5h1m3 0h3m1 0h2m2 0h1m2 0h1m1 0h1m1 0h5m2 0h1m1 0h3m3 0h1m1 0h1M1 13.5h1m3 0h1m1 0h1m2 0h1m2 0h4m1 0h1m1 0h2m5 0h2m2 0h5M1 14.5h7m2 0h1m3 0h2m1 0h1m2 0h2m1 0h2m1 0h2m1 0h4M1 15.5h1m1 0h2m2 0h1m1 0h2m1 0h1m1 0h2m1 0h2m1 0h2m1 0h2m1 0h1m2 0h3m1 0h3M1 16.5h3m2 0h1m2 0h3m1 0h2m1 0h2m1 0h3m1 0h2m2 0h5m2 0h1m1 0h1M3 17.5h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h5m2 0h3m1 0h1m2 0h1m3 0h4M3 18.5h6m2 0h8m1 0h2m1 0h1m3 0h1m3 0h2M0 19.5h2m5 0h1m3 0h1m1 0h1m1 0h1m1 0h5m1 0h2m1 0h2m1 0h1m1 0h2m1 0h2M0 20.5h1m4 0h3m4 0h2m1 0h1m1 0h1m1 0h4m4 0h1m2 0h2m1 0h4M2 21.5h4m1 0h2m4 0h4m6 0h1m1 0h1m1 0h3m1 0h3m1 0h1M1 22.5h3m2 0h1m1 0h2m5 0h1m1 0h1m2 0h2m1 0h3m1 0h2m2 0h4M0 23.5h1m4 0h1m3 0h2m1 0h1m1 0h2m1 0h1m3 0h1m1 0h2m2 0h1m2 0h1m1 0h1m1 0h2M0 24.5h3m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h2m1 0h4m2 0h1m2 0h4m2 0h3M0 25.5h6m1 0h1m1 0h1m2 0h1m2 0h2m1 0h1m3 0h2m3 0h2m3 0h2m1 0h1M2 26.5h1m2 0h2m2 0h9m5 0h1m1 0h3m2 0h1m1 0h2M3 27.5h2m5 0h2m1 0h1m1 0h1m1 0h2m2 0h2m1 0h1m1 0h2m1 0h1m1 0h5M0 28.5h4m1 0h2m1 0h3m1 0h2m2 0h2m1 0h1m1 0h2m1 0h1m3 0h5m1 0h1M8 29.5h1m4 0h6m4 0h6m3 0h3M0 30.5h7m8 0h1m1 0h1m2 0h2m1 0h3m2 0h1m1 0h1m1 0h2M0 31.5h1m5 0h1m1 0h1m3 0h1m1 0h2m1 0h5m1 0h2m1 0h1m1 0h1m3 0h1m1 0h3M0 32.5h1m1 0h3m1 0h1m1 0h4m1 0h5m3 0h2m1 0h1m3 0h5m1 0h1M0 33.5h1m1 0h3m1 0h1m2 0h2m1 0h1m2 0h1m2 0h2m1 0h1m1 0h1m2 0h6m1 0h4M0 34.5h1m1 0h3m1 0h1m2 0h1m1 0h6m1 0h1m4 0h1m1 0h2m2 0h3m1 0h2M0 35.5h1m5 0h1m1 0h1m1 0h2m1 0h1m3 0h2m1 0h5m1 0h1m2 0h1m1 0h1m2 0h2M0 36.5h7m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m4 0h1m1 0h1m2 0h3<!--vb:37-->",
+        "startDate": "2027-01-04",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_NZN7NK",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "USD",
+            "id": "hB3R3gecAxIs5OQ8GTXN+2lgYn8BIsrhsqpuKSxhwn0ZkVfLwMfjVCz26zY0ys/jzQVpghNUSLVlahXDRnHCqg==",
+            "isTable": false,
+            "name": "GA - Early Bird",
+            "price": 70,
+            "priceWithFees": 86.5,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "US$"
+          }
+        ],
+        "time": "18:00",
+        "url": "https://tf.link/g6wjd7lc",
+        "venueName": "ODEA HOUSE OF MUSIC TULUM",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57deeyagzb7hscfjbf46r281d8khww4",
+      "lastUpdated": "2026-12-05T16:40:36.330Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Ibiza's Pyramid Lands on the Tulum Sand</h2>\n<p>Pyramid was born at Amnesia and became one of Ibiza's defining parties, a fixture that has shaped whole seasons on the island. Now it crosses the Atlantic for its first night in Tulum. Zamna On The Beach hosts the debut, bringing the sound of Amnesia's dancefloor to the beachfront at UMusic Hotel Tulum and ODEA. This is the Ibiza World Tour touching down on the Caribbean coast, with the sea, the sand and the jungle around you instead of the Balearic hills.</p>\n<h3>Three DJs Behind the Decks</h3>\n<p>Marco Faraone, MAR-T and Luca Donzelli handle the music across the night. All three come from the international electronic scene that built Pyramid's reputation, and they play techno and tech house made for dancing from the first record to the last. Expect long, driving sets rather than a quick guest slot. These are the artists carrying the energy of Amnesia straight onto the Tulum beach.</p>\n<h3>A Room Built for the Music</h3>\n<p>The night runs at ODEA, the house of music at UMusic Hotel Tulum, on the beachfront. The setting puts you close to the sound, with the Caribbean Sea on one side and the jungle behind. It is a space designed to experience the music up close rather than from a distance, so the room and the lineup are built to work together. If you want the feel of a big Ibiza party on the sand, this is where to find it.</p>\n<h3>Doors, Timing and the Rules</h3>\n<p>The night starts at 6:00 pm on January 4, 2027, so you arrive with daylight still on the beach and move into the night from there. Admission is for ages 18 and older. This event is not valid with a Multipass or 10-Year Pass, and all tickets are non-refundable, so plan the night before you commit. Tickets start at USD $87, and higher tiers are available through the buy button on this page.</p>",
+          "description": "Marco Faraone, MAR-T and Luca Donzelli bring Amnesia's Pyramid party to the Tulum beachfront, with techno and tech house built for dancing from start to finish.",
+          "hubBlurb": "<p><strong>Amnesia's Pyramid party makes its Tulum debut at ODEA on January 4.</strong> Ibiza's Pyramid crosses the Atlantic for its first Tulum night, with Marco Faraone, MAR-T and Luca Donzelli playing techno and tech house on the beachfront at UMusic Hotel Tulum. Hosted by Zamna On The Beach, for ages 18 and over.</p><p><strong>Date:</strong> Monday, January 4, 2027, from 6:00 PM<br><strong>Lineup:</strong> MARCO FARAONE, MAR-T, LUCA DONZELLI<br><strong>Tickets:</strong> GA - Early Bird USD $70<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Pyramid Tulum Beach",
+          "slug": "pyramid-tulum-beach-4jan2027",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Pyramid de Ibiza llega a las arenas de Tulum</h2>\n<p>Pyramid nació en Amnesia y se convirtió en una de las fiestas más emblemáticas de Ibiza, un evento imprescindible que ha marcado temporadas enteras en la isla. Ahora cruza el Atlántico para celebrar su primera noche en Tulum. Zamna On The Beach acoge este debut, llevando el sonido de la pista de baile de Amnesia a la primera línea de playa del UMusic Hotel Tulum y ODEA. Se trata de la gira mundial de Ibiza que aterriza en la costa caribeña, con el mar, la arena y la selva a tu alrededor en lugar de las colinas de las Baleares.</p>\n<h3>Tres DJ tras los platos</h3>\n<p>Marco Faraone, MAR-T y Luca Donzelli se encargarán de la música durante toda la noche. Los tres proceden de la escena electrónica internacional que forjó la reputación de Pyramid, y pinchan techno y tech house pensados para bailar desde el primer disco hasta el último. Prepárate para sesiones largas y enérgicas, en lugar de una breve actuación como artista invitado. Estos son los artistas que llevan la energía de Amnesia directamente a la playa de Tulum.</p>\n<h3>Una sala diseñada para la música</h3>\n<p>La noche tiene lugar en ODEA, la sala de música del UMusic Hotel Tulum, en primera línea de playa. El entorno te sitúa cerca del sonido, con el mar del Caribe a un lado y la selva a tus espaldas. Es un espacio diseñado para vivir la música de cerca, en lugar de desde la distancia, por lo que la sala y el cartel están pensados para complementarse a la perfección. Si quieres sentir el ambiente de una gran fiesta ibicenca en la arena, este es el lugar ideal.</p>\n<h3>Apertura de puertas, horario y normas</h3>\n<p>La noche empieza a las 18:00 horas del 4 de enero de 2027, así que llegarás a la playa cuando aún haya luz del día y, a partir de ahí, te adentrarás en la noche. La entrada es para mayores de 18 años. Este evento no es válido con un Multipass ni con un 10-Year Pass, y ninguna entrada es reembolsable, así que planifica la noche antes de confirmar tu asistencia. Las entradas cuestan a partir de 87 dólares estadounidenses, y hay categorías superiores disponibles a través del botón de compra de esta página.</p>",
+          "description": "Marco Faraone, MAR-T y Luca Donzelli llevan la fiesta Pyramid de Amnesia a la playa de Tulum, con música techno y tech house pensada para bailar de principio a fin.",
+          "hubBlurb": "<p><strong>La fiesta Pyramid de Amnesia se estrena en Tulum en el ODEA el 4 de enero.</strong> La Pyramid de Ibiza cruza el Atlántico para celebrar su primera noche en Tulum, con Marco Faraone, MAR-T y Luca Donzelli pinchando techno y tech house a orillas del mar en el UMusic Hotel Tulum. Organizada por Zamna On The Beach, para mayores de 18 años.</p><p><strong>Fecha:</strong> lunes, 4 de enero de 2027, a partir de las 18:00 h<br><strong>Cartel:</strong> MARCO FARAONE, MAR-T, LUCA DONZELLI<br><strong>Entradas:</strong> Entrada general - Venta anticipada: 70 USD<br><strong>Reservas:</strong> a través de Tulum Bible</p>",
+          "name": "Pyramid Tulum Beach",
+          "slug": "pyramid-tulum-beach-4jan2027",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
