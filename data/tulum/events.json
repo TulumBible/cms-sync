@@ -1,7 +1,77 @@
 {
-  "syncedAt": "2026-12-05T00:00:50.386Z",
+  "syncedAt": "2026-12-05T01:32:07.247Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/xiuks2rv",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "Free",
+        "endDate": "2026-12-19T23:59",
+        "eventType": "Social",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/3afbf5ad-3843-41a5-104e-24f4e4badd00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": null,
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m2 0h2m1 0h1m3 0h1m2 0h2m2 0h1m4 0h7M0 1.5h1m5 0h1m2 0h2m2 0h2m4 0h2m1 0h1m3 0h1m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m1 0h3m1 0h1m2 0h4m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m5 0h2m2 0h1m4 0h1m2 0h2m4 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h1m6 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h1m1 0h2m6 0h1m1 0h2m1 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h2m1 0h4m2 0h1m2 0h1m2 0h1m1 0h2M0 8.5h2m1 0h2m1 0h1m2 0h3m2 0h1m2 0h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m5 0h1M0 9.5h6m6 0h3m3 0h2m3 0h1m2 0h2m1 0h1m1 0h2m2 0h1M0 10.5h1m1 0h1m2 0h3m1 0h3m3 0h2m1 0h1m1 0h4m3 0h2m1 0h7M1 11.5h1m3 0h1m1 0h2m2 0h2m4 0h1m1 0h2m5 0h3m1 0h1m1 0h1m1 0h1M2 12.5h6m2 0h3m3 0h1m2 0h2m5 0h2m2 0h2m1 0h1m1 0h2M2 13.5h4m2 0h3m2 0h4m1 0h1m1 0h2m5 0h2m3 0h4M1 14.5h2m3 0h1m1 0h1m2 0h5m2 0h4m3 0h3m3 0h1m3 0h2M0 15.5h2m1 0h3m2 0h4m15 0h1m1 0h1m4 0h1m1 0h1M2 16.5h1m1 0h1m1 0h1m1 0h1m5 0h3m3 0h1m3 0h2m2 0h1m1 0h2m1 0h4M1 17.5h2m6 0h5m1 0h1m2 0h4m4 0h1m4 0h1m1 0h1M1 18.5h2m3 0h3m1 0h2m3 0h3m1 0h1m1 0h1m1 0h5m1 0h2m5 0h1M1 19.5h1m1 0h1m3 0h1m2 0h1m1 0h1m1 0h1m1 0h1m5 0h1m2 0h1m2 0h2m3 0h1m2 0h1M0 20.5h4m1 0h3m1 0h1m2 0h3m1 0h2m1 0h1m6 0h1m1 0h1m1 0h3m2 0h2M0 21.5h1m2 0h2m3 0h3m3 0h2m3 0h1m2 0h2m3 0h1m1 0h1m2 0h4M0 22.5h1m1 0h1m1 0h4m1 0h2m1 0h1m1 0h5m2 0h3m1 0h3m1 0h3m1 0h1m2 0h1M1 23.5h2m1 0h2m3 0h2m3 0h1m2 0h2m4 0h1m5 0h1m2 0h5M0 24.5h1m5 0h1m1 0h1m1 0h1m2 0h3m3 0h2m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1M0 25.5h1m3 0h2m3 0h2m1 0h1m2 0h2m1 0h1m3 0h2m3 0h3m2 0h2m1 0h1M0 26.5h8m6 0h3m1 0h2m4 0h1m1 0h2m2 0h4m1 0h2M0 27.5h1m1 0h2m3 0h1m1 0h2m1 0h3m5 0h1m1 0h2m7 0h1m2 0h1m1 0h1M0 28.5h1m1 0h3m1 0h1m4 0h2m2 0h2m5 0h4m1 0h9M8 29.5h4m3 0h1m2 0h3m1 0h1m1 0h1m2 0h2m3 0h2m1 0h1M0 30.5h7m5 0h4m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h1M0 31.5h1m5 0h1m3 0h2m1 0h1m2 0h1m5 0h1m2 0h1m1 0h2m3 0h2M0 32.5h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m3 0h1m2 0h1m3 0h1m1 0h8M0 33.5h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h2m1 0h1m2 0h3m1 0h3m1 0h2m2 0h1m1 0h2M0 34.5h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h1m4 0h1m1 0h4m2 0h1m2 0h3m2 0h1M0 35.5h1m5 0h1m1 0h6m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m2 0h2m1 0h4M0 36.5h7m1 0h2m1 0h3m2 0h1m2 0h1m3 0h2m2 0h3m1 0h1m1 0h1m2 0h1<!--vb:37-->",
+        "startDate": "2026-12-19",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_UKEF2A",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "jmkEXyK+Y2KSUtGGvP5TGyRWH9Y+DaQfhgHAltfUae90a+ofyBpTxLp8JIl75+7vVpQjtg69ll42iFNiMWM9+Q==",
+            "isTable": false,
+            "name": "Ticket general",
+            "price": 0,
+            "priceWithFees": 0,
+            "replacementText": "Free",
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          }
+        ],
+        "time": "22:00 - 02:00",
+        "url": "https://tf.link/xiuks2rv",
+        "venueName": "Veleta Market",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j570nfn9np67m187m4f4fvfwts8keq6r",
+      "lastUpdated": "2026-12-05T01:31:51.449Z",
+      "locales": {
+        "en": {
+          "body": "<h2>A Free Reggaeton Night in La Veleta</h2>\n<p>Jangueo takes over Veleta Market, the market and party spot on Calle 7 Sur in La Veleta. Entry is free. The night runs on reggaeton, Latin beats and Caribbean sounds, the kind of music that fills a dance floor and keeps it moving. The promoter sums up the mood in one line: bad decisions make good stories. You come for the music and stay for the rest of the night. It is a straightforward plan — show up, no ticket needed, and let the room do the work.</p>\n<h3>The Sound and the Mood</h3>\n<p>The music here is reggaeton first, with Latin and Caribbean tracks filling out the rest. This is dance music, built for singing along and moving close, not for standing at the edge. Veleta Market calls itself the spot where the town comes to party, and this night leans into that. Expect a loud, loose crowd and a room that treats the night as the point, not the backdrop. If you want somewhere to dance to music you already know the words to, this is it.</p>\n<h3>Veleta Market on Calle 7 Sur</h3>\n<p>The night happens at Veleta Market, at Calle 7 Sur 12 in the La Veleta neighbourhood. La Veleta sits inland from the main hotel strip, and it has become one of the parts of Tulum where people actually live and go out, rather than a stretch of beach clubs. Veleta Market is a known spot in that area, and on this night it turns into a dance floor. Getting here is simple — it is in town, not down the beach road, so a short taxi or a walk from nearby gets you there.</p>\n<h3>Doors at 10, Music Until 2</h3>\n<p>The music runs from 10pm to 2am on Saturday, December 19th. That is a four-hour stretch built for the back half of the evening, so there is no rush to arrive early. Come after dinner, settle in, and let it build. With free entry and a 2am finish, it works as either the whole night or the start of a longer one. There is no cover to plan around, so you can decide on the night and still get in.</p>",
+          "description": "A free reggaeton and Latin night at Veleta Market in La Veleta, with Caribbean beats running from 10pm to 2am in the neighbourhood's party spot.",
+          "hubBlurb": "<p><strong>Jangueo brings free reggaeton to Veleta Market in La Veleta on December 19.</strong> A free Latin and Caribbean night at Veleta Market, the party spot on Calle 7 Sur in La Veleta. Reggaeton leads the floor from 10pm to 2am, with no cover and a loose, loud crowd. Come for the music and stay for the night.</p><p><strong>Date:</strong> Saturday, December 19, 2026, from 10:00 PM<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Jangueo at Veleta Market",
+          "slug": "jangueo-at-veleta-market-19dec2026",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Una noche de reguetón gratis en La Veleta</h2>\n<p>Jangueo se apodera de Veleta Market, el mercado y lugar de fiesta de la Calle 7 Sur en La Veleta. La entrada es gratuita. La noche gira en torno al reguetón, los ritmos latinos y los sonidos caribeños, el tipo de música que llena la pista de baile y la mantiene en movimiento. El promotor resume el ambiente en una sola frase: Las malas decisiones dan lugar a buenas historias. Vienes por la música y te quedas el resto de la noche. El plan es sencillo: acércate, no hace falta entrada, y deja que el ambiente haga el resto.</p>\n<h3>El sonido y el ambiente</h3>\n<p>La música aquí es, ante todo, reggaeton, con temas latinos y caribeños completando el resto. Se trata de música de baile, pensada para cantar a coro y bailar pegados, no para quedarse al margen. Veleta Market se autodenomina el lugar donde la ciudad viene a divertirse, y esta noche se ajusta perfectamente a esa descripción. Prepárate para un público ruidoso y desenfadado y un local que considera la noche como el protagonista, no como un mero telón de fondo. Si buscas un sitio para bailar al ritmo de canciones cuyas letras ya te sabes de memoria, este es el lugar.</p>\n<h3>Veleta Market, en la calle 7 Sur</h3>\n<p>La noche tiene lugar en Veleta Market, en la calle 7 Sur, número 12, en el barrio de La Veleta. La Veleta se encuentra en el interior, alejada de la principal zona hotelera, y se ha convertido en una de las partes de Tulum donde la gente realmente vive y sale, en lugar de ser un tramo de beach clubs. Veleta Market es un local conocido en esa zona y, esta noche, se convierte en una pista de baile. Llegar hasta aquí es sencillo: está en la ciudad, no en la carretera de la playa, así que con un breve trayecto en taxi o un paseo desde las inmediaciones llegarás sin problemas.</p>\n<h3>Apertura de puertas a las 10, música hasta las 2</h3>\n<p>La música suena de las 22:00 a las 02:00 el sábado 19 de diciembre. Son cuatro horas pensadas para la segunda mitad de la noche, así que no hay prisa por llegar temprano. Ven después de cenar, ponte cómodo y deja que la noche vaya cobrando vida. Con entrada gratuita y hasta las 2 de la madrugada, sirve tanto para pasar toda la noche como para empezar una más larga. No hay que pagar entrada, así que puedes decidirlo esa misma noche y aún así entrar.</p>",
+          "description": "Una noche gratuita de reguetón y música latina en el Veleta Market, en La Veleta, con ritmos caribeños de 22:00 a 02:00 en el local de fiesta del barrio.",
+          "hubBlurb": "<p><strong>Jangueo trae reguetón gratis al Veleta Market de La Veleta el 19 de diciembre.</strong> Una noche gratuita de música latina y caribeña en el Veleta Market, el local de fiesta de la Calle 7 Sur en La Veleta. El reguetón animará la pista de baile de 22:00 a 02:00, sin entrada y con un público desenfadado y animado. Ven a disfrutar de la música y quédate toda la noche.</p><p><strong>Fecha:</strong> sábado, 19 de diciembre de 2026, a partir de las 22:00 h<br><strong>Reservas:</strong> a través de Tulum Bible</p>",
+          "name": "Jangueo at Veleta Market",
+          "slug": "jangueo-at-veleta-market-19dec2026",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
