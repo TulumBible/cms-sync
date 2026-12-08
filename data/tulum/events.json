@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T04:49:24.363Z",
+  "syncedAt": "2026-12-08T04:55:34.759Z",
   "citySlug": "tulum",
   "events": [
     {
@@ -172,6 +172,130 @@
           "hubBlurb": "<p><strong>Channel Freed leads Tu Brunch at Tulumania on December 13.</strong> A daytime beachfront brunch party running from 11 AM into sunset, with Channel Freed, Fher Uribe and Just Karsten playing deep, Afro and Latin house. Entry is free, and table or sunbed reservations come back as consumption credit to spend at the venue.</p><p><strong>Date:</strong> Sunday, December 13, 2026, from 11:00 AM<br><strong>Lineup:</strong> CHANNEL FREED, FHER URIBE, JUST KARSTEN<br><strong>Tickets:</strong> From MXN $199 · Door Price MXN $299<br><strong>Tables:</strong> From MXN $1,000<br><strong>Book:</strong> Through Tulum Bible</p>",
           "name": "Tu Brunch /w Channel Freed",
           "slug": "tu-brunch-channel-freed",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/yfuzcouv",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $140",
+        "endDate": "2026-12-17T23:59",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/f7448848-1e15-41a1-94df-f5868bfbb400/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": null,
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m1 0h1m1 0h2m2 0h6m1 0h1m2 0h1m1 0h1m1 0h7M0 1.5h1m5 0h1m2 0h4m1 0h1m2 0h2m1 0h1m1 0h5m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h3m2 0h4m1 0h3m1 0h1m1 0h2m4 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h4m4 0h1m1 0h1m1 0h5m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h3m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h2m5 0h4m1 0h1m1 0h1m5 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m1 0h1m1 0h5m3 0h3m2 0h2M0 8.5h4m2 0h1m1 0h1m1 0h3m1 0h2m1 0h5m1 0h1m2 0h4m2 0h3m1 0h1M0 9.5h2m2 0h2m2 0h1m1 0h1m1 0h2m1 0h2m1 0h6m4 0h2m1 0h1m1 0h3M0 10.5h5m1 0h3m2 0h2m3 0h1m3 0h1m1 0h3m3 0h1m5 0h2M2 11.5h1m1 0h2m2 0h1m1 0h1m2 0h1m4 0h1m1 0h1m2 0h7m4 0h3M0 12.5h1m2 0h1m2 0h2m2 0h1m1 0h3m2 0h1m4 0h2m1 0h1m1 0h4m1 0h3m1 0h1M0 13.5h6m4 0h3m1 0h4m1 0h3m1 0h3m1 0h2m1 0h5m1 0h1M2 14.5h1m3 0h1m2 0h1m1 0h1m1 0h2m4 0h2m3 0h3m3 0h1m2 0h1m1 0h1M0 15.5h5m2 0h5m2 0h3m3 0h3m3 0h1m1 0h1m3 0h2m2 0h1M0 16.5h2m1 0h1m2 0h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h2m3 0h1m1 0h2m2 0h1m2 0h2M1 17.5h1m1 0h3m1 0h4m4 0h1m1 0h1m2 0h2m1 0h4m3 0h1m2 0h1m1 0h2M1 18.5h1m1 0h5m1 0h1m3 0h3m4 0h3m1 0h1m2 0h2m1 0h3m1 0h3M8 19.5h4m1 0h2m1 0h4m2 0h3m3 0h1m1 0h2m1 0h1m1 0h1M0 20.5h1m3 0h3m6 0h7m1 0h1m2 0h1m1 0h4m1 0h3m1 0h1M0 21.5h1m3 0h2m1 0h3m6 0h1m2 0h3m1 0h1m2 0h1m1 0h1m6 0h1M1 22.5h1m1 0h2m1 0h1m1 0h1m5 0h1m1 0h2m4 0h5m3 0h2M0 23.5h2m5 0h2m1 0h5m4 0h1m4 0h2m3 0h6M0 24.5h3m1 0h5m2 0h1m3 0h3m4 0h1m3 0h5m1 0h5M1 25.5h2m1 0h1m2 0h2m1 0h2m1 0h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h2m1 0h4m2 0h1M1 26.5h3m2 0h1m1 0h2m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m4 0h1m2 0h1m1 0h2m2 0h1M0 27.5h1m2 0h2m3 0h1m3 0h2m1 0h2m4 0h1m1 0h1m2 0h8m2 0h1M4 28.5h1m1 0h1m4 0h1m4 0h1m1 0h1m2 0h3m1 0h1m2 0h5m1 0h3M8 29.5h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m3 0h2m2 0h1M0 30.5h7m2 0h4m2 0h2m1 0h1m1 0h3m2 0h1m2 0h1m1 0h1m1 0h5M0 31.5h1m5 0h1m3 0h1m1 0h1m3 0h4m2 0h3m2 0h2m3 0h2m1 0h2M0 32.5h1m1 0h3m1 0h1m3 0h4m1 0h1m1 0h2m1 0h2m4 0h1m1 0h5m3 0h1M0 33.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m3 0h1m1 0h1m2 0h1m1 0h1m2 0h3m1 0h1m1 0h3M0 34.5h1m1 0h3m1 0h1m1 0h6m4 0h1m1 0h4m1 0h1m1 0h2m1 0h3M0 35.5h1m5 0h1m1 0h3m4 0h1m2 0h3m1 0h1m1 0h4m1 0h1m3 0h2M0 36.5h7m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h4m4 0h5<!--vb:37-->",
+        "startDate": "2026-12-17",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_V9B8QC",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "7VOL1LjATpGmBLjshB+L4Xu1EgEHBsoSX9ygNHO/As++8SA2+0vaVJeQzffpLsNGld4rqqkpqBaVaLem4fMxxQ==",
+            "isTable": false,
+            "name": "Local Access",
+            "price": 100,
+            "priceWithFees": 140,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "gQ6DxsiFSVeM85fNX8Nlxz1iF2DvYAnU6nTe+FPQwG82VC8amFAGUUlMZOelODuEZ9cHv/zJ5dWyxPNWj6ToCA==",
+            "isTable": false,
+            "name": "General Admission",
+            "price": 250,
+            "priceWithFees": 290,
+            "sortOrder": 2,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "gx+lXLgqxJznWjomPixip8NnNGZcHR63EEyNYrGFX7kIjF884KgKG2IfL7PHPYos4xzaraFvTCPOE20X/M5caA==",
+            "isTable": false,
+            "name": "Open Bar",
+            "price": 2000,
+            "priceWithFees": 2200,
+            "sortOrder": 3,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "ZphUNJCyGGzPawLJiH3r4si/rbd7smSGa5QwdP0umwOiOOVrNNa8e7fVVhVwqqcAfKmtqlcy84u6ab/71CLhnQ==",
+            "isTable": false,
+            "name": "Dinner & Party",
+            "price": 1100,
+            "priceWithFees": 1210,
+            "sortOrder": 4,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "0oboH0csQ1uiiU4s/737sWvEJUTdE723n1X+AKPKq2msqEuGIN4F81pjlTEGZCLSNS+b+3Ojl7WulIiuz//LKg==",
+            "isTable": true,
+            "name": "VIP Black | 6 Ppl",
+            "price": 15000,
+            "priceWithFees": 16200,
+            "sortOrder": 5,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "B1etul0RrDdYzIFKvctOm4l0DXzSG9mfmmQgXCxpvvOej33FEkBs1aGo+dGHRBu3YsDfrvUd1FafoY2WIjnu/Q==",
+            "isTable": true,
+            "name": "Premium Lounge | 6 Ppl",
+            "price": 10000,
+            "priceWithFees": 11000,
+            "sortOrder": 6,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          }
+        ],
+        "time": "18:00 - 23:00",
+        "url": "https://tf.link/yfuzcouv",
+        "venueName": "Gitano Beach",
+        "venueSlug": "gitano-beach",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j575j93fzb7eaksdckbj88cwr58kjpr6",
+      "lastUpdated": "2026-12-08T04:55:18.219Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Mera Room Takes Over Gitano Beach</h2>\n<p>For one night, Mera Room brings its beach party to Gitano Beach on Tulum's Caribbean shore. Doors run from 7 PM until late, so you arrive for sunset and stay through the after-dark party. The format moves from a relaxed sunset into a high-energy beach party as the evening builds. DJs carry the night, and the strip of sand turns from a lounge into a dance floor. Music, dinner, cocktails and beach energy sit together in one place. It is a sunset-to-late-night experience set directly on the beach, built for people who want music, connection and a long night by the sea.</p>\n<h3>Sunset Into an After-Dark Party</h3>\n<p>The night is built around the shift from day to dark. You start with the relaxed sunset moments, drink in hand, as the light goes gold over the water. Then the DJs lift the tempo and the energy takes over after nightfall. Gitano's weekend sound leans into deep house, tropical house, nu-disco, indie dance and melodic house, and this night follows that same beachfront register. There is no pool-party setup here; the floor is sand, and the dancing happens on it. By the time the party is in full swing, the beach has become one of the night's busier rooms in the Hotel Zone.</p>\n<h3>A 120-Metre Strip of Sand and a Disco Ball</h3>\n<p>Gitano Beach spreads cushioned sunbeds, cabanas and bamboo benches across 120 metres of sand beside the Casa Gitano hotel, near the Sian Ka'an Biosphere Reserve. Black-and-white striped tipis give shade, handcrafted textiles and natural materials shape the lounge areas, and a giant disco ball hangs over the floor. A large palapa covers an open-fire kitchen with a wood-burning oven, grill and comal. The layout is social, made for couples and groups rather than a quiet beach day. Lounge chairs, single sunbeds, double beach beds and beach suites give you different amounts of space to settle into through the night.</p>\n<h3>Food from the Open Fire</h3>\n<p>Chef Alexandros Gkoutsi's kitchen pairs modern Mexican cooking with Mediterranean touches, all run off the open fire. The signature is cochinita pibil tacos with habanero and salsa verde, priced at 320 MXN. Other plates include a Baja California hamachi tostada at 380 MXN, aguachile at 425 MXN, and a black truffle tlayuda at 550 MXN, with hummus and shishito peppers among the smaller bites. The drinks lean on mezcal: Kisses in the Car blends mezcal, rum, passion fruit and tangerine habanero, while Gipsy Disco 75 mixes vodka, rosé prosecco, elderflower and lime. Food labels mark gluten-free, nut-free, vegetarian and dairy-free dishes, so tell your waiter about any allergies before you order.</p>\n<h3>Seating and Spend at Gitano</h3>\n<p>Entry starts at MXN $140 through the buy button on this page. Beyond the door, Gitano runs its own seating policy: a sunbed is 1,000 MXN, fully consumable against food and drink, for up to one guest per person. Towels are available for a separate rental fee, and the venue's special-event nights carry a cover charge on top of the usual consumption. If you want a spot on the sand rather than standing room, reserving beach seating ahead of the night is the safer plan. Dinner tables run on two-hour seating windows, so build that into how you pace the evening.</p>\n<h3>Plan Your Night</h3>\n<p>Gitano Beach sits at Av Boca Paila KM 9.5 in the southern part of Tulum's Hotel Zone, beside Casa Gitano and close to the Sian Ka'an Biosphere Reserve. The party runs from 7 PM until late, so plan to arrive for sunset and stay for the dancing. Entry starts at MXN $140. Secure your place through the buy button on this page before the night fills up.</p>",
+          "description": "Mera Room takes over Gitano Beach for one night, running from sunset into late with DJs, dinner, cocktails and a party on a 120-metre strip of sand.",
+          "hubBlurb": "<p><strong>Mera Room takes over Gitano Beach Tulum from sunset into late night.</strong> Mera Room turns Gitano Beach into a sunset-to-late-night party on 120 metres of sand. DJs move from a relaxed sunset into an after-dark set, with open-fire Mexican food and mezcal cocktails alongside the music, all on the Caribbean shore.</p><p><strong>Date:</strong> Thursday, December 17, 2026, from 6:00 PM<br><strong>Tickets:</strong> From MXN $100 · General Admission MXN $250 · Dinner &amp; Party MXN $1,100<br><strong>Tables:</strong> From MXN $10,000<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Mera Room",
+          "slug": "mera-room-x-gitano-beach-17dec2026",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Mera Room se apodera de Gitano Beach</h2>\n<p>Durante una noche, Mera Room lleva su fiesta playera a la playa Gitano, en la costa caribeña de Tulum. Las puertas están abiertas desde las 19:00 hasta bien entrada la noche, así que puedes llegar a la puesta de sol y quedarte hasta la fiesta nocturna. El formato pasa de una puesta de sol relajada a una fiesta playera llena de energía a medida que avanza la noche. Los DJ animan la noche y la franja de arena pasa de ser un espacio de descanso a convertirse en una pista de baile. Música, cena, cócteles y la energía de la playa se dan cita en un mismo lugar. Se trata de una experiencia que va desde la puesta de sol hasta bien entrada la noche, directamente en la playa, pensada para quienes buscan música, conexión y una larga noche junto al mar.</p>\n<h3>De la puesta de sol a una fiesta nocturna</h3>\n<p>La noche gira en torno al paso del día a la noche. Empiezas con los relajados momentos de la puesta de sol, con una copa en la mano, mientras la luz se tiñe de dorado sobre el agua. Luego, los DJ suben el ritmo y la energía se apodera del ambiente tras el anochecer. El sonido de los fines de semana en Gitano se inclina hacia el deep house, el tropical house, el nu-disco, el indie dance y el melodic house, y esta noche sigue esa misma línea playera. Aquí no hay montaje de fiesta en la piscina; el suelo es de arena, y es ahí donde se baila. Para cuando la fiesta está en pleno apogeo, la playa se ha convertido en una de las salas más animadas de la Zona Hotelera.</p>\n<h3>Una franja de arena de 120 metros y una bola de discoteca</h3>\n<p>Gitano Beach distribuye tumbonas acolchadas, cabañas y bancos de bambú a lo largo de 120 metros de arena junto al hotel Casa Gitano, cerca de la Reserva de la Biosfera de Sian Ka’an. Los tipis a rayas blancas y negras proporcionan sombra, los tejidos artesanales y los materiales naturales dan forma a las zonas de descanso, y una bola de discoteca gigante cuelga sobre la pista de baile. Una gran palapa cubre una cocina al aire libre con horno de leña, parrilla y comal. La distribución está pensada para la convivencia, ideal para parejas y grupos más que para un día tranquilo en la playa. Tumbonas, hamacas individuales, camas de playa dobles y suites de playa te ofrecen diferentes espacios donde acomodarte a lo largo de la noche.</p>\n<h3>Comida a fuego abierto</h3>\n<p>La cocina del chef Alexandros Gkoutsi combina la cocina mexicana moderna con toques mediterráneos, todo ello preparado en la cocina de leña. El plato estrella son los tacos de cochinita pibil con habanero y salsa verde, a un precio de 320 MXN. Otros platos incluyen una tostada de hamachi de Baja California a 380 MXN, aguachile a 425 MXN y una tlayuda de trufa negra a 550 MXN, con hummus y pimientos shishito entre los aperitivos más ligeros. La carta de bebidas se centra en el mezcal: el Kisses in the Car combina mezcal, ron, maracuyá y habanero de mandarina, mientras que el Gipsy Disco 75 mezcla vodka, prosecco rosado, flor de saúco y lima. Las etiquetas de los platos indican cuáles son sin gluten, sin frutos secos, vegetarianos y sin lácteos, así que informa al camarero de cualquier alergia antes de pedir.</p>\n<h3>Asientos y precios en Gitano</h3>\n<p>La entrada cuesta a partir de 140 MXN a través del botón de compra de esta página. Una vez dentro, Gitano aplica su propia política de asientos: una tumbona cuesta 1.000 MXN, importe que se puede canjear íntegramente por comida y bebida, con un límite de una tumbona por persona. Las toallas están disponibles por un precio de alquiler aparte, y las noches de eventos especiales del local conllevan un recargo adicional al consumo habitual. Si prefieres un sitio en la arena en lugar de quedarte de pie, lo más seguro es reservar un asiento en la playa con antelación. Las mesas para cenar tienen franjas horarias de dos horas, así que tenlo en cuenta a la hora de organizar el ritmo de la velada.</p>\n<h3>Planifica tu noche</h3>\n<p>Gitano Beach se encuentra en la Av. Boca Paila, km 9,5, en la parte sur de la Zona Hotelera de Tulum, junto a Casa Gitano y cerca de la Reserva de la Biosfera de Sian Ka’an. La fiesta dura desde las 19:00 hasta bien entrada la noche, así que planea llegar a la puesta de sol y quedarte para bailar. La entrada cuesta a partir de 140 MXN. Asegúrate tu plaza a través del botón de compra de esta página antes de que se agoten las plazas.</p>",
+          "description": "Mera Room se adueña de la playa de Gitano durante una noche, desde la puesta de sol hasta bien entrada la madrugada, con DJ, cena, cócteles y una fiesta en una franja de arena de 120 metros.",
+          "hubBlurb": "<p><strong>Mera Room se hace cargo de Gitano Beach Tulum desde la puesta de sol hasta bien entrada la noche.</strong> Mera Room convierte Gitano Beach en una fiesta que se prolonga desde la puesta de sol hasta bien entrada la noche a lo largo de 120 metros de arena. Los DJ pasan de una sesión relajada al atardecer a otra tras el anochecer, con comida mexicana a la brasa y cócteles de mezcal para acompañar la música, todo ello a orillas del Caribe.</p><p><strong>Fecha:</strong> jueves, 17 de diciembre de 2026, a partir de las 18:00 h<br><strong>Entradas:</strong> desde 100 MXN · Entrada general: 250 MXN · Cena y fiesta: 1.100 MXN<br><strong>Mesas:</strong> desde 10.000 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Mera Room",
+          "slug": "mera-room-x-gitano-beach-17dec2026",
           "tableInformation": ""
         }
       }
