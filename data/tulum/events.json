@@ -1,7 +1,134 @@
 {
-  "syncedAt": "2026-12-08T16:00:51.715Z",
+  "syncedAt": "2026-12-08T17:04:57.654Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bonbonniere/rene-javier-alei-dec19?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $500",
+        "endDate": "2026-12-19T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Bonbonniere Tulum artwork: the club logo over a glowing red flower.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/a2b5bea5-fb71-419f-94f3-4f60d0d78100/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Javier Alei and Renê, Saturday December 19, Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/f2dde488-f466-40b7-5f55-92451132eb00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "Javier Alei",
+          "Renê"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h3m1 0h3m4 0h1m1 0h1m3 0h1m1 0h2m1 0h4m2 0h1m1 0h7M0 1.5h1m5 0h1m2 0h2m1 0h2m4 0h2m1 0h1m3 0h1m1 0h4m1 0h2m1 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h2m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h4m1 0h4m1 0h1m3 0h3m3 0h2m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h4m3 0h1m1 0h8m1 0h2m1 0h1m2 0h5m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m2 0h2m4 0h2m2 0h2m3 0h1m1 0h3m1 0h1m2 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h5m4 0h2m3 0h3m1 0h1m1 0h2m2 0h1M0 8.5h4m2 0h1m1 0h1m1 0h1m6 0h1m1 0h7m1 0h4m2 0h1m2 0h2m2 0h3m1 0h1M0 9.5h1m1 0h2m1 0h1m2 0h2m1 0h1m2 0h1m4 0h1m2 0h1m2 0h1m3 0h3m3 0h3m1 0h6M1 10.5h1m1 0h5m2 0h1m2 0h3m6 0h1m2 0h1m1 0h1m2 0h3m1 0h1m1 0h1m2 0h2m1 0h3M0 11.5h3m4 0h1m4 0h1m2 0h3m3 0h2m3 0h2m1 0h1m1 0h2m1 0h1m6 0h1m1 0h1M0 12.5h1m1 0h2m2 0h2m1 0h2m2 0h1m1 0h2m1 0h5m1 0h2m5 0h1m1 0h3m2 0h2m2 0h2M0 13.5h3m1 0h1m3 0h2m1 0h1m3 0h1m1 0h3m1 0h1m1 0h5m3 0h1m1 0h1m3 0h2m2 0h1m1 0h1M1 14.5h7m2 0h1m3 0h8m1 0h1m1 0h2m2 0h2m1 0h1m2 0h2m1 0h3M0 15.5h1m1 0h3m3 0h2m1 0h1m1 0h1m2 0h4m3 0h1m3 0h4m1 0h1m2 0h1m1 0h1m1 0h5M1 16.5h2m1 0h8m1 0h4m5 0h1m1 0h2m1 0h1m1 0h1m1 0h3m1 0h2m1 0h2m2 0h2M2 17.5h2m1 0h1m1 0h2m2 0h2m2 0h5m3 0h3m3 0h1m2 0h4m3 0h2m3 0h1M0 18.5h2m1 0h5m4 0h1m1 0h2m1 0h1m1 0h1m3 0h2m1 0h1m2 0h1m1 0h2m1 0h3m1 0h2m1 0h1m1 0h1M1 19.5h1m3 0h1m1 0h4m1 0h4m3 0h3m2 0h3m1 0h1m6 0h6m3 0h1M0 20.5h1m1 0h9m2 0h1m3 0h1m2 0h5m2 0h3m3 0h1m2 0h6M1 21.5h2m1 0h1m3 0h1m3 0h1m1 0h2m4 0h1m3 0h2m1 0h1m1 0h4m2 0h2m3 0h1m1 0h3M1 22.5h4m1 0h1m1 0h1m2 0h1m1 0h1m2 0h2m1 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1M2 23.5h1m1 0h1m3 0h1m1 0h3m1 0h1m1 0h1m3 0h1m3 0h1m1 0h2m1 0h1m1 0h4m1 0h1m3 0h1m2 0h2M1 24.5h2m1 0h6m2 0h2m2 0h11m2 0h2m2 0h1m1 0h7M1 25.5h2m2 0h1m1 0h5m3 0h1m1 0h3m2 0h1m1 0h4m3 0h3m3 0h2m4 0h1M2 26.5h1m1 0h4m3 0h1m2 0h3m1 0h5m1 0h5m1 0h1m1 0h2M1 27.5h5m2 0h1m1 0h4m2 0h1m2 0h2m2 0h3m1 0h4m1 0h1m2 0h1m1 0h2m3 0h1M0 28.5h1m1 0h2m2 0h2m1 0h1m2 0h5m2 0h2m2 0h2m2 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1M4 29.5h1m3 0h1m4 0h4m1 0h1m1 0h1m6 0h3m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1M1 30.5h1m4 0h1m1 0h2m1 0h2m5 0h1m4 0h2m1 0h1m4 0h2m1 0h1m2 0h1m5 0h1M2 31.5h2m3 0h5m3 0h1m5 0h1m4 0h1m1 0h1m1 0h1m5 0h1m2 0h3m1 0h1M2 32.5h3m1 0h1m2 0h2m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h4m4 0h1m2 0h1m5 0h1m1 0h1M2 33.5h1m1 0h1m2 0h1m3 0h2m1 0h2m3 0h1m2 0h4m2 0h6m1 0h1m8 0h1M4 34.5h1m1 0h2m2 0h2m1 0h2m1 0h2m3 0h1m1 0h2m2 0h2m1 0h2m2 0h1m1 0h4m3 0h2M1 35.5h4m3 0h2m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m5 0h2m2 0h1m1 0h7m1 0h2M0 36.5h1m2 0h2m1 0h2m2 0h2m1 0h1m1 0h4m1 0h6m3 0h3m4 0h7m1 0h1M8 37.5h4m3 0h1m2 0h3m3 0h4m5 0h1m2 0h1m3 0h1m1 0h2M0 38.5h7m2 0h8m1 0h1m1 0h1m1 0h1m1 0h4m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h4M0 39.5h1m5 0h1m5 0h2m1 0h6m3 0h7m1 0h1m1 0h1m1 0h1m3 0h1m1 0h2M0 40.5h1m1 0h3m1 0h1m2 0h1m1 0h4m1 0h1m3 0h6m5 0h2m1 0h9M0 41.5h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h4m1 0h1m2 0h2m1 0h1m2 0h3m2 0h4m2 0h1m3 0h1M0 42.5h1m1 0h3m1 0h1m1 0h2m3 0h1m2 0h4m2 0h2m2 0h1m1 0h1m4 0h4m7 0h1M0 43.5h1m5 0h1m1 0h1m2 0h1m1 0h3m1 0h2m5 0h2m2 0h1m1 0h2m5 0h4m3 0h1M0 44.5h7m1 0h1m3 0h1m4 0h1m5 0h1m1 0h6m2 0h7<!--vb:45-->",
+        "startDate": "2026-12-19",
+        "status": "Live",
+        "tableLayoutImage": {
+          "alt": "Bonbonniere Tulum table map: Backstage, Diamond, Platinum, Gold, Silver and Green Room tables around the dance floor.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b4ef4623-0900-4bb9-6b51-a66068e84e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "tbeId": "TBE_44CMHW",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-alei19dec-ga-early",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 500,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-alei19dec-table-0",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Silver + 15% service",
+            "price": 30000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-alei19dec-table-1",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Gold + 15% service",
+            "price": 40000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-alei19dec-table-2",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Platinum + 15% service",
+            "price": 50000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-alei19dec-table-3",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Diamond + 15% service",
+            "price": 60000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-alei19dec-table-4",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Backstage + 15% service",
+            "price": 80000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          }
+        ],
+        "time": "22:00 - Late",
+        "url": null,
+        "venueName": "Bonbonniere Tulum",
+        "venueSlug": "bonbonniere",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j579ka7tgqxwdvq1mdbhb70qvh8kppc0",
+      "lastUpdated": "2026-12-08T17:04:38.751Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Renê and Javier Alei at the Hotel Zone's Indoor Club</h2>\n<p>On Saturday, December 19, Renê and Javier Alei take over Bonbonniere Tulum for a night of deep, hypnotic electronic sound. Javier Alei and Renê carry the night across the floor. The music starts from 10:00 PM and runs long, as a weekend night at this club does. General admission is on sale from MXN $500, with early-bird tickets at that price while they last. If you want to settle in for the night, tables run from MXN $30,000.</p>\n<h3>A Proper Nightclub With a Roof That Opens</h3>\n<p>Most of Tulum's big nights happen outdoors, in the jungle or on the sand. Bonbonniere is the exception: a red-lit indoor club at km 4 on the Tulum–Boca Paila road, with a retractable roof that opens to the sky and a Funktion-One sound system. In 2025 it entered DJ Mag's Top 100 Clubs poll for the first time, at No. 74, and the magazine called it the only true nightclub on Tulum's hotel strip. Mezzanine VIP tables sit over the dance floor, so the room works whether you came to dance or to hold a table above the crowd. It suits groups who want somewhere to go after dinner in the Hotel Zone.</p>\n<h3>House, Tech-House, Afro-House and Techno</h3>\n<p>The programme here runs on house, tech-house, Afro-house and techno, with some nights leaning more commercial. Residents such as Xandro and Cuevas play the room regularly, and the guest book is long: Maceo Plex, Jamie Jones, Claptone, Joseph Capriati, Michael Bibi, Kölsch, Carlita, Damian Lazarus and Lee Burridge have all played here. The biggest weeks come in early January, when Planet B takes over the club with multi-day lineups, and New Year's Eve is another of the season's peak nights. On those nights the floor fills up, the price climbs with the lineup, and getting in depends on arriving early. A December weekend like this one sits ahead of that rush, with the room already running on Funktion-One.</p>\n<h3>General Admission From MXN $500</h3>\n<p>The early-bird general ticket is MXN $500 and gets you entry to the venue at any time during the event. It does not include a table, drinks, tips or transport. This is the simplest way in: pay for your ticket online through the button on this page and arrive when you like. On a weekend night the floor fills up, so coming earlier gives you more room before the crowd builds.</p>\n<h3>Tables for Groups of Ten</h3>\n<p>Tables seat 10 guests and the price goes towards food and drink at your table. There are five tiers: Silver at MXN $30,000, Gold at MXN $40,000, Platinum at MXN $50,000, Diamond at MXN $60,000 and Backstage at MXN $80,000. Each adds a 15% service charge, and each includes entry for all 10 guests. Tables can't add extra guests, so a larger group needs a second table. The exact spot isn't guaranteed, but a table gives you a base above or beside the floor for the whole night. The bar runs spirits, champagne and cocktails, with cigars and food such as seafood and snacks. Book a table online through the button on this page.</p>\n<h3>Dress Code and Door Rules</h3>\n<p>The dress code is formal and elegant. No sandals, swimwear or sportswear, and men need closed shoes. Shorts, tank tops, caps and hats are turned away at the door. Entry is for guests aged 18 and over. Bring the physical card you paid with and a valid photo ID, as both are checked at the door.</p>\n<h3>Getting There and Planning Your Night</h3>\n<p>Bonbonniere sits on the Carretera Tulum–Boca Paila in the Hotel Zone, at km 4, a short taxi ride from downtown Tulum. Valet parking is available if you drive. Doors are from 10:00 PM, and the night runs late as it does on weekends here. Book your ticket or table in advance through the button on this page so you're set before you arrive.</p>",
+          "description": "Renê and Javier Alei take over Bonbonniere Tulum for a night of deep house and techno inside the Hotel Zone's only indoor electronic club.",
+          "hubBlurb": "<p><strong>Renê and Javier Alei play Bonbonniere Tulum on December 19.</strong> A weekend night of deep house and techno inside the Hotel Zone's only indoor club, under a retractable roof on Funktion-One. General admission or a table for ten, with doors from 10 PM.</p><p><strong>Date:</strong> Saturday, December 19, 2026, from 10:00 PM<br><strong>Lineup:</strong> Javier Alei, Renê<br><strong>Tickets:</strong> General · Early Bird MXN $500<br><strong>Tables:</strong> From MXN $30,000<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Renê & Javier Alei",
+          "slug": "rene-javier-alei-bonbonniere-tulum-2026",
+          "tableInformation": "<p>Table prices are before a 15% service charge. Each table includes entry for 10 guests, and the table price goes towards food and drink. Tables can't add guests: groups of more than 10 need a second table. A table's exact spot isn't guaranteed.</p>"
+        },
+        "es": {
+          "body": "<h2>Renê y Javier Alei en el Indoor Club de la Zona Hotelera</h2>\n<p>El sábado 19 de diciembre, Renê y Javier Alei se hacen con el Bonbonniere Tulum para ofrecer una noche de música electrónica profunda e hipnótica. Javier Alei y Renê animarán la noche en la pista de baile. La música comenzará a las 22:00 y se prolongará hasta bien entrada la madrugada, como es habitual en las noches de fin de semana en este club. Las entradas generales están a la venta a partir de 500 MXN, y las entradas anticipadas a ese precio hasta agotar existencias. Si quieres pasar allí toda la noche, las mesas cuestan a partir de 30 000 MXN.</p>\n<h3>Una discoteca de verdad con techo abatible</h3>\n<p>La mayoría de las grandes noches de Tulum tienen lugar al aire libre, en la selva o en la arena. Bonbonniere es la excepción: una discoteca cubierta iluminada con luces rojas situada en el km 4 de la carretera Tulum–Boca Paila, con un techo retráctil que se abre al cielo y un sistema de sonido Funktion-One. En 2025 entró por primera vez en la lista de los 100 mejores clubes de DJ Mag, en el puesto n.º 74, y la revista la calificó como la única discoteca auténtica de la zona hotelera de Tulum. Las mesas VIP del entrepiso se sitúan sobre la pista de baile, por lo que el local es ideal tanto si vienes a bailar como si prefieres sentarte en una mesa por encima de la multitud. Es perfecto para grupos que buscan un sitio al que ir después de cenar en la Zona Hotelera.</p>\n<h3>House, tech-house, afro-house y techno</h3>\n<p>La programación gira en torno al house, el tech-house, el afro-house y el techno, aunque algunas noches se inclinan hacia un estilo más comercial. Residentes como Xandro y Cuevas pinchan aquí habitualmente, y la lista de artistas invitados es larga: Maceo Plex, Jamie Jones, Claptone, Joseph Capriati, Michael Bibi, Kölsch, Carlita, Damian Lazarus y Lee Burridge han pinchado aquí. Las semanas más importantes llegan a principios de enero, cuando Planet B se hace cargo del club con carteles de varios días, y la Nochevieja es otra de las noches más destacadas de la temporada. En esas noches, la pista se llena, el precio sube en función del cartel y para entrar hay que llegar temprano. Un fin de semana de diciembre como este se sitúa justo antes de esa avalancha, con la sala ya sonando con Funktion-One.</p>\n<h3>Entrada general a partir de 500 MXN</h3>\n<p>La entrada general anticipada cuesta 500 MXN y te permite acceder al local en cualquier momento durante el evento. No incluye mesa, bebidas, propinas ni transporte. Esta es la forma más sencilla de entrar: paga tu entrada online a través del botón de esta página y llega cuando quieras. Las noches de fin de semana la pista se llena, así que llegar antes te permite disfrutar de más espacio antes de que se forme la multitud.</p>\n<h3>Mesas para grupos de diez</h3>\n<p>Las mesas tienen capacidad para 10 comensales y el precio se destina a la comida y la bebida de tu mesa. Hay cinco categorías: Plata a 30.000 MXN, Oro a 40.000 MXN, Platino a 50.000 MXN, Diamante a 60.000 MXN y Backstage a 80.000 MXN. A cada uno se le añade un 15 % en concepto de servicio, y todos incluyen la entrada para los 10 invitados. No se pueden añadir invitados adicionales a las mesas, por lo que un grupo más numeroso necesitará una segunda mesa. No se garantiza la ubicación exacta, pero una mesa te asegura un sitio fijo sobre o junto a la pista durante toda la noche. El bar ofrece licores, champán y cócteles, además de puros y comida, como marisco y aperitivos. Reserva una mesa en línea a través del botón de esta página.</p>\n<h3>Código de vestimenta y normas de acceso</h3>\n<p>El código de vestimenta es formal y elegante. No se admiten sandalias, ropa de baño ni ropa deportiva, y los hombres deben llevar calzado cerrado. No se permite la entrada con pantalones cortos, camisetas sin mangas, gorras ni sombreros. La entrada es para mayores de 18 años. Trae la tarjeta física con la que pagaste y un documento de identidad válido con fotografía, ya que ambos se comprueban en la puerta.</p>\n<h3>Cómo llegar y planificar tu noche</h3>\n<p>Bonbonniere se encuentra en la Carretera Tulum–Boca Paila, en la Zona Hotelera, en el km 4, a un corto trayecto en taxi del centro de Tulum. Hay servicio de aparcacoches disponible si vienes en coche. Las puertas se abren a las 22:00 h, y la noche se alarga hasta tarde, como suele ocurrir aquí los fines de semana. Reserva tu entrada o mesa con antelación a través del botón de esta página para tenerlo todo listo antes de llegar.</p>",
+          "description": "Renê y Javier Alei se hacen cargo de Bonbonniere Tulum para ofrecer una noche de deep house y techno en la única discoteca de música electrónica cubierta de la Zona Hotelera.",
+          "hubBlurb": "<p><strong>Renê y Javier Alei pinchan en Bonbonniere Tulum el 19 de diciembre.</strong> Una noche de fin de semana de deep house y techno en la única discoteca cubierta de la Zona Hotelera, bajo un techo retráctil y con equipo Funktion-One. Entrada general o mesa para diez personas; apertura de puertas a las 22:00 h.</p><p><strong>Fecha:</strong> sábado, 19 de diciembre de 2026, a partir de las 22:00 h<br><strong>Cartel:</strong> Javier Alei, Renê<br><strong>Entradas:</strong> General · Venta anticipada: 500 MXN<br><strong>Mesas:</strong> a partir de 30 000 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Renê & Javier Alei",
+          "slug": "rene-javier-alei-bonbonniere-tulum-2026",
+          "tableInformation": "<p>Los precios de las mesas no incluyen el 15 % de cargo por servicio. Cada mesa incluye la entrada para 10 comensales, y el precio de la mesa se destina a comida y bebida. No se pueden añadir comensales adicionales a una mesa: los grupos de más de 10 personas deben reservar una segunda mesa. No se garantiza la ubicación exacta de la mesa.</p>"
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
