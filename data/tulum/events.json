@@ -1,7 +1,81 @@
 {
-  "syncedAt": "2026-12-10T16:00:44.556Z",
+  "syncedAt": "2026-12-10T19:33:15.544Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/sbqm5cm2",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "Free",
+        "endDate": "2026-12-11T23:59",
+        "eventType": "Rooftop",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/947bec1d-8de5-4f70-7038-d8dca19ca700/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "BIENK",
+          "CHANNEL FREED",
+          "LATAM"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m2 0h2m1 0h1m3 0h1m2 0h2m2 0h1m4 0h7M0 1.5h1m5 0h1m2 0h2m2 0h2m4 0h2m1 0h1m3 0h1m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m1 0h3m1 0h1m2 0h4m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m5 0h2m2 0h1m4 0h1m2 0h2m4 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h1m6 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h1m1 0h2m6 0h1m1 0h2m1 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h2m1 0h4m2 0h1m2 0h1m2 0h1m1 0h2M0 8.5h2m1 0h2m1 0h1m2 0h3m2 0h1m2 0h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m5 0h1M0 9.5h3m1 0h2m2 0h2m2 0h3m3 0h2m3 0h1m2 0h2m1 0h1m1 0h2m2 0h1M1 10.5h2m1 0h1m1 0h3m2 0h1m3 0h2m1 0h1m1 0h4m3 0h4m2 0h4M2 11.5h2m1 0h1m1 0h2m2 0h2m4 0h1m1 0h2m5 0h3m1 0h1m3 0h1M0 12.5h1m1 0h1m2 0h2m3 0h3m3 0h1m2 0h2m5 0h2m2 0h2m1 0h1m1 0h2M1 13.5h1m2 0h2m4 0h1m2 0h4m1 0h1m1 0h2m5 0h2m3 0h4M0 14.5h4m2 0h1m4 0h5m2 0h4m3 0h3m1 0h1m2 0h1m2 0h2M0 15.5h1m3 0h2m2 0h4m15 0h1m1 0h2m1 0h1m1 0h1m1 0h1M0 16.5h3m1 0h1m1 0h3m1 0h1m3 0h3m3 0h1m3 0h2m2 0h4m1 0h4M2 17.5h1m2 0h1m5 0h3m1 0h1m2 0h4m4 0h1m4 0h1m1 0h1M0 18.5h4m1 0h4m1 0h2m3 0h3m1 0h1m1 0h1m1 0h5m2 0h1m5 0h1M0 19.5h1m4 0h1m2 0h2m2 0h1m1 0h1m1 0h1m5 0h1m2 0h1m2 0h3m2 0h1m2 0h1M1 20.5h1m2 0h3m3 0h1m1 0h3m1 0h2m1 0h1m6 0h1m1 0h5m2 0h2M0 21.5h5m4 0h1m4 0h2m3 0h1m2 0h2m3 0h1m4 0h4M2 22.5h2m2 0h1m2 0h1m2 0h1m1 0h5m2 0h3m1 0h3m1 0h3m1 0h1m2 0h1M1 23.5h1m2 0h2m1 0h1m1 0h2m3 0h1m2 0h2m4 0h1m8 0h5M5 24.5h2m1 0h2m3 0h3m3 0h2m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1M0 25.5h1m2 0h1m3 0h1m1 0h2m1 0h1m2 0h2m1 0h1m3 0h2m3 0h2m3 0h2m1 0h1M0 26.5h7m1 0h3m3 0h3m1 0h2m4 0h1m1 0h2m1 0h1m1 0h3m1 0h2M0 27.5h1m2 0h1m1 0h1m2 0h3m1 0h3m5 0h1m1 0h2m5 0h3m2 0h1m1 0h1M0 28.5h1m1 0h1m1 0h1m1 0h2m1 0h4m2 0h2m5 0h4m1 0h9M8 29.5h2m1 0h1m3 0h1m2 0h3m1 0h1m1 0h1m2 0h2m3 0h2m1 0h1M0 30.5h7m2 0h1m2 0h4m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h1M0 31.5h1m5 0h1m4 0h1m1 0h1m2 0h1m5 0h1m2 0h1m1 0h2m3 0h2M0 32.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m3 0h1m2 0h1m3 0h1m1 0h8M0 33.5h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h2m1 0h1m2 0h3m1 0h3m2 0h1m2 0h1m1 0h2M0 34.5h1m1 0h3m1 0h1m4 0h1m1 0h1m1 0h1m4 0h1m1 0h4m2 0h1m2 0h3m2 0h1M0 35.5h1m5 0h1m1 0h2m1 0h3m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m1 0h3m1 0h4M0 36.5h7m1 0h2m1 0h3m2 0h1m2 0h1m3 0h2m2 0h3m1 0h1m1 0h1m2 0h1<!--vb:37-->",
+        "startDate": "2026-12-11",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_6QX3CM",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "m8wNznAQtudjRCq7Bd1fvBdB/so4tAlEqjqo3bfI8F+VgEm6mjy0XDL306ZChmu0Q56AAXtHDnn7LERGBQtq3Q==",
+            "isTable": false,
+            "name": "Free Welcome Drink",
+            "price": 0,
+            "priceWithFees": 0,
+            "replacementText": "Free",
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          }
+        ],
+        "time": "12:00 - 22:00",
+        "url": "https://tf.link/sbqm5cm2",
+        "venueName": "Hunab Rooftop Bar",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j5713t1gzedcna3ct892j5gqkx8kvrhk",
+      "lastUpdated": "2026-12-10T19:32:52.035Z",
+      "locales": {
+        "en": {
+          "body": "<h2>A Free Rooftop Brunch Party in Aldea Zama</h2><p>Tu Brunch takes its daytime party to Hunab Rooftop for a Friday that runs from noon to 10pm. The format is simple: open decks through the afternoon, then booked DJ sets into the evening, all on a rooftop in Aldea Zama. Entry is free, and every free ticket comes with a welcome drink included. You can come to play a set, meet our team, or just bring your friends and stay for sunset. Reserve your free ticket above to lock in the welcome drink.</p><h3>What Tu Brunch Is</h3><p>Tu Brunch is a daytime brunch party built around food, DJs and a social crowd, running from late morning into the afternoon and, on this rooftop edition, on into the evening. The character is beach-club and Sunday-brunch in feel — relaxed, international, built around sunset and dancing rather than a late-night club. The music stays in house, deep house, organic house and afro house. This pop-up brings that idea up to a Tulum rooftop for one Friday.</p><h3>Know Before You Go</h3><p>Hunab Rooftop sits on Av. Cobá in Aldea Zama, Tulum. Open decks run noon to 6pm; booked DJ sets run 6pm to 10pm. Entry is free and includes a welcome drink when you reserve your ticket above. Note that all tickets are non-refundable and final, and by attending you accept that the event may be photographed and recorded for promotional use. Reserve your free ticket above and head up to the rooftop.</p>",
+          "description": "Tu Brunch brings open decks, a free welcome drink and evening sets from Bienk, Channel Freed and LATAM to a Tulum rooftop that runs noon to 10pm.",
+          "hubBlurb": "<p><strong>Tu Brunch takes over Hunab Rooftop in Aldea Zama on December 11.</strong> A free daytime party running noon to 10pm, with open decks all afternoon and evening house sets from Bienk, Channel Freed and LATAM. Every free ticket includes a welcome drink, and the rooftop doubles as a networking space for DJs and music lovers through the day.</p><p><strong>Date:</strong> Friday, December 11, 2026, from 12:00 PM<br><strong>Lineup:</strong> BIENK, CHANNEL FREED, LATAM<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Tu Brunch Pop Up",
+          "slug": "tu-brunch-pop-up",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Una fiesta de brunch gratuita de Rooftop en Aldea Zama</h2><p>Tu Brunch lleva su fiesta diurna a Hunab Rooftop para un viernes que se prolongará desde el mediodía hasta las 22:00. El formato es sencillo: sesiones de DJ abiertas durante la tarde y, a partir de la noche, sesiones de DJ contratados, todo ello en una rooftop en Aldea Zama. La entrada es gratuita y cada entrada gratuita incluye una copa de bienvenida. Puedes venir a pinchar, conocer a nuestro equipo o simplemente traer a tus amigos y quedarte hasta la puesta de sol. Reserva tu entrada gratuita más arriba para asegurarte la copa de bienvenida.</p><h3>¿Qué es Tu Brunch?</h3><p>Tu Brunch es una fiesta de brunch diurna centrada en la comida, los DJ y un ambiente sociable, que se celebra desde última hora de la mañana hasta bien entrada la tarde y, en esta edición de rooftop, se prolonga hasta la noche. El ambiente es el de un club de playa y un brunch dominical: relajado, internacional, centrado en la puesta de sol y el baile, más que en una discoteca nocturna. La música se centra en house, deep house, organic house y afro house. Este evento pop-up traslada esa idea a un rooftop de Tulum durante un viernes.</p><h3>Lo que debes saber antes de ir</h3><p>Hunab Rooftop se encuentra en la Av. Cobá, en Aldea Zama, Tulum. Las terrazas abiertas están disponibles desde el mediodía hasta las 18:00 h; las sesiones de DJ programadas tienen lugar de 18:00 a 22:00 h. La entrada es gratuita e incluye una bebida de bienvenida al reservar tu entrada más arriba. Ten en cuenta que todas las entradas son no reembolsables y definitivas, y que al asistir aceptas que el evento pueda ser fotografiado y grabado con fines promocionales. Reserva tu entrada gratuita más arriba y acércate al rooftop.</p>",
+          "description": "Tu Brunch ofrece terrazas al aire libre, una copa de bienvenida gratuita y sesiones nocturnas a cargo de Bienk, Channel Freed y LATAM en un rooftop de Tulum que está abierto desde las 12 del mediodía hasta las 22:00.",
+          "hubBlurb": "<p><strong>Tu Brunch se hace con el control de Hunab Rooftop en Aldea Zama el 11 de diciembre.</strong> Una fiesta diurna gratuita que se celebrará desde el mediodía hasta las 22:00 h, con sesiones de house en las cabinas abiertas durante toda la tarde y la noche a cargo de Bienk, Channel Freed y LATAM. Cada entrada gratuita incluye una copa de bienvenida, y el rooftop servirá también como espacio de encuentro para DJ y amantes de la música durante todo el día.</p><p><strong>Fecha:</strong> viernes, 11 de diciembre de 2026, a partir de las 12:00 h<br><strong>Cartel:</strong> BIENK, CHANNEL FREED, LATAM<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Tu Brunch Pop Up",
+          "slug": "tu-brunch-pop-up",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
