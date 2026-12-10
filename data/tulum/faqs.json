@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T20:44:13.480Z",
+  "syncedAt": "2026-12-10T04:29:27.440Z",
   "citySlug": "tulum",
   "faqs": [
     {
@@ -9965,6 +9965,116 @@
         "es": {
           "answer": "UX Arena abre sus puertas en Nochevieja, el 31 de diciembre de 2026, con la temporada del décimo aniversario de Zamna Tulum, que se prolongará durante seis noches hasta el 10 de enero de 2027. Las puertas para los espectáculos de inauguración se abrirán a las 10:00.",
           "name": "¿A qué hora abre UX Arena?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "does-kuul-beach-club-have-a-minimum-spend"
+      },
+      "convexId": "k57e2eaq2y24vqty769d55c3ch8kt93s",
+      "lastUpdated": "2026-12-10T04:13:55.298Z",
+      "locales": {
+        "en": {
+          "answer": "No. There is no minimum spend for a regular beach-club day, so you can order as little or as much as you like. Booking a sunbed ahead is still wise on busy weekends and in high season.",
+          "name": "Does Kuul Beach Club have a minimum spend?"
+        },
+        "es": {
+          "answer": "No. No hay un gasto mínimo para una jornada normal en el club de playa, así que puedes pedir lo poco o lo mucho que quieras. No obstante, es recomendable reservar una tumbona con antelación los fines de semana con mucha afluencia y en temporada alta.",
+          "name": "¿Hay un gasto mínimo en Kuul Beach Club?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "is-kuul-beach-club-family-friendly"
+      },
+      "convexId": "k574k4rgcfj23phxq5h3gedk958ktt1h",
+      "lastUpdated": "2026-12-10T04:13:55.298Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. Children are welcome, which sets it apart from much of the Hotel Zone, and there is a swimming pool alongside the beach. Prices are gentle, with drinks coming in under 10 USD.",
+          "name": "Is Kuul Beach Club family-friendly?"
+        },
+        "es": {
+          "answer": "Sí. Se admiten niños, lo que lo distingue de gran parte de la Zona Hotelera, y hay una piscina junto a la playa. Los precios son asequibles, y las bebidas cuestan menos de 10 USD.",
+          "name": "¿Es Kuul Beach Club un sitio apto para toda la familia?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "what-are-the-opening-hours-at-kuul-beach-club"
+      },
+      "convexId": "k579e79mr1gc9dq945933y72gh8kvrgv",
+      "lastUpdated": "2026-12-10T04:13:55.298Z",
+      "locales": {
+        "en": {
+          "answer": "The club is open every day from 10 AM to 7 PM. Music runs through the afternoon toward sunset rather than into a late-night club programme.",
+          "name": "What are the opening hours at Kuul Beach Club?"
+        },
+        "es": {
+          "answer": "El club abre todos los días de 10:00 a 19:00. La música se prolonga durante toda la tarde hasta el atardecer, en lugar de continuar con un programa nocturno.",
+          "name": "¿Cuál es el horario de apertura de Kuul Beach Club?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "does-kuul-beach-club-host-festival-events"
+      },
+      "convexId": "k57f2m5fsgxgw99x01a0z183s18kv3rn",
+      "lastUpdated": "2026-12-10T04:13:55.298Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. In January 2027 it hosts the Tuluminecto New Year's Day Day Party on January 1 and the Solar realm of 7 Realms with Alex Wann on January 5. These are separate ticketed events you can book through Tulum Bible.",
+          "name": "Does Kuul Beach Club host festival events?"
+        },
+        "es": {
+          "answer": "Sí. En enero de 2027 acogerá la fiesta de Año Nuevo Tuluminecto el 1 de enero y el evento Solar Realm of 7 Realms con Alex Wann el 5 de enero. Se trata de eventos independientes para los que hay que comprar entrada y que puedes reservar a través de Tulum Bible.",
+          "name": "¿Organiza Kuul Beach Club eventos de festivales?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "is-there-parking-at-kuul-beach-club"
+      },
+      "convexId": "k574cspz1j54txyzd8e72tc1d58kv0t1",
+      "lastUpdated": "2026-12-10T04:13:55.298Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. Free parking is available on site, and the venue is wheelchair accessible with step-free access.",
+          "name": "Is there parking at Kuul Beach Club?"
+        },
+        "es": {
+          "answer": "Sí. Hay aparcamiento gratuito en el recinto, y el recinto está adaptado para sillas de ruedas, con acceso sin escalones.",
+          "name": "¿Hay aparcamiento en Kuul Beach Club?"
         }
       }
     }
