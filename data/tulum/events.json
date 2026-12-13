@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13T02:39:13.811Z",
+  "syncedAt": "2026-12-13T02:43:51.347Z",
   "citySlug": "tulum",
   "events": [
     {
@@ -168,6 +168,176 @@
           "hubBlurb": "<p><strong>Tu Brunch lleva su Out of Office Sunday a Tulumania Beach Club el 20 de diciembre.</strong> Una fiesta dominical a la luz del día a orillas de la playa de Tulum, con brunch, tumbonas y DJ que pincharán house, deep house, organic y afro house desde primera hora de la tarde hasta la puesta de sol. Reserva una mesa o una tumbona y te devolveremos el importe íntegro en forma de crédito para gastar en el bar.</p><p><strong>Fecha:</strong> domingo, 20 de diciembre de 2026, a partir de las 11:00 h<br><strong>Entradas:</strong> desde 199 MXN · Precio en taquilla: 299 MXN<br><strong>Mesas:</strong> desde 1.000 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
           "name": "Tu Brunch · Out of Office",
           "slug": "tu-brunch-sunday-20dec2026",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/httaexbe",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "Free",
+        "endDate": "2026-12-27T18:59",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/fe1b9765-c94e-4b28-6ef7-105489294000/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": null,
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m1 0h1m1 0h2m2 0h6m1 0h1m2 0h1m1 0h1m1 0h7M0 1.5h1m5 0h1m2 0h4m1 0h1m2 0h2m1 0h1m1 0h5m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h3m2 0h4m1 0h3m1 0h1m1 0h2m4 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h4m4 0h1m1 0h1m1 0h5m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h3m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h2m5 0h4m1 0h1m1 0h1m5 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m1 0h1m1 0h5m3 0h3m2 0h2M0 8.5h4m2 0h1m1 0h1m1 0h3m1 0h2m1 0h5m1 0h1m2 0h4m2 0h3m1 0h1M1 9.5h5m1 0h2m1 0h1m1 0h2m1 0h2m1 0h6m4 0h2m1 0h1m1 0h3M3 10.5h1m1 0h3m1 0h4m3 0h1m3 0h1m1 0h3m3 0h1m3 0h1m1 0h2M0 11.5h1m4 0h1m1 0h1m1 0h2m2 0h1m4 0h1m1 0h1m2 0h6m5 0h3M1 12.5h3m2 0h3m1 0h1m1 0h3m2 0h1m4 0h2m1 0h1m1 0h8m1 0h1M0 13.5h1m2 0h3m2 0h5m1 0h4m1 0h3m1 0h3m1 0h8m1 0h1M3 14.5h1m1 0h2m1 0h1m1 0h2m1 0h2m4 0h2m3 0h3m4 0h1m1 0h1m1 0h1M4 15.5h1m4 0h3m2 0h3m3 0h3m3 0h1m1 0h3m1 0h2m2 0h1M2 16.5h7m3 0h1m1 0h1m1 0h1m1 0h1m1 0h2m3 0h1m1 0h2m5 0h2M0 17.5h1m4 0h1m1 0h1m2 0h1m4 0h1m1 0h1m2 0h2m1 0h4m3 0h1m2 0h1m1 0h2M3 18.5h2m1 0h1m1 0h1m1 0h1m2 0h3m4 0h3m1 0h1m2 0h6m1 0h3M0 19.5h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h2m1 0h4m2 0h3m3 0h1m2 0h1m1 0h1m1 0h1M0 20.5h2m4 0h1m1 0h2m3 0h7m1 0h1m2 0h1m1 0h4m1 0h3m1 0h1M0 21.5h1m3 0h2m2 0h1m7 0h1m2 0h3m1 0h1m2 0h1m1 0h2m5 0h1M1 22.5h3m1 0h4m5 0h1m1 0h2m4 0h5m2 0h3M0 23.5h4m1 0h1m2 0h2m1 0h4m4 0h1m4 0h2m5 0h4M0 24.5h1m4 0h2m1 0h1m2 0h1m3 0h3m4 0h1m3 0h5m1 0h5M1 25.5h1m1 0h1m1 0h1m1 0h5m1 0h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h7m2 0h1M1 26.5h6m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m4 0h1m4 0h2m2 0h1M0 27.5h1m3 0h2m1 0h2m3 0h2m1 0h2m4 0h1m1 0h1m2 0h3m2 0h3m2 0h1M2 28.5h1m1 0h3m2 0h1m1 0h1m4 0h1m1 0h1m2 0h3m1 0h1m2 0h5m1 0h3M8 29.5h1m3 0h2m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m3 0h2m2 0h1M0 30.5h7m4 0h2m2 0h2m1 0h1m1 0h3m2 0h1m2 0h1m1 0h1m1 0h5M0 31.5h1m5 0h1m2 0h2m1 0h1m3 0h4m2 0h3m2 0h2m3 0h2m1 0h2M0 32.5h1m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1m1 0h2m1 0h2m4 0h1m1 0h5m3 0h1M0 33.5h1m1 0h3m1 0h1m1 0h2m2 0h3m3 0h1m1 0h1m2 0h1m1 0h1m2 0h3m1 0h1m1 0h3M0 34.5h1m1 0h3m1 0h1m1 0h6m4 0h1m1 0h4m1 0h1m1 0h6M0 35.5h1m5 0h1m1 0h1m6 0h1m2 0h3m1 0h1m1 0h4m1 0h1m3 0h2M0 36.5h7m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h4m1 0h2m1 0h5<!--vb:37-->",
+        "startDate": "2026-12-27",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_DJSNRQ",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "7LUTT2cAN6i19ajIkFX6MYOlx/SBnQE7Cu/IbQk23yt6QXwMKOd0YPsP5+uTkFH01DxYlqTGvLcNKutPI1smyg==",
+            "isTable": true,
+            "maxGuests": 2,
+            "minGuests": 1,
+            "name": "Single Sunbed",
+            "price": 1000,
+            "priceWithFees": 1100,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "nq9o7PWm0NJSwhhiu4kRpNYU6b/tp6TuEBITRSkM7SiO0t1qBsYNSoal60uXv2kKFOsWTWjxAB9HfnZeYt5gOQ==",
+            "isTable": false,
+            "name": "Free Before 1pm",
+            "price": 0,
+            "priceWithFees": 0,
+            "replacementText": "Free",
+            "sortOrder": 2,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "1R/LUeE8ionrqCf+wHh/CsYuNKpwE6e7knQd7axWiXQY7zJ9rLdNuTxUdt6ZGFzy4x2RQwbsy685ARYdMbnw4g==",
+            "isTable": false,
+            "name": "Advanced Ticket",
+            "price": 199,
+            "priceWithFees": 239,
+            "sortOrder": 3,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "gYEL/8XFgXimDliCmvwSkbJVhMM/4cs1wgsRdUpjpynLM7ptDlSRNVZsLXsCCFbI/X5oU3YkgRt0kwFG1NE1RQ==",
+            "isTable": true,
+            "maxGuests": 4,
+            "minGuests": 2,
+            "name": "Double Sunbed",
+            "price": 2000,
+            "priceWithFees": 2200,
+            "sortOrder": 4,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "EjSh9PD+I0Xgry+u5bLGJONJSZjNMGrNy62eiFCoA1hFBNdmaenRdOadJyFe/8jqLgwnSSp5SCgU80Q7vJksPA==",
+            "isTable": true,
+            "maxGuests": 5,
+            "minGuests": 3,
+            "name": "Lounge B (+VIP)",
+            "price": 3000,
+            "priceWithFees": 3300,
+            "sortOrder": 5,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "kUAPyjyYjLNLVgfK7T5ZWKxw0fChcJGUg7W7fIrOCdVVI1E8I3Tr5v8FElV0LS1HZ/Hwxs6ITtBZkr4/Msb+qg==",
+            "isTable": false,
+            "name": "Door Price",
+            "price": 299,
+            "priceWithFees": 339,
+            "sortOrder": 6,
+            "status": "upcoming",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "9g6uUK7Fx3xvJrvJ20wv/3JQBzvQwsA3FT05eTO6fOvGbexcSVf+T1DzxWjd+V0RQgxGzTwyOM/etgXSEWZKgA==",
+            "isTable": true,
+            "maxGuests": 8,
+            "minGuests": 6,
+            "name": "Lounge A",
+            "price": 6000,
+            "priceWithFees": 6600,
+            "sortOrder": 7,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "1Ho0ft7Fo0KwErhv6QPnTAjx3tlY3VDYKstlVvbJj3Ye3Pk76FxDQu0nqkBS7gYiRLbZ1rDXpgAp0Wth3fZlgw==",
+            "isTable": true,
+            "maxGuests": 8,
+            "minGuests": 6,
+            "name": "Backstage Silver",
+            "price": 9000,
+            "priceWithFees": 9900,
+            "sortOrder": 8,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "AAYqIw2+eARFbbrX+7VO9/PVJe8O4NnToG5Yng7H4OXCmeGLnGZckzEdroTSG1BvsfuuTzAaXIHHa+6B8ZqfZA==",
+            "isTable": true,
+            "maxGuests": 8,
+            "minGuests": 6,
+            "name": "Backstage Gold",
+            "price": 12000,
+            "priceWithFees": 12960,
+            "sortOrder": 9,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          }
+        ],
+        "time": "11:00 - 18:00",
+        "url": "https://tf.link/httaexbe",
+        "venueName": "TULUMANIA BEACH CLUB",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j570n3pff1w7pw3s2nqfvydf7x8m14gp",
+      "lastUpdated": "2026-12-13T02:43:33.067Z",
+      "locales": {
+        "en": {
+          "body": "<h2>The Last Sunday of the Season on the Sand</h2>\n<p>Tu Brunch closes 2026 with One Last Dance on the last Sunday of the year, right on the beach at Tulumania. It is Tulum's Sunday day party: you come early, settle into a sunbed by the sea, and ease into the afternoon as the DJs take over. Doors open at 11:00 and the music runs until 18:00, so there is time for brunch and a slow start before the dance floor fills. This is the final edition of the season, and the format is built around daylight rather than the small hours — from the sea to sunset, then home. Entry is free, with general admission from MXN $239.</p>\n<h3>House and Afro House From Sea to Sunset</h3>\n<p>The sound is daytime house in all its shades — house, deep house, organic house and afro house, matched to a beach that faces the water. DJ sets start at 1 PM, so the first two hours are for brunch, a drink and a spot in the sun before the music begins. As the afternoon runs on, the tempo builds and the crowd moves from the sunbeds onto the dance floor, finishing in the light of sunset. It draws an international Sunday crowd that treats the day as one long session rather than a late night out.</p>\n<h3>Your Reservation Becomes Your Tab</h3>\n<p>The reservation system is simple: what you pay for a table or sunbed comes back to you as consumption credit, and it includes entry for your group. A Double Sunbed for two costs MXN $2,000, covers entry for both guests, and gives you MXN $2,000 to spend at the venue. A 15% service charge and tip is not included in the reservation prices for tables and sunbeds. Prices may rise with demand and reservations are subject to availability, so the figure you book is the current price. Sunbeds are limited.</p>\n<h3>Choosing Your Spot</h3>\n<p>There is a tier for every size of group. Backstage Gold seats six for MXN $12,000 and is the closest position to the DJ, with a direct view of the performance, carrying MXN $12,000 in credit. Backstage Silver also seats six for MXN $9,000 with backstage access and MXN $9,000 in credit, while Lounge A gives six guests a comfortable base for MXN $6,000 and MXN $6,000 to spend. Lounge B is a smaller space for three at MXN $3,000 with MXN $3,000 credit. For couples and solo guests there is the Double Sunbed at MXN $2,000 for two and the Single Sunbed at MXN $1,000 for one, each with entry and matching credit included.</p>\n<h3>Plan Your Sunday</h3>\n<p>Tulumania sits on the Tulum beachfront, with multiple bars and beachfront spaces across the day. Arrive from 11:00 to claim your sunbed and have brunch before the DJs begin at 1 PM, then stay through to the 18:00 finish for the sunset stretch. All sales are final and non-refundable, so book the spot you want once you are sure of your plans. Sunbeds are limited for this closing edition — reserve your place here to lock in the current price and your group's entry.</p>",
+          "description": "Tu Brunch is Tulumania's Sunday day party on Tulum beachfront, with house, deep house and afro house running from brunch and sunbeds into sunset.",
+          "hubBlurb": "<p><strong>Tu Brunch closes the season with One Last Dance at Tulumania on December 27.</strong> Tulum's Sunday day party returns to the Tulumania beachfront for the last Sunday of 2026, with house, deep house and afro house from brunch into sunset. Reserve a sunbed or table and your full spend comes back as consumption credit, with entry included for your group.</p><p><strong>Date:</strong> Sunday, December 27, 2026, from 11:00 AM<br><strong>Tickets:</strong> From MXN $199 · Door Price MXN $299<br><strong>Tables:</strong> From MXN $1,000<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Tu Brunch · One Last Dance",
+          "slug": "tu-brunch-sunday-27dec2026",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>El último domingo de la temporada en la arena</h2>\n<p>Tu Brunch cierra 2026 con One Last Dance el último domingo del año, justo en la playa de Tulumania. Es la fiesta dominical de Tulum: llegas temprano, te acomodas en una tumbona junto al mar y te relajas mientras los DJ se hacen cargo de la música. Las puertas se abren a las 11:00 y la música suena hasta las 18:00, así que hay tiempo para el brunch y para empezar con calma antes de que se llene la pista de baile. Esta es la última edición de la temporada, y el formato se centra en la luz del día en lugar de en la madrugada: desde el mar hasta la puesta de sol, y luego a casa. La entrada es gratuita, con un precio de entrada general a partir de 239 MXN.</p>\n<h3>House y Afro House, desde el mar hasta la puesta de sol</h3>\n<p>El sonido es house diurno en todas sus variantes —house, deep house, organic house y afro house—, a la medida de una playa frente al mar. Las sesiones de los DJ comienzan a las 13:00, así que las dos primeras horas son para el brunch, tomar algo y disfrutar del sol antes de que empiece la música. A medida que avanza la tarde, el ritmo se intensifica y el público se traslada de las tumbonas a la pista de baile, para terminar bajo la luz del atardecer. Atrae a un público internacional los domingos que vive el día como una larga sesión en lugar de una salida nocturna.</p>\n<h3>Tu reserva se convierte en tu cuenta</h3>\n<p>El sistema de reservas es sencillo: lo que pagas por una mesa o una tumbona te devuelve en forma de crédito para consumo, e incluye la entrada para tu grupo. Una tumbona doble para dos personas cuesta 2.000 MXN, cubre la entrada para ambos invitados y te da 2.000 MXN para gastar en el local. El 15 % en concepto de servicio y propina no está incluido en los precios de reserva de mesas y tumbonas. Los precios pueden aumentar en función de la demanda y las reservas están sujetas a disponibilidad, por lo que la cifra que reserves es el precio actual. Las tumbonas son limitadas.</p>\n<h3>Elige tu sitio</h3>\n<p>Hay una categoría para cada tamaño de grupo. Backstage Gold tiene capacidad para seis personas por 12 000 MXN y es la zona más cercana al DJ, con vista directa al espectáculo, e incluye un crédito de 12 000 MXN. La zona Backstage Silver también tiene capacidad para seis personas por 9.000 MXN, con acceso al backstage y 9.000 MXN en crédito, mientras que el Lounge A ofrece a seis invitados un espacio cómodo por 6.000 MXN y 6.000 MXN para gastar. El Lounge B es un espacio más reducido para tres personas por 3.000 pesos mexicanos, con 3.000 pesos mexicanos de crédito. Para parejas e invitados que viajan solos, está la tumbona doble a 2.000 pesos mexicanos para dos personas y la tumbona individual a 1.000 pesos mexicanos para una persona, ambas con entrada y crédito correspondiente incluidos.</p>\n<h3>Planifica tu domingo</h3>\n<p>Tulumania se encuentra en primera línea de playa en Tulum, con múltiples bares y espacios frente al mar a lo largo del día. Llega a partir de las 11:00 para reservar tu tumbona y disfrutar de un brunch antes de que los DJ empiecen a las 13:00; luego quédate hasta las 18:00, hora de cierre, para disfrutar de la puesta de sol. Todas las ventas son definitivas y no reembolsables, así que reserva la plaza que desees en cuanto tengas claros tus planes. Las tumbonas son limitadas para esta edición de clausura: reserva tu plaza aquí para asegurarte el precio actual y la entrada de tu grupo.</p>",
+          "description": "Tu Brunch es la fiesta dominical de Tulumania en primera línea de playa de Tulum, con música house, deep house y afro house que te acompañará desde el brunch y las tumbonas hasta la puesta de sol.",
+          "hubBlurb": "<p><strong>Tu Brunch cierra la temporada con One Last Dance en Tulumania el 27 de diciembre.</strong> La fiesta dominical de Tulum vuelve a la playa de Tulumania el último domingo de 2026, con música house, deep house y afro house desde la hora del brunch hasta la puesta de sol. Reserva una tumbona o una mesa y te devolveremos el importe total en crédito para consumición, con la entrada incluida para tu grupo.</p><p><strong>Fecha:</strong> domingo, 27 de diciembre de 2026, a partir de las 11:00 h<br><strong>Entradas:</strong> desde 199 MXN · Precio en taquilla: 299 MXN<br><strong>Mesas:</strong> desde 1.000 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Tu Brunch · One Last Dance",
+          "slug": "tu-brunch-sunday-27dec2026",
           "tableInformation": ""
         }
       }
