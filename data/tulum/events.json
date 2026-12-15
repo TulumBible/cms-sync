@@ -1,7 +1,81 @@
 {
-  "syncedAt": "2026-12-15T06:59:47.246Z",
+  "syncedAt": "2026-12-15T07:03:13.229Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/eyxfv0eg",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "USD $87",
+        "endDate": "2027-01-13T23:59",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/77625d5c-960d-46ab-6835-5f37e9435800/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "ROBAG WRUHME",
+          "ACID PAULI",
+          "VOMEE",
+          "GIL MONTIEL"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m2 0h2m1 0h1m3 0h1m2 0h2m2 0h1m4 0h7M0 1.5h1m5 0h1m2 0h2m2 0h2m4 0h2m1 0h1m3 0h1m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m1 0h3m1 0h1m2 0h4m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m5 0h2m2 0h1m4 0h1m2 0h2m4 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h1m6 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h1m1 0h2m6 0h1m1 0h2m1 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h2m1 0h4m2 0h1m2 0h1m2 0h1m1 0h2M0 8.5h2m1 0h2m1 0h1m2 0h3m2 0h1m2 0h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m5 0h1M0 9.5h2m3 0h1m1 0h2m3 0h3m3 0h2m3 0h1m2 0h2m1 0h1m1 0h2m2 0h1M1 10.5h3m2 0h2m2 0h2m3 0h2m1 0h1m1 0h4m3 0h3m1 0h6M0 11.5h2m1 0h2m2 0h1m2 0h3m4 0h1m1 0h2m5 0h5m1 0h1m1 0h1M0 12.5h4m1 0h2m1 0h1m2 0h2m3 0h1m2 0h2m5 0h2m2 0h1m2 0h1m1 0h2M0 13.5h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h4m1 0h1m1 0h2m5 0h2m3 0h4M1 14.5h2m1 0h6m1 0h5m2 0h4m3 0h3m1 0h2m4 0h2M0 15.5h1m1 0h4m1 0h1m1 0h3m15 0h1m3 0h2m1 0h1m1 0h1M1 16.5h1m4 0h1m2 0h2m3 0h3m3 0h1m3 0h2m2 0h1m1 0h1m2 0h4M0 17.5h2m1 0h1m1 0h1m1 0h2m1 0h4m1 0h1m2 0h4m4 0h1m4 0h1m1 0h1M1 18.5h1m1 0h1m1 0h3m1 0h1m1 0h1m3 0h3m1 0h1m1 0h1m1 0h5m2 0h1m5 0h1M0 19.5h1m2 0h1m4 0h3m1 0h1m1 0h1m1 0h1m5 0h1m2 0h1m2 0h1m4 0h1m2 0h1M1 20.5h2m1 0h1m1 0h2m1 0h1m2 0h3m1 0h2m1 0h1m6 0h1m1 0h1m1 0h3m2 0h2M0 21.5h4m3 0h1m1 0h1m4 0h2m3 0h1m2 0h2m3 0h1m1 0h1m2 0h4M0 22.5h2m1 0h2m1 0h5m1 0h1m1 0h5m2 0h3m1 0h3m1 0h3m1 0h1m2 0h1M0 23.5h2m1 0h1m3 0h4m3 0h1m2 0h2m4 0h1m5 0h2m1 0h5M0 24.5h1m2 0h6m1 0h1m2 0h3m3 0h2m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1M0 25.5h1m4 0h1m1 0h1m4 0h1m2 0h2m1 0h1m3 0h2m3 0h2m3 0h2m1 0h1M0 26.5h5m1 0h1m1 0h1m5 0h3m1 0h2m4 0h1m1 0h2m1 0h5m1 0h2M0 27.5h1m3 0h1m2 0h1m2 0h1m1 0h3m5 0h1m1 0h2m5 0h3m2 0h1m1 0h1M0 28.5h1m2 0h1m1 0h5m1 0h2m2 0h2m5 0h4m1 0h9M8 29.5h1m1 0h2m3 0h1m2 0h3m1 0h1m1 0h1m2 0h2m3 0h2m1 0h1M0 30.5h7m2 0h1m2 0h4m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h1M0 31.5h1m5 0h1m2 0h1m1 0h1m1 0h1m2 0h1m5 0h1m2 0h1m1 0h2m3 0h2M0 32.5h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m2 0h1m3 0h1m1 0h8M0 33.5h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h2m1 0h1m2 0h3m1 0h3m1 0h2m2 0h1m1 0h2M0 34.5h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h1m4 0h1m1 0h4m2 0h2m1 0h3m2 0h1M0 35.5h1m5 0h1m1 0h1m1 0h4m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m2 0h2m1 0h4M0 36.5h7m1 0h1m2 0h3m2 0h1m2 0h1m3 0h2m2 0h2m2 0h1m1 0h1m2 0h1<!--vb:37-->",
+        "startDate": "2027-01-13",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_4DZA2N",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "USD",
+            "id": "OMTc1YjHHjfKm2VvNh7trmlZUv4aVv2Hnv8GkCyKJJxg0ZZq4F+YA3J2L5ndRAQPayz3Y6z8jjvAtZ56tyMgdw==",
+            "isTable": false,
+            "name": "GA - Early Bird",
+            "price": 70,
+            "priceWithFees": 86.5,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "US$"
+          }
+        ],
+        "time": "18:00 - 01:00",
+        "url": "https://tf.link/eyxfv0eg",
+        "venueName": "ODEA HOUSE OF MUSIC TULUM",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j579wm2wcxynb855kphtgnpveh8m5hva",
+      "lastUpdated": "2026-12-15T07:02:54.054Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Zamna Takes the Sand at ODEA</h2>\n<p>Zamna moves from its usual jungle clearing to the Caribbean coastline for this edition of Zamna On The Beach. The series is best known for its winter season north of Tulum, with multiple stages and a steady run of international house and techno headliners. For this night it trades the trees for the sea, setting up at ODEA Tulum on the shore. The result is the same Zamna sound in a very different room: music, open water and the beach instead of the forest floor. Doors and the music start at 6:00 pm, so you get the light fading over the water as the sets build.</p>\n<h3>Robag Wruhme Headlines a Three-Way Lineup</h3>\n<p>Robag Wruhme takes the largest billing for the night, leading a lineup built around three distinct musical identities. He plays alongside Acid Pauli and Vomee, with Gil Montiel also on the bill. Each brings a different corner of the Zamna world, so the night moves through eclectic, textured sounds rather than one single lane. Expect the melodic techno, house and progressive threads the festival trades in, pulled across a long stretch of music by the sea. The pairing of these names on one beachfront stage is the reason to be here.</p>\n<h3>A Beachfront Built for the Sound</h3>\n<p>The night is hosted at ODEA Tulum, in collaboration with UMusic Hotel Tulum. ODEA sits right on the coastline, which puts the stage, the crowd and the water in the same frame for the whole evening. Zamna describes this edition as a gathering where music, nature and culture meet along the coast, and the beach setting carries that through. It is a change of scene from the jungle rooms the series usually runs, trading canopy for open horizon. If you have done Zamna in the clearing before, this is the same festival with the sea in front of you.</p>\n<h3>What a Beach Night Is Like Here</h3>\n<p>A 6:00 pm start means you arrive in daylight and the sun is still high over the water. Dress for the sand and the heat: light clothes, something for the sun early on, and a layer for when the sea breeze picks up after dark. The floor is sand, not a club floor, so leave the heels at home and expect to be on your feet for hours. The coastline sits a drive from Tulum town, so plan your ride in and out in advance rather than counting on finding one on the beach road late at night. Come as the light fades and you catch the best stretch of the evening by the water.</p>\n<h3>Plan Your Night</h3>\n<p>Tickets start at USD $87, and the event is for ages 18 and older. Music begins at 6:00 pm on January 13. Note that this night is not valid with a Multipass or 10-Year Pass, and all sales are non-refundable. Book your spot through the buy button on this page.</p>",
+          "description": "Zamna On The Beach brings Robag Wruhme, Acid Pauli, Vomee and Gil Montiel to a Tulum beachfront for a day of eclectic electronic music by the sea.",
+          "hubBlurb": "<p><strong>Zamna On The Beach lands at ODEA Tulum on January 13.</strong> The Zamna series leaves its jungle clearing for the coastline, with Robag Wruhme headlining a beachfront bill alongside Acid Pauli, Vomee and Gil Montiel. Expect melodic techno, house and progressive sounds running from early evening at ODEA Tulum, right on the sea.</p><p><strong>Date:</strong> Wednesday, January 13, 2027<br><strong>Lineup:</strong> ROBAG WRUHME, ACID PAULI, VOMEE, GIL MONTIEL<br><strong>Tickets:</strong> GA - Early Bird USD $70<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Zamna Beach",
+          "slug": "january-13-robag-wruhme-acid-pauli-vomee",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Zamna llega a la playa en ODEA</h2>\n<p>Zamna se traslada de su habitual claro en la selva a la costa caribeña para esta edición de Zamna On The Beach. La serie es conocida sobre todo por su temporada de invierno al norte de Tulum, con múltiples escenarios y una sucesión constante de cabezas de cartel internacionales del house y el techno. Para esta noche, cambia los árboles por el mar, instalándose en ODEA Tulum, a orillas del mar. El resultado es el mismo sonido Zamna en un entorno muy diferente: música, mar abierto y playa en lugar del suelo del bosque. Las puertas se abren y la música comienza a las 18:00 h, para que puedas disfrutar de cómo la luz se desvanece sobre el agua a medida que se van desarrollando las sesiones.</p>\n<h3>Robag Wruhme encabeza un cartel a tres bandas</h3>\n<p>Robag Wruhme es la principal atracción de la noche, encabezando un cartel construido en torno a tres identidades musicales distintas. Actuará junto a Acid Pauli y Vomee, con Gil Montiel también en el cartel. Cada uno aporta un rincón diferente del mundo de Zamna, por lo que la noche se desarrolla a través de sonidos eclécticos y con textura, en lugar de seguir una única línea. Podrás disfrutar de los hilos melódicos del techno, el house y el progressive que caracterizan al festival, entretejidos a lo largo de una extensa jornada musical junto al mar. La combinación de estos nombres en un único escenario frente al mar es la razón para estar aquí.</p>\n<h3>Una playa diseñada para el sonido</h3>\n<p>La noche se celebra en ODEA Tulum, en colaboración con UMusic Hotel Tulum. ODEA se encuentra justo en la costa, lo que sitúa el escenario, el público y el agua en el mismo encuadre durante toda la velada. Zamna describe esta edición como un encuentro en el que la música, la naturaleza y la cultura se dan la mano a lo largo de la costa, y el entorno de la playa lo refleja a la perfección. Supone un cambio de escenario respecto a las salas en la selva donde suele celebrarse la serie, cambiando el dosel de la selva por un horizonte abierto. Si ya has asistido a Zamna en el claro, este es el mismo festival, pero con el mar frente a ti.</p>\n<h3>Cómo es una noche en la playa aquí</h3>\n<p>El inicio a las 18:00 h significa que llegarás con luz diurna y el sol aún estará alto sobre el agua. Vístete para la arena y el calor: ropa ligera, algo para protegerte del sol al principio y una prenda para cuando la brisa marina se intensifique al anochecer. El suelo es de arena, no el suelo de una discoteca, así que deja los tacones en casa y prepárate para estar de pie durante horas. La costa se encuentra a un trayecto en coche de la ciudad de Tulum, así que planifica tu traslado de ida y vuelta con antelación en lugar de contar con encontrar un transporte en la carretera de la playa a altas horas de la noche. Ven cuando la luz empiece a desvanecerse y podrás disfrutar del mejor momento de la tarde junto al mar.</p>\n<h3>Planifica tu noche</h3>\n<p>Las entradas cuestan a partir de 87 dólares estadounidenses, y el evento es para mayores de 18 años. La música empieza a las 18:00 h del 13 de enero. Ten en cuenta que esta noche no es válida con el Multipass ni con el 10-Year Pass, y que todas las ventas son no reembolsables. Reserva tu plaza a través del botón de compra de esta página.</p>",
+          "description": "Zamna On The Beach trae a Robag Wruhme, Acid Pauli, Vomee y Gil Montiel a la playa de Tulum para disfrutar de un día de música electrónica ecléctica junto al mar.",
+          "hubBlurb": "<p><strong>Zamna On The Beach llega a ODEA Tulum el 13 de enero.</strong> La serie Zamna abandona su claro en la selva para trasladarse a la costa, con Robag Wruhme como cabeza de cartel de un cartel frente al mar junto a Acid Pauli, Vomee y Gil Montiel. Disfruta de techno melódico, house y sonidos progresivos desde primera hora de la tarde en ODEA Tulum, a orillas del mar.</p><p><strong>Fecha:</strong> miércoles, 13 de enero de 2027<br><strong>Cartel:</strong> ROBAG WRUHME, ACID PAULI, VOMEE, GIL MONTIEL<br><strong>Entradas:</strong> Entrada general - Venta anticipada: 70 USD<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Zamna Beach",
+          "slug": "january-13-robag-wruhme-acid-pauli-vomee",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
