@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T08:01:56.744Z",
+  "syncedAt": "2026-12-15T08:09:23.869Z",
   "citySlug": "tulum",
   "events": [
     {
@@ -1321,6 +1321,75 @@
           "hubBlurb": "<p><strong>Tu Brunch llega a Tulumania el domingo 3 de enero.</strong> La fiesta de playa de los domingos en Tulum: brunch y camastros frente al mar, y luego DJs de house hasta el atardecer. Tu mesa o camastro se convierte en crédito para consumir.</p><p><strong>Fecha:</strong> domingo 3 de enero de 2027, de 10:00 a 20:00<br><strong>Lugar:</strong> Tulumania<br><strong>Entradas:</strong> Gratis antes de la 1 PM · Desde 199 MXN<br><strong>Mesas y camastros:</strong> Desde 1.000 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
           "name": "Tu Brunch",
           "slug": "tu-brunch-sunday-3jan2027",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/nmsf8v5d",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $290",
+        "endDate": "2027-01-06T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/63997d90-4a2b-4421-dbda-faf9caa85f00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m1 0h1m1 0h2m2 0h6m1 0h1m2 0h1m1 0h1m1 0h7M0 1.5h1m5 0h1m2 0h4m1 0h1m2 0h2m1 0h1m1 0h5m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h3m2 0h4m1 0h3m1 0h1m1 0h2m4 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h4m4 0h1m1 0h1m1 0h5m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h3m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h2m5 0h4m1 0h1m1 0h1m5 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m1 0h1m1 0h5m3 0h3m2 0h2M0 8.5h4m2 0h1m1 0h1m1 0h3m1 0h2m1 0h5m1 0h1m2 0h4m2 0h3m1 0h1M0 9.5h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h2m1 0h2m1 0h6m4 0h2m1 0h1m1 0h3M0 10.5h2m4 0h1m4 0h2m3 0h1m3 0h1m1 0h3m3 0h2m1 0h2m1 0h2M3 11.5h2m8 0h1m4 0h1m1 0h1m2 0h8m1 0h1m1 0h3M0 12.5h1m1 0h1m3 0h3m3 0h3m2 0h1m4 0h2m1 0h1m1 0h4m1 0h3m1 0h1M1 13.5h1m2 0h2m4 0h3m1 0h4m1 0h3m1 0h3m1 0h8m1 0h1M0 14.5h1m1 0h1m2 0h2m3 0h2m1 0h2m4 0h2m3 0h3m2 0h1m1 0h3m1 0h1M1 15.5h2m1 0h1m3 0h2m1 0h1m2 0h3m3 0h3m3 0h1m1 0h1m2 0h3m2 0h1M1 16.5h3m1 0h2m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h2m3 0h1m1 0h3m4 0h2M0 17.5h1m2 0h2m3 0h1m6 0h1m1 0h1m2 0h2m1 0h4m2 0h2m2 0h1m1 0h2M0 18.5h1m2 0h1m1 0h2m6 0h3m4 0h3m1 0h1m2 0h2m2 0h2m1 0h3M0 19.5h2m1 0h3m3 0h3m1 0h2m1 0h4m2 0h3m3 0h2m1 0h1m1 0h1m1 0h1M1 20.5h1m1 0h1m2 0h2m1 0h2m2 0h7m1 0h1m2 0h1m1 0h4m1 0h3m1 0h1M0 21.5h2m3 0h1m1 0h1m8 0h1m2 0h3m1 0h1m2 0h1m1 0h2m5 0h1M0 22.5h1m2 0h6m1 0h1m3 0h1m1 0h2m4 0h5m4 0h1M0 23.5h1m1 0h2m3 0h1m3 0h4m4 0h1m4 0h2m4 0h5M0 24.5h3m2 0h3m3 0h1m3 0h3m4 0h1m3 0h3m1 0h1m1 0h5M1 25.5h1m1 0h1m4 0h1m1 0h2m1 0h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h2m1 0h4m2 0h1M1 26.5h3m1 0h2m3 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m4 0h1m2 0h1m1 0h2m2 0h1M0 27.5h1m1 0h2m3 0h1m1 0h2m1 0h2m1 0h2m4 0h1m1 0h1m2 0h8m2 0h1M3 28.5h2m1 0h2m1 0h1m1 0h1m4 0h1m1 0h1m2 0h3m1 0h1m2 0h5m1 0h3M8 29.5h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m3 0h2m2 0h1M0 30.5h7m3 0h3m2 0h2m1 0h1m1 0h3m2 0h1m2 0h1m1 0h1m1 0h5M0 31.5h1m5 0h1m2 0h2m1 0h1m3 0h4m2 0h3m2 0h2m3 0h2m1 0h2M0 32.5h1m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1m1 0h2m1 0h2m4 0h1m1 0h5m3 0h1M0 33.5h1m1 0h3m1 0h1m1 0h2m2 0h3m3 0h1m1 0h1m2 0h1m1 0h1m2 0h3m1 0h1m1 0h3M0 34.5h1m1 0h3m1 0h1m1 0h1m2 0h3m4 0h1m1 0h4m1 0h1m1 0h6M0 35.5h1m5 0h1m1 0h2m5 0h1m2 0h3m1 0h1m1 0h4m1 0h1m3 0h2M0 36.5h7m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h4m2 0h1m1 0h5<!--vb:37-->",
+        "startDate": "2027-01-06",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_6NDJ3Y",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "FonD0SnQI5CSSR7YGizaj1797IvkEpQXcYXYWqUFn8G31SX2GqD+kjXnIgkXq/DwbOjRfPEsIUjH6OxwvlgxRQ==",
+            "isTable": false,
+            "name": "General Access",
+            "price": 290,
+            "priceWithFees": 290,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          }
+        ],
+        "time": "23:00 - Late",
+        "url": "https://tf.link/nmsf8v5d",
+        "venueName": "Santino Bar",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57dn39c4qmghs9b9n9hpg5a058m1kv1",
+      "lastUpdated": "2026-12-15T08:09:06.928Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Reggaeton From Night Until Dawn</h2>\n<p>Jangueo is a reggaeton night at Santino Night Club, set on Avenida Tulum between Orion Sur and Beta Norte. The idea is simple: Latin beats, a packed dance floor, and a crowd that keeps the energy going until the early hours. The promoters describe it as more than a party, and the night runs from 11pm till late, so there is no rush and no fixed close. If you came to Tulum to dance to reggaeton rather than long house sets, this is the room built for it. Entry starts at MXN $290.</p>\n<h3>The Floor At Santino</h3>\n<p>Santino Night Club sits in the middle of Tulum town, a short walk from the main strip. It is a club room rather than a jungle palapa, which means the focus stays on the music and the dance floor from the moment doors open. On a Jangueo night the sound leans entirely to reggaeton and Latin rhythms, the kind of set that keeps people moving without pause. Expect a loud, close, high-energy crowd and a floor that fills early and stays full. The tagline for the night is nights we won't forget, and the room is set up to deliver exactly that kind of evening.</p>\n<h3>What The Night Is About</h3>\n<p>This is a come-for-the-music, stay-for-the-night kind of evening. The programme is reggaeton and Latin beats, the crowd is there to dance, and the energy carries from 11pm into the small hours. There is no long dinner service or seated show to work around — the point is the floor. The promoters put it plainly: bad decisions make good stories. If you want a night of loud Latin music with good people in the centre of town, this is where to spend it.</p>\n<h3>How To Go</h3>\n<p>Jangueo runs on Wednesday, January 6th at Santino Night Club on Avenida Tulum between Orion Sur and Beta Norte, central and easy to reach on foot or by taxi. Music starts at 11pm and keeps going till late, so arriving around midnight still lands you in a full room. Tickets start at MXN $290. Secure your entry through the buy button on this page before the night fills up.</p>",
+          "description": "Jangueo returns to Santino Night Club with reggaeton and Latin beats running from 11pm till late, filling one of the busiest dance floors on Avenida Tulum.",
+          "hubBlurb": "<p><strong>Jangueo brings a reggaeton night to Santino Night Club on January 6.</strong> A reggaeton and Latin-beats night in the centre of Tulum, running from 11pm till late at Santino Night Club. The focus is the dance floor and a high-energy crowd that keeps going into the early hours.</p><p><strong>Date:</strong> Wednesday, January 6, 2027, from 11:00 PM<br><strong>Lineup:</strong> JANGOED<br><strong>Tickets:</strong> General Access MXN $290<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Jangueo at Santino Club",
+          "slug": "jangueo-at-santino-club-6jan2027",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Reggaeton desde la noche hasta el amanecer</h2>\n<p>Jangueo es una noche de reggaeton en el Santino Night Club, situado en la Avenida Tulum, entre Orion Sur y Beta Norte. La idea es sencilla: ritmos latinos, una pista de baile abarrotada y un público que mantiene la energía hasta altas horas de la madrugada. Los organizadores la describen como algo más que una fiesta, y la noche se prolonga desde las 23:00 hasta bien entrada la madrugada, así que no hay prisas ni hora de cierre fija. Si has venido a Tulum a bailar reggaetón en lugar de largas sesiones de música house, este es el local ideal para ello. La entrada cuesta a partir de 290 MXN.</p>\n<h3>La pista de baile de Santino</h3>\n<p>El Santino Night Club se encuentra en pleno centro de la ciudad de Tulum, a un corto paseo de la calle principal. Se trata de una sala de discoteca más que de una palapa en la selva, lo que significa que la atención se centra en la música y la pista de baile desde el momento en que se abren las puertas. En una noche de Jangueo, la música se decanta por completo por el reguetón y los ritmos latinos, el tipo de sesión que mantiene a la gente bailando sin parar. Prepárate para un público ruidoso, apretujado y lleno de energía, y una pista que se llena pronto y se mantiene llena. El lema de la noche es noches que no olvidaremos, y la sala está preparada para ofrecer exactamente ese tipo de velada.</p>\n<h3>De qué va la noche</h3>\n<p>Es una de esas noches en las que vienes por la música y te quedas hasta el amanecer. El programa consiste en reguetón y ritmos latinos, el público está ahí para bailar y la energía se mantiene desde las 23:00 hasta bien entrada la madrugada. No hay que lidiar con una cena larga ni con un espectáculo sentado: lo importante es la pista de baile. Los organizadores lo dejan claro: las malas decisiones dan lugar a buenas historias. Si quieres una noche de música latina a todo volumen con buena gente en el centro de la ciudad, este es el lugar ideal.</p>\n<h3>Cómo llegar</h3>\n<p>Jangueo tendrá lugar el miércoles 6 de enero en el Santino Night Club, en la Avenida Tulum, entre Orión Sur y Beta Norte, en el centro y de fácil acceso a pie o en taxi. La música empieza a las 23:00 y sigue hasta bien entrada la madrugada, así que si llegas sobre la medianoche aún te encontrarás con la sala llena. Las entradas cuestan a partir de 290 MXN. Asegúrate tu entrada a través del botón de compra de esta página antes de que se agoten las plazas.</p>",
+          "description": "Jangueo vuelve al Santino Night Club con reguetón y ritmos latinos desde las 23:00 hasta bien entrada la madrugada, llenando una de las pistas de baile más concurridas de la Avenida Tulum.",
+          "hubBlurb": "<p><strong>Jangueo trae una noche de reguetón al Santino Night Club el 6 de enero.</strong> Una noche de reguetón y ritmos latinos en el centro de Tulum, desde las 23:00 hasta bien entrada la madrugada en el Santino Night Club. La protagonista es la pista de baile y un público lleno de energía que no para hasta bien entrada la madrugada.</p><p><strong>Fecha:</strong> miércoles, 6 de enero de 2027, a partir de las 23:00 h<br><strong>Cartel:</strong> JANGOED<br><strong>Entradas:</strong> Entrada general: 290 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Jangueo at Santino Club",
+          "slug": "jangueo-at-santino-club-6jan2027",
           "tableInformation": ""
         }
       }
