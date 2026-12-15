@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T08:00:23.177Z",
+  "syncedAt": "2026-12-15T08:13:45.072Z",
   "citySlug": "tulum",
   "venues": [
     {
@@ -3736,17 +3736,35 @@
       "base": {
         "amenityIds": [],
         "area": "aldea-zama",
+        "bestFor": [
+          "date-night",
+          "groups",
+          "families",
+          "brunch"
+        ],
         "category": "restaurant",
         "consumptionPackages": [],
         "cuisines": [
           "mexican",
-          "international"
+          "international",
+          "pizza"
         ],
-        "drinkMenuUrl": null,
-        "faqIds": [],
-        "foodMenuUrl": null,
-        "googleMapsCode": "Av. Aldea Zama 10, Aldea Zama, Tulum",
-        "googlePlaceId": null,
+        "drinkMenuUrl": "",
+        "entertainment": [
+          "live-music",
+          "background-music"
+        ],
+        "faqIds": [
+          "k577bnezstw7zhtqmak6hqzfh98m5kqg",
+          "k57dp3vde08dj6xyz7yzw2ammh8m5y7a",
+          "k570qpagrgcmw0d33g4xkq4tyh8m5scz",
+          "k579b6xe0w3cqmd15kynen8da18m5n0e",
+          "k5787jqd6hbwb42nr0azhzy9as8m5n10",
+          "k5792pqx6mvkwvhccr8kh2bhnn8m5z1p"
+        ],
+        "foodMenuUrl": "",
+        "googleMapsCode": "6G2X+6J Tulum, Quintana Roo, Mexico",
+        "googlePlaceId": "ChIJI2p9HKjRT48RfqnK-H0ipo8",
         "hideReservationForm": false,
         "hubImage": null,
         "images": [
@@ -3775,39 +3793,42 @@
         "isFeatured": false,
         "isFeaturedOnCoreTulum": false,
         "isHiddenFromHubs": false,
+        "kidsPolicy": "welcome",
         "openingHoursHtml": "<p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p>",
+        "priceLevel": "$$",
         "priority": 5,
-        "promotion": null,
-        "publishedAt": null,
-        "reelUrl": null,
+        "promotion": "normal",
+        "publishedAt": "2026-12-15T08:13:27.376Z",
+        "reelUrl": "",
+        "reservationPolicy": "recommended",
         "reviewIds": [],
         "tableLayoutImage": null,
         "tags": [],
         "tbvId": "TBV_EMYR3Q"
       },
       "convexId": "jh73cwhwk4b7mkcs72tm27atys8m40tj",
-      "lastUpdated": "2026-12-15T07:52:04.726Z",
+      "lastUpdated": "2026-12-15T08:13:27.079Z",
       "locales": {
         "en": {
-          "address": "Av. Aldea Zama 10, Aldea Zama, 77760 Tulum, Q.R.",
-          "body": "",
+          "address": "Aldea Zama 10, Tulum",
+          "body": "<h2>Panza Tulum: All-Day Dining at the Aflora Community</h2>\n<p>Panza is the restaurant and bar inside Aflora Tulum, a residential community in Aldea Zama between Downtown and the coast. It runs all day, from 8 am to 10 pm, seven days a week, moving from breakfast and all-day brunch into an upscale dinner. The kitchen is led by resident head chef Roberto Garduno, who cooked in Mexico City and New York before returning to Tulum. The cooking is contemporary Mexican and international, built around the seasonal harvest of the region, with wood-fire pizza as a signature. You walk through a garden to reach the dining room, with a community pool alongside and a co-working area nearby.</p>\n<p>The room draws a mixed crowd through the day: families at breakfast, laptops in the co-working corner, and couples at dinner. You can bring your dog, the space is wheelchair accessible, and there is free parking and outdoor seating. It is one of the better-regarded tulum restaurants in the Aldea Zama pocket, and the service earns repeat praise.</p>\n<h3>Brunch, Wood-Fire Pizza and Local-Harvest Cooking</h3>\n<p>Breakfast and brunch are a strength here. The French toast comes with a dollop of whipped cream, roasted pineapple, papaya and toasted coconut; the poblano omelette with mushrooms and an egg wrap with bacon are also regulars. Fresh orange juice is squeezed to order. The kitchen leans on local produce and gives playful twists to familiar dishes, blending old-world technique with newer dietary trends. You will find vegetarian options on the menu.</p>\n<p>At dinner the menu shifts upscale while keeping the wood-fire pizza on the list. Drinks run from craft cocktails to a selected beer and wine list, plus non-alcoholic juices, smoothies, ferments and teas. Most plates and drinks fall within a MXN 1 to 600 range, which puts a full meal in the mid price band for the area. Soulful background music plays through the day, and the venue hosts live music.</p>\n<h3>The Pool Pass and Co-Working Garden</h3>\n<p>Beyond the restaurant, Aflora runs a Pool Pass that lets non-residents use the community pool, co-working space and restaurant. You can buy it every day from 8 am to 6 pm, for ages 10 and up, with a minimum consumption of 500 MXN per person. Check in with the cashier, collect a wristband and sign a liability waiver; losing the wristband adds a 500 MXN penalty on top of the minimum. The pass covers only the pool area, co-working and restaurant, as private pools, residences and the wellness tower gym stay reserved for owners and registered guests.</p>\n<p>The community keeps a calm, exclusive feel. No amplified music is allowed in the pool area, you need proper pool attire, and smoking is limited to designated areas. If you are weighing up things to do in Tulum on a slower day, this is a quiet spot to swim, work and eat in one place without leaving the shade.</p>\n<h3>Reserve a Table at Panza Tulum</h3>\n<p>Panza is at Aldea Zama 10 in Tulum, open daily from 8 am to 10 pm, with free parking on site. It takes reservations, which are worth making for dinner and for weekend brunch, since seating is limited and the room fills. The venue also hosts private events and weddings in its garden and pool setting. Book a table at this panza tulum restaurant through the venue page on Tulum Bible, and check the calendar if you want to join one of its public events.</p>",
           "coverCharge": "",
-          "description": "Panza is the restaurant and bar at Aflora Tulum in Aldea Zama, serving contemporary Mexican and international cooking with local produce, daily from 8 am to 10 pm.",
-          "hubBlurb": "",
-          "menuDescription": "",
-          "metaDescription": "",
+          "description": "The restaurant and bar at the Aflora community, serving contemporary Mexican, international plates and wood-fire pizza by chef Roberto Garduno beside a shared pool and co-working garden.",
+          "hubBlurb": "<p>Set inside the Aflora residential community, this is an all-day kitchen where wood-fire pizza and chef Roberto Garduno's local-harvest cooking share a garden with a community pool and co-working space. All-day brunch runs into an upscale dinner, and non-residents can buy a Pool Pass to swim, work and eat in one place.</p>",
+          "menuDescription": "Contemporary Mexican and international cooking built on the local harvest, with wood-fire pizza and a standout French toast at brunch.",
+          "metaDescription": "Panza is an all-day restaurant in Aldea Zama's Aflora community, serving brunch, wood-fire pizza and local-harvest cooking. Reserve a table on Tulum Bible.",
           "name": "Panza Tulum",
           "slug": "panza-tulum",
           "tableInformation": ""
         },
         "es": {
-          "address": "Av. Aldea Zama 10, Aldea Zama, 77760 Tulum, Q.R.",
-          "body": "",
+          "address": "Aldea Zama 10, Tulum",
+          "body": "<h2>Panza Tulum: Gastronomía durante todo el día en la comunidad Aflora</h2>\n<p>Panza es el restaurante y bar situado dentro de Aflora Tulum, una comunidad residencial en Aldea Zama, entre el centro de la ciudad y la costa. Abre todo el día, de 8:00 a 22:00, los siete días de la semana, y ofrece desde el desayuno y el brunch durante todo el día hasta una cena de lujo. La cocina está dirigida por el chef residente Roberto Garduno, que trabajó en Ciudad de México y Nueva York antes de regresar a Tulum. La oferta gastronómica es de cocina mexicana contemporánea e internacional, basada en los productos de temporada de la región, con la pizza al horno de leña como plato estrella. Para llegar al comedor hay que atravesar un jardín; junto a él hay una piscina comunitaria y cerca se encuentra una zona de coworking.</p>\n<p>El local atrae a un público variado a lo largo del día: familias durante el desayuno, personas con sus portátiles en el rincón de coworking y parejas a la hora de la cena. Se puede traer al perro, el espacio está adaptado para sillas de ruedas y hay aparcamiento gratuito y mesas al aire libre. Es uno de los restaurantes mejor valorados de Tulum en la zona de Aldea Zama, y el servicio recibe elogios constantes.</p>\n<h3>Brunch, pizza al horno de leña y cocina con productos locales</h3>\n<p>El desayuno y el brunch son uno de los puntos fuertes del local. Las tostadas francesas se sirven con una cucharada de nata montada, piña asada, papaya y coco tostado; la tortilla de chile poblano con setas y el rollito de huevo con beicon también son platos habituales. El zumo de naranja fresco se exprime al momento. La cocina apuesta por los productos locales y da un toque divertido a platos conocidos, combinando técnicas tradicionales con las nuevas tendencias alimentarias. En la carta encontrarás opciones vegetarianas.</p>\n<p>A la hora de la cena, el menú se vuelve más sofisticado, aunque la pizza al horno de leña sigue figurando en la carta. La oferta de bebidas abarca desde cócteles artesanales hasta una selecta carta de cervezas y vinos, además de zumos sin alcohol, batidos, bebidas fermentadas y tés. La mayoría de los platos y bebidas oscilan entre 1 y 600 MXN, lo que sitúa una comida completa en la franja de precios media de la zona. Durante todo el día suena música de fondo con mucho sentimiento, y el local acoge actuaciones de música en directo.</p>\n<h3>El Pool Pass y el Co-Working Garden</h3>\n<p>Además del restaurante, Aflora ofrece un Pool Pass que permite a los no residentes utilizar la piscina comunitaria, el espacio de coworking y el restaurante. Se puede adquirir todos los días de 8:00 a 18:00, para mayores de 10 años, con un consumo mínimo de 500 MXN por persona. Hay que registrarse en caja, recoger una pulsera y firmar una exención de responsabilidad; si se pierde la pulsera, se aplica una penalización de 500 MXN además del consumo mínimo. El pase solo cubre la zona de la piscina, el espacio de coworking y el restaurante, ya que las piscinas privadas, las residencias y el gimnasio de la torre de bienestar están reservados para los propietarios y los huéspedes registrados.</p>\n<p>El complejo mantiene un ambiente tranquilo y exclusivo. No se permite música amplificada en la zona de la piscina, es obligatorio llevar ropa adecuada para la piscina y fumar solo está permitido en las zonas habilitadas para ello. Si estás pensando en qué hacer en Tulum en un día más tranquilo, este es un lugar apacible para nadar, trabajar y comer en un mismo sitio sin salir de la sombra.</p>\n<h3>Reserva una mesa en Panza Tulum</h3>\n<p>Panza se encuentra en Aldea Zama 10, en Tulum, y abre todos los días de 8:00 a 22:00, con aparcamiento gratuito en el propio recinto. Acepta reservas, que conviene hacer tanto para la cena como para el brunch del fin de semana, ya que el aforo es limitado y el local se llena. El local también acoge eventos privados y bodas en su jardín y junto a la piscina. Reserva una mesa en este restaurante de Panza Tulum a través de la página del local en Tulum Bible y consulta el calendario si quieres asistir a uno de sus eventos públicos.</p>",
           "coverCharge": "",
-          "description": "Panza es el restaurante y bar de Aflora Tulum, en Aldea Zama, con cocina mexicana contemporánea e internacional e ingredientes locales, todos los días de 8 am a 10 pm.",
-          "hubBlurb": "",
-          "menuDescription": "",
-          "metaDescription": "",
+          "description": "El restaurante y bar de la comunidad Aflora, donde el chef Roberto Garduno sirve platos mexicanos contemporáneos, comida internacional y pizza al horno de leña, junto a una piscina comunitaria y un jardín de coworking.",
+          "hubBlurb": "<p>Situado en el interior de la comunidad residencial Aflora, se trata de un restaurante abierto todo el día donde las pizzas al horno de leña y la cocina con productos locales del chef Roberto Garduno comparten un jardín con una piscina comunitaria y un espacio de coworking. El brunch, disponible durante todo el día, da paso a una cena de lujo, y los no residentes pueden adquirir un Pool Pass para nadar, trabajar y comer en un mismo lugar.</p>",
+          "menuDescription": "Cocina mexicana e internacional contemporánea basada en los productos locales, con pizza al horno de leña y unas tostadas francesas excepcionales para el brunch.",
+          "metaDescription": "Panza, restaurante en Aldea Zama Aflora. Brunch, pizzas de leña y platos con productos locales. Reserva en Tulum Bible.",
           "name": "Panza Tulum",
           "slug": "panza-tulum",
           "tableInformation": ""

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T07:51:15.431Z",
+  "syncedAt": "2026-12-15T08:13:45.221Z",
   "citySlug": "tulum",
   "faqs": [
     {
@@ -10075,6 +10075,138 @@
         "es": {
           "answer": "Sí. Hay aparcamiento gratuito en el recinto, y el recinto está adaptado para sillas de ruedas, con acceso sin escalones.",
           "name": "¿Hay aparcamiento en Kuul Beach Club?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "does-panza-tulum-take-reservations"
+      },
+      "convexId": "k577bnezstw7zhtqmak6hqzfh98m5kqg",
+      "lastUpdated": "2026-12-15T08:13:17.689Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. Panza takes reservations, and they are worth making for dinner and weekend brunch since seating is limited and the room fills. You can book a table through its page on Tulum Bible.",
+          "name": "Does Panza Tulum take reservations?"
+        },
+        "es": {
+          "answer": "Sí. Panza admite reservas, y merece la pena hacerlas para la cena y el brunch del fin de semana, ya que el aforo es limitado y el local se llena. Puedes reservar mesa a través de su página en Tulum Bible.",
+          "name": "¿Se pueden hacer reservas en Panza Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "what-are-panza-tulum-s-opening-hours"
+      },
+      "convexId": "k57dp3vde08dj6xyz7yzw2ammh8m5y7a",
+      "lastUpdated": "2026-12-15T08:13:17.689Z",
+      "locales": {
+        "en": {
+          "answer": "Panza is open every day from 8 am to 10 pm, serving breakfast, all-day brunch, lunch and dinner.",
+          "name": "What are Panza Tulum's opening hours?"
+        },
+        "es": {
+          "answer": "Panza abre todos los días de 8:00 a 22:00 y ofrece desayunos, brunch durante todo el día, almuerzos y cenas.",
+          "name": "¿Cuál es el horario de apertura de Panza Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "can-i-use-the-pool-at-aflora-without-staying-there"
+      },
+      "convexId": "k570qpagrgcmw0d33g4xkq4tyh8m5scz",
+      "lastUpdated": "2026-12-15T08:13:17.689Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. Non-residents can buy a Pool Pass that covers the community pool, co-working space and restaurant, available daily from 8 am to 6 pm for ages 10 and up. It carries a minimum consumption of 500 MXN per person, and you check in with the cashier for a wristband.",
+          "name": "Can I use the pool at Aflora without staying there?"
+        },
+        "es": {
+          "answer": "Sí. Los no residentes pueden adquirir un Pool Pass que da acceso a la piscina comunitaria, al espacio de coworking y al restaurante, disponible todos los días de 8:00 a 18:00 para mayores de 10 años. Tiene un consumo mínimo de 500 MXN por persona, y hay que pasar por caja para recoger una pulsera.",
+          "name": "¿Puedo usar la piscina de Aflora sin alojarme allí?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "is-panza-tulum-family-and-pet-friendly"
+      },
+      "convexId": "k579b6xe0w3cqmd15kynen8da18m5n0e",
+      "lastUpdated": "2026-12-15T08:13:17.689Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. The restaurant welcomes children and is a good fit for families, and you can bring your dog. The Pool Pass, however, is for ages 10 and up.",
+          "name": "Is Panza Tulum family and pet friendly?"
+        },
+        "es": {
+          "answer": "Sí. El restaurante admite niños y es ideal para familias; además, puedes traer a tu perro. Sin embargo, el Pool Pass es solo para mayores de 10 años.",
+          "name": "¿Se admiten familias y mascotas en Panza Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "does-panza-serve-wood-fire-pizza"
+      },
+      "convexId": "k5787jqd6hbwb42nr0azhzy9as8m5n10",
+      "lastUpdated": "2026-12-15T08:13:17.689Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. Wood-fire pizza is a signature here and stays on the menu through dinner, alongside contemporary Mexican and international plates. Vegetarian options are also available.",
+          "name": "Does Panza serve wood-fire pizza?"
+        },
+        "es": {
+          "answer": "Sí. La pizza al horno de leña es uno de los platos estrella del local y se mantiene en la carta durante toda la cena, junto con platos mexicanos contemporáneos e internacionales. También hay opciones vegetarianas disponibles.",
+          "name": "¿Sirve Panza pizza al horno de leña?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "is-there-parking-at-panza-tulum"
+      },
+      "convexId": "k5792pqx6mvkwvhccr8kh2bhnn8m5z1p",
+      "lastUpdated": "2026-12-15T08:13:17.689Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. There is free parking on site at the Aflora community in Aldea Zama.",
+          "name": "Is there parking at Panza Tulum?"
+        },
+        "es": {
+          "answer": "Sí. Hay aparcamiento gratuito en las instalaciones de la urbanización Aflora, en Aldea Zama.",
+          "name": "¿Hay aparcamiento en Panza Tulum?"
         }
       }
     }
