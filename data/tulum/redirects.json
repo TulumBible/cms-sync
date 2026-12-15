@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T17:00:03.039Z",
+  "syncedAt": "2026-12-15T08:46:05.194Z",
   "citySlug": "tulum",
   "redirects": [
     {
@@ -9591,6 +9591,526 @@
       },
       "convexId": "kx77sawybgqwvr2s17vhe8svs58kg2nr",
       "lastUpdated": "2026-12-05T16:59:23.298Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/full-moon-rising-24oct",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-beach"
+      },
+      "convexId": "kx74v0fpmq3d5r15jtqk1pnr6d8m5g13",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/full-moon-rising-24oct",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-beach"
+      },
+      "convexId": "kx7bngq0w8zgd5sty6jvm5zedd8m557h",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/mera-room-x-gitano-beach-15oct-2026",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-beach"
+      },
+      "convexId": "kx7dy6bysgamxmjsfyx8vw2kcs8m5frw",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/mera-room-x-gitano-beach-15oct-2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-beach"
+      },
+      "convexId": "kx7e0mve7n0ke6m29pvxaq641h8m4xx0",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/mera-room-x-gitano-beach-15oct2026",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-beach"
+      },
+      "convexId": "kx7cfqhsvbyy7t1xn6q5j2n32d8m5beb",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/mera-room-x-gitano-beach-15oct2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-beach"
+      },
+      "convexId": "kx76k35qj9nsj9kpvwbj13gv898m4qzt",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/full-moon-rising-26sep2026",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-beach"
+      },
+      "convexId": "kx7c0cjwbyacdzqpmny4ep1jjd8m403w",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/full-moon-rising-26sep2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-beach"
+      },
+      "convexId": "kx76543wwwyb9zmz5ehp4m5tax8m5wzr",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/nye-at-vesica-tulum-expect-the-impossible-31dec2026",
+        "statusCode": 301,
+        "toPath": "/tulum-new-years-eve"
+      },
+      "convexId": "kx7dyj4fh9hnb336czs9g726rh8m50fb",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/nye-at-vesica-tulum-expect-the-impossible-31dec2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/tulum-new-years-eve"
+      },
+      "convexId": "kx7ck913r9nwp6m8d14qmrdzcd8m4p6y",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/post/where-to-stay-in-tulum",
+        "statusCode": 301,
+        "toPath": "/tulum-villas"
+      },
+      "convexId": "kx78c8gmfdav8jvjc1yebzs7cx8m5jsb",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/post/where-to-stay-in-tulum",
+        "statusCode": 301,
+        "toPath": "/es-mx/tulum-villas"
+      },
+      "convexId": "kx73k9qgp24v2dp7mv1e22rh9h8m5syz",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/las-gitanas-24dec2026",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-jungle"
+      },
+      "convexId": "kx7fwsaxmvbfsbxwfxrn8qdjd58m5qxr",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/las-gitanas-24dec2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-jungle"
+      },
+      "convexId": "kx7axm8h1z5eq1r7hwnc9x7mcd8m4ags",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/tu-after-at-mayan-monkey-29nov2026",
+        "statusCode": 301,
+        "toPath": "/venue/mayan-monkey-tulum"
+      },
+      "convexId": "kx7fvqkq49bp3w6cr3xhrw5nys8m4pm4",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/tu-after-at-mayan-monkey-29nov2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/mayan-monkey-tulum"
+      },
+      "convexId": "kx7b9q7pmyg1ad4esnqcdadtrx8m4ktr",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/negroni-week-21aug2026",
+        "statusCode": 301,
+        "toPath": "/tulum-events-and-parties"
+      },
+      "convexId": "kx7489b3q278mt8tk5jtx2003x8m5wnb",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/negroni-week-21aug2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/tulum-events-and-parties"
+      },
+      "convexId": "kx77bdc2avn9jbwhahhc5ec51x8m52pq",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/las-gitanas-26nov2026",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-jungle"
+      },
+      "convexId": "kx7a387qkbb0wvet96y6r2veyh8m4pth",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/las-gitanas-26nov2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-jungle"
+      },
+      "convexId": "kx79fg17y51gtjg7jxxb2zzxa58m47xv",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/las-gitanas-3dec2026",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-jungle"
+      },
+      "convexId": "kx75bj2an4bf9t9s14fw6zn86h8m40fd",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/las-gitanas-3dec2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-jungle"
+      },
+      "convexId": "kx742m4q9t3whyxsxtvg1t6znx8m457n",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/las-gitanas-10dec2026",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-jungle"
+      },
+      "convexId": "kx72ncw3sh7hdp1y21mpwkn22x8m45bd",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/las-gitanas-10dec2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-jungle"
+      },
+      "convexId": "kx72vn5340f8r3mt62f4wymbw98m56a2",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/las-gitanas-17dec2026-2",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-jungle"
+      },
+      "convexId": "kx70de5xez7yc6tpzzag3tssys8m51x1",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/las-gitanas-17dec2026-2",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-jungle"
+      },
+      "convexId": "kx76eyr73809eza2w9293jtj6s8m5rvx",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/gypsy-disco-especial-edition-16oct2026",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-jungle"
+      },
+      "convexId": "kx7evxhm95f70qjxdes9r0j3y58m4p7q",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/gypsy-disco-especial-edition-16oct2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-jungle"
+      },
+      "convexId": "kx78ma2wj50pxpwjcj13ds35qn8m4qa4",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/gypsy-disco-especial-edition-20nov2026",
+        "statusCode": 301,
+        "toPath": "/venue/gitano-jungle"
+      },
+      "convexId": "kx737tf30k3pkb5b6sneqqwcqn8m5f91",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/gypsy-disco-especial-edition-20nov2026",
+        "statusCode": 301,
+        "toPath": "/es-mx/venue/gitano-jungle"
+      },
+      "convexId": "kx7742km5xjvvmxmn6e8pr7y0s8m4z6p",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/nye-2027-nye-gitano-beach-31dec2025",
+        "statusCode": 301,
+        "toPath": "/event/nye-2027-gitano-beach-31dec2026"
+      },
+      "convexId": "kx7558ar5fs775cfa86tzbknfn8m4bd6",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/nye-2027-nye-gitano-beach-31dec2025",
+        "statusCode": 301,
+        "toPath": "/es-mx/event/nye-2027-gitano-beach-31dec2026"
+      },
+      "convexId": "kx73236kbmtwc0hftg6sgv4ntx8m4tm0",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/renaissance-tulum-nye",
+        "statusCode": 301,
+        "toPath": "/event/renaissance-tulum-new-years-eve-2027"
+      },
+      "convexId": "kx7f35wt6xfa0hxjm4w3qk27b98m4me8",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/renaissance-tulum-nye",
+        "statusCode": 301,
+        "toPath": "/es-mx/event/renaissance-tulum-new-years-eve-2027"
+      },
+      "convexId": "kx79qd4c8d3t3r45zx2ymqgfhs8m452a",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/event/anyma-aeden-tulum",
+        "statusCode": 301,
+        "toPath": "/event/anyma-aeden-tulum-2027"
+      },
+      "convexId": "kx7a1fe9ecajzdk2y0rd0sqekh8m4nfh",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/event/anyma-aeden-tulum",
+        "statusCode": 301,
+        "toPath": "/es-mx/event/anyma-aeden-tulum-2027"
+      },
+      "convexId": "kx7fb61pyjarbhcpmbzycgv2nx8m51yc",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/post/tulum-festivals",
+        "statusCode": 301,
+        "toPath": "/tulum-festivals"
+      },
+      "convexId": "kx7cawcc8avp8c74wrt966jh6s8m40bb",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/post/tulum-festivals",
+        "statusCode": 301,
+        "toPath": "/es-mx/tulum-festivals"
+      },
+      "convexId": "kx701jtp1ehq6s815t5p76vbvx8m4aeq",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/post/zamna-tulesm-zamna-tulum",
+        "statusCode": 301,
+        "toPath": "/post/zamna-tulum"
+      },
+      "convexId": "kx7fxpwvptyrtvms84vc4kz5t98m4eq8",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
+      "locales": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "base": {
+        "fromPath": "/es-mx/post/zamna-tulesm-zamna-tulum",
+        "statusCode": 301,
+        "toPath": "/es-mx/post/zamna-tulum"
+      },
+      "convexId": "kx793tj3thx9xx6t82d8mvyay58m51p0",
+      "lastUpdated": "2026-12-15T08:45:36.243Z",
       "locales": {
         "en": {},
         "es": {}
