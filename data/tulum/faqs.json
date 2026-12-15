@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T08:16:56.539Z",
+  "syncedAt": "2026-12-15T08:19:52.544Z",
   "citySlug": "tulum",
   "faqs": [
     {
@@ -10207,6 +10207,138 @@
         "es": {
           "answer": "Sí. Hay aparcamiento gratuito en las instalaciones de la urbanización Aflora, en Aldea Zama.",
           "name": "¿Hay aparcamiento en Panza Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "does-m-tulum-take-reservations"
+      },
+      "convexId": "k57aqngsh85s82wphnh2ngs9g58m4s0a",
+      "lastUpdated": "2026-12-15T08:19:26.513Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. Reservations are a good idea for larger groups and event nights, and you can book a table through its page on Tulum Bible.",
+          "name": "Does M Tulum take reservations?"
+        },
+        "es": {
+          "answer": "Sí. Es recomendable reservar para grupos grandes y en noches de eventos, y puedes reservar una mesa a través de su página en Tulum Bible.",
+          "name": "¿Se pueden hacer reservas en M Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "what-are-m-tulum-s-opening-hours"
+      },
+      "convexId": "k578ahf3fh6srwnr4bqnewyydh8m5pxz",
+      "lastUpdated": "2026-12-15T08:19:26.513Z",
+      "locales": {
+        "en": {
+          "answer": "The venue is open every day from 11 am to 2 am, so you can come for breakfast, an afternoon drink or a late night out.",
+          "name": "What are M Tulum's opening hours?"
+        },
+        "es": {
+          "answer": "El local abre todos los días de 11:00 a 2:00, así que puedes venir a desayunar, a tomarte una copa por la tarde o a salir hasta altas horas de la madrugada.",
+          "name": "¿Cuál es el horario de apertura de M Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "is-there-food-besides-hookah-at-m-tulum"
+      },
+      "convexId": "k5700fb41drmc0jakz5hwh7zb98m4kg1",
+      "lastUpdated": "2026-12-15T08:19:26.513Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. The kitchen serves breakfast, lunch and dinner, with pizzas and Mexican plates like shrimp tacos, plus vegetarian options.",
+          "name": "Is there food besides hookah at M Tulum?"
+        },
+        "es": {
+          "answer": "Sí. La cocina sirve desayunos, comidas y cenas, con pizzas y platos mexicanos como los tacos de gambas, además de opciones vegetarianas.",
+          "name": "¿Hay algo más que comer, aparte de la cachimba, en M Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "how-much-does-a-visit-to-m-tulum-cost"
+      },
+      "convexId": "k577y8y68avn7mwrh540deecnn8m58qj",
+      "lastUpdated": "2026-12-15T08:19:26.513Z",
+      "locales": {
+        "en": {
+          "answer": "Prices across the venue fall in the MXN 100-600 range per person, which is affordable by Tulum standards. Look out for the recurring 2-for-1 margaritas deal.",
+          "name": "How much does a visit to M Tulum cost?"
+        },
+        "es": {
+          "answer": "Los precios en todo el local oscilan entre los 100 y los 600 MXN por persona, lo cual resulta asequible para los estándares de Tulum. No te pierdas la oferta habitual de 2 por 1 en margaritas.",
+          "name": "¿Cuánto cuesta una visita a M Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "is-m-tulum-good-for-groups-and-celebrations"
+      },
+      "convexId": "k572e0g7ayxbs0k82mnhe0ss2s8m42jb",
+      "lastUpdated": "2026-12-15T08:19:26.513Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. It is set up for groups and celebrations, from birthdays to bachelor parties and anniversaries, with a pool, hookah, DJ and live-music nights.",
+          "name": "Is M Tulum good for groups and celebrations?"
+        },
+        "es": {
+          "answer": "Sí. Está pensado para grupos y celebraciones, desde cumpleaños hasta despedidas de soltero y aniversarios, y cuenta con piscina, cachimba, DJ y noches de música en directo.",
+          "name": "¿Es M Tulum un buen lugar para grupos y celebraciones?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "are-pets-allowed-at-m-tulum"
+      },
+      "convexId": "k572hh8ej72f3p94wy4x143bvd8m5khd",
+      "lastUpdated": "2026-12-15T08:19:26.513Z",
+      "locales": {
+        "en": {
+          "answer": "Yes, the venue welcomes pets, and there is free parking and wheelchair access on site.",
+          "name": "Are pets allowed at M Tulum?"
+        },
+        "es": {
+          "answer": "Sí, el recinto admite mascotas y dispone de aparcamiento gratuito y acceso para sillas de ruedas.",
+          "name": "¿Se admiten mascotas en el M Tulum?"
         }
       }
     }
