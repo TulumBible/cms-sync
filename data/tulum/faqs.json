@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T08:49:00.475Z",
+  "syncedAt": "2026-12-15T21:52:41.157Z",
   "citySlug": "tulum",
   "faqs": [
     {
@@ -10537,6 +10537,28 @@
         "es": {
           "answer": "Sí. El restaurante ofrece aparcamiento gratuito, además de servicio de aparcacoches para los clientes.",
           "name": "¿Hay aparcamiento en Tora Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "event"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "how-much-are-day-zero-tulum-2027-tickets"
+      },
+      "convexId": "k57c4ft01svfa2mhnktay32zts8m4qy7",
+      "lastUpdated": "2026-12-15T21:52:27.896Z",
+      "locales": {
+        "en": {
+          "answer": "Day Zero tickets are sold only through the official Day Zero site, where you can see the current price. Tulum Bible does not sell them. We book VIP tables, from USD 4,000 for up to eight guests.",
+          "name": "How much are Day Zero Tulum 2027 tickets?"
+        },
+        "es": {
+          "answer": "Las entradas para Day Zero se venden solo en el sitio oficial del festival, donde puedes ver el precio actual. Tulum Bible no las vende. Reservamos mesas VIP, desde 4,000 USD para hasta ocho personas.",
+          "name": "¿Cuánto cuestan las entradas para Day Zero Tulum 2027?"
         }
       }
     }
