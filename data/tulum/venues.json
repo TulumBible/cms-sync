@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T07:51:15.321Z",
+  "syncedAt": "2026-12-15T08:00:23.177Z",
   "citySlug": "tulum",
   "venues": [
     {
@@ -3666,6 +3666,224 @@
           "metaDescription": "Kuul Beach Club Tulum: club frente al mar con piscina, DJ al atardecer y sin gasto mínimo en la Zona Hotelera",
           "name": "Kuul Beach Club",
           "slug": "kuul-beach-club",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "amenityIds": [],
+        "area": "hotel-zone",
+        "category": "restaurant",
+        "consumptionPackages": [],
+        "drinkMenuUrl": null,
+        "faqIds": [],
+        "foodMenuUrl": null,
+        "googleMapsCode": "Carretera Tulum-Boca Paila Km 7, Zona Hotelera, Tulum",
+        "googlePlaceId": null,
+        "hideReservationForm": false,
+        "hubImage": null,
+        "images": [
+          {
+            "alt": "Tora Tulum dining room with woven lamps and candlelit tables",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/d9a65d20-2c07-471e-0f8f-42f0cb0a6500/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          }
+        ],
+        "isClosed": false,
+        "isFeatured": false,
+        "isFeaturedOnCoreTulum": false,
+        "isHiddenFromHubs": false,
+        "openingHoursHtml": "",
+        "priority": 5,
+        "promotion": null,
+        "publishedAt": null,
+        "reelUrl": null,
+        "reviewIds": [],
+        "tableLayoutImage": null,
+        "tags": [],
+        "tbvId": "TBV_E37Y8E"
+      },
+      "convexId": "jh747pph2x66zc71d33mmy1jp18m56e4",
+      "lastUpdated": "2026-12-15T07:52:04.726Z",
+      "locales": {
+        "en": {
+          "address": "Carr. Tulum-Boca Paila 5-Km 7, Tulum Beach, Zona Hotelera, 77780 Tulum, Q.R.",
+          "body": "",
+          "coverCharge": "",
+          "description": "Tora Tulum is a Grupo RosaNegra restaurant at km 7 of the Tulum beach road, in the Hotel Zone.",
+          "hubBlurb": "",
+          "menuDescription": "",
+          "metaDescription": "",
+          "name": "Tora Tulum",
+          "slug": "tora-tulum",
+          "tableInformation": ""
+        },
+        "es": {
+          "address": "Carr. Tulum-Boca Paila 5-Km 7, Tulum Beach, Zona Hotelera, 77780 Tulum, Q.R.",
+          "body": "",
+          "coverCharge": "",
+          "description": "Tora Tulum es un restaurante de Grupo RosaNegra en el km 7 de la carretera Tulum–Boca Paila, en la Zona Hotelera.",
+          "hubBlurb": "",
+          "menuDescription": "",
+          "metaDescription": "",
+          "name": "Tora Tulum",
+          "slug": "tora-tulum",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "amenityIds": [],
+        "area": "aldea-zama",
+        "category": "restaurant",
+        "consumptionPackages": [],
+        "cuisines": [
+          "mexican",
+          "international"
+        ],
+        "drinkMenuUrl": null,
+        "faqIds": [],
+        "foodMenuUrl": null,
+        "googleMapsCode": "Av. Aldea Zama 10, Aldea Zama, Tulum",
+        "googlePlaceId": null,
+        "hideReservationForm": false,
+        "hubImage": null,
+        "images": [
+          {
+            "alt": "Panza Tulum dining terrace under a slatted pergola",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/665706bb-e9e2-402f-ee3a-770770491500/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          },
+          {
+            "alt": "Breakfast spread at Panza Tulum",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/d4ae59c7-71b8-4148-6f23-7ee94ce6b400/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          },
+          {
+            "alt": "Wood-fired pizza at Panza Tulum",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/76121810-76be-4bd5-5fda-770ca4abc300/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          },
+          {
+            "alt": "Cocktail being strained at Panza Tulum bar",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b4cfd1b6-08c3-41a8-7027-41ae23c70d00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          },
+          {
+            "alt": "Guests toasting with cocktails at Panza Tulum",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/f399a05f-dde7-4263-8b95-86e27f8e6900/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          }
+        ],
+        "isClosed": false,
+        "isFeatured": false,
+        "isFeaturedOnCoreTulum": false,
+        "isHiddenFromHubs": false,
+        "openingHoursHtml": "<p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p><p>08:00 - 22:00</p>",
+        "priority": 5,
+        "promotion": null,
+        "publishedAt": null,
+        "reelUrl": null,
+        "reviewIds": [],
+        "tableLayoutImage": null,
+        "tags": [],
+        "tbvId": "TBV_EMYR3Q"
+      },
+      "convexId": "jh73cwhwk4b7mkcs72tm27atys8m40tj",
+      "lastUpdated": "2026-12-15T07:52:04.726Z",
+      "locales": {
+        "en": {
+          "address": "Av. Aldea Zama 10, Aldea Zama, 77760 Tulum, Q.R.",
+          "body": "",
+          "coverCharge": "",
+          "description": "Panza is the restaurant and bar at Aflora Tulum in Aldea Zama, serving contemporary Mexican and international cooking with local produce, daily from 8 am to 10 pm.",
+          "hubBlurb": "",
+          "menuDescription": "",
+          "metaDescription": "",
+          "name": "Panza Tulum",
+          "slug": "panza-tulum",
+          "tableInformation": ""
+        },
+        "es": {
+          "address": "Av. Aldea Zama 10, Aldea Zama, 77760 Tulum, Q.R.",
+          "body": "",
+          "coverCharge": "",
+          "description": "Panza es el restaurante y bar de Aflora Tulum, en Aldea Zama, con cocina mexicana contemporánea e internacional e ingredientes locales, todos los días de 8 am a 10 pm.",
+          "hubBlurb": "",
+          "menuDescription": "",
+          "metaDescription": "",
+          "name": "Panza Tulum",
+          "slug": "panza-tulum",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "amenityIds": [],
+        "area": "downtown",
+        "category": "bar",
+        "consumptionPackages": [],
+        "drinkMenuUrl": null,
+        "faqIds": [],
+        "foodMenuUrl": null,
+        "googleMapsCode": "Av. Tulum 88, Centro, Tulum",
+        "googlePlaceId": null,
+        "hideReservationForm": false,
+        "hubImage": null,
+        "images": [
+          {
+            "alt": "M Tulum pool lit at night with neon wings and bar tables",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/8f5debd4-0d43-48ff-3005-94e87624bf00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          },
+          {
+            "alt": "Crowd dancing at M Tulum",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/d5b2ad68-0766-4d86-b427-6243b64f7700/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          },
+          {
+            "alt": "DJ playing at M Tulum",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/a19683c0-e85c-422f-6cf3-4abbc3ffd300/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          },
+          {
+            "alt": "Guest dancing in the pool at M Tulum",
+            "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/64a5f670-b00c-4cf3-d4a4-0e3038739100/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          }
+        ],
+        "isClosed": false,
+        "isFeatured": false,
+        "isFeaturedOnCoreTulum": false,
+        "isHiddenFromHubs": false,
+        "openingHoursHtml": "<p>11:00 - 02:00</p><p>11:00 - 02:00</p><p>11:00 - 02:00</p><p>11:00 - 02:00</p><p>11:00 - 02:00</p><p>11:00 - 02:00</p><p>11:00 - 02:00</p>",
+        "priority": 5,
+        "promotion": null,
+        "publishedAt": "2026-12-15T08:00:09.282Z",
+        "reelUrl": null,
+        "reviewIds": [],
+        "tableLayoutImage": null,
+        "tags": [],
+        "tbvId": "TBV_SSRCGZ"
+      },
+      "convexId": "jh73bv5rfcawaefn3jhhrsz2m98m55x5",
+      "lastUpdated": "2026-12-15T08:00:12.734Z",
+      "locales": {
+        "en": {
+          "address": "Av. Tulum 88, Tulum Centro, 77780 Tulum, Q.R.",
+          "body": "",
+          "coverCharge": "",
+          "description": "M Tulum is a hookah bar, restaurant and pool lounge on Avenida Tulum in downtown Tulum, with indoor and outdoor seating, open daily from 11 am to 2 am.",
+          "hubBlurb": "",
+          "menuDescription": "",
+          "metaDescription": "",
+          "name": "M Tulum",
+          "slug": "m-tulum",
+          "tableInformation": ""
+        },
+        "es": {
+          "address": "Av. Tulum 88, Tulum Centro, 77780 Tulum, Q.R.",
+          "body": "",
+          "coverCharge": "",
+          "description": "M Tulum es un bar de hookah, restaurante y lounge con alberca sobre la Avenida Tulum, en el centro, con mesas adentro y al aire libre, abierto todos los días de 11 am a 2 am.",
+          "hubBlurb": "",
+          "menuDescription": "",
+          "metaDescription": "",
+          "name": "M Tulum",
+          "slug": "m-tulum",
           "tableInformation": ""
         }
       }
