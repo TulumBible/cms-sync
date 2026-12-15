@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T04:00:51.160Z",
+  "syncedAt": "2026-12-15T06:59:47.246Z",
   "citySlug": "tulum",
   "events": [
     {
@@ -73,6 +73,400 @@
           "hubBlurb": "<p><strong>Tu Brunch se instala en Mía Beach Club para ofrecer una jornada gratuita de música house el 18 de diciembre.</strong> Tu Brunch se apodera de Mía Beach Club para ofrecer un viernes de house, deep house y afro house a orillas del mar. Aaron Reynoso, Channel Freed, Frändel y Kelila pincharán durante todo el día, desde última hora de la mañana hasta la puesta de sol. La entrada es gratuita y se pueden reservar tumbonas y mesas con antelación.</p><p><strong>Fecha:</strong> viernes, 18 de diciembre de 2026, a partir de las 11:00 h<br><strong>Cartel:</strong> AARON REYNOSO, CHANNEL FREED, FRÄNDEL, KELTLA<br><strong>Reservas:</strong> a través de Tulum Bible</p>",
           "name": "Tu Brunch Pop Up",
           "slug": "tu-brunch-pop-up-mia",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://wa.me/529841457101?text=Hello!%20I'm%20interested%20in%20NYE%202027%20at%20IKAL%20Arena",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $1,333",
+        "endDate": "2027-01-01T08:30",
+        "eventType": "NYE",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "NYE 2027 at IKAL Arena flyer",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/bb381417-c99d-4491-0e81-bfaa63cdcc00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "NYE 2027 at IKAL Arena flyer",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/bb381417-c99d-4491-0e81-bfaa63cdcc00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "Parra for Cuva",
+          "Eduardo Castillo",
+          "Ape Chimba",
+          "PAAX"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m3 0h1m2 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h4m2 0h1m1 0h2m1 0h1m5 0h1m3 0h7M0 1.5h1m5 0h1m2 0h2m1 0h1m3 0h2m1 0h4m3 0h1m8 0h1m1 0h1m1 0h1m2 0h2m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h3m1 0h1m1 0h1m2 0h1m1 0h5m2 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h2m1 0h1m4 0h5m1 0h1m5 0h3m2 0h1m1 0h1m1 0h6m1 0h1m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m2 0h2m2 0h2m2 0h6m1 0h1m1 0h2m4 0h1m2 0h1m3 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m4 0h3m1 0h2m5 0h1m3 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h1m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m3 0h2m1 0h1m2 0h1m2 0h8M0 8.5h1m1 0h5m2 0h3m2 0h1m3 0h4m2 0h5m4 0h3m3 0h1m1 0h1m4 0h5M1 9.5h1m1 0h2m2 0h12m1 0h1m2 0h1m3 0h2m2 0h1m1 0h3m1 0h3m1 0h2m1 0h2m1 0h1m1 0h2m1 0h1M1 10.5h1m1 0h5m2 0h2m1 0h1m2 0h1m1 0h2m2 0h1m3 0h3m4 0h2m2 0h1m1 0h2m5 0h1m1 0h1M2 11.5h1m2 0h1m1 0h1m1 0h1m5 0h1m5 0h1m1 0h1m3 0h1m1 0h1m4 0h1m1 0h3m4 0h4m4 0h1M0 12.5h4m2 0h1m2 0h1m1 0h1m1 0h1m3 0h2m1 0h1m2 0h1m1 0h1m2 0h1m2 0h5m2 0h1m2 0h1m2 0h1m4 0h1m1 0h2M1 13.5h4m2 0h1m1 0h1m8 0h1m2 0h2m2 0h1m3 0h1m3 0h1m2 0h2m9 0h5M1 14.5h3m1 0h2m1 0h2m1 0h1m1 0h3m1 0h2m3 0h3m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m2 0h4m2 0h1m1 0h1m3 0h2M0 15.5h2m1 0h1m1 0h1m2 0h1m1 0h3m1 0h2m4 0h1m3 0h1m2 0h1m4 0h2m2 0h5m3 0h1m6 0h2M0 16.5h2m2 0h1m1 0h3m2 0h3m2 0h6m1 0h2m2 0h5m3 0h2m1 0h2m1 0h3m1 0h2m3 0h1m1 0h1M0 17.5h1m2 0h1m1 0h1m5 0h1m1 0h1m2 0h2m1 0h1m1 0h2m1 0h2m3 0h2m1 0h2m1 0h4m4 0h1m1 0h1m1 0h3m1 0h2M0 18.5h1m5 0h1m2 0h1m1 0h1m1 0h2m4 0h1m1 0h1m1 0h4m2 0h4m9 0h1m1 0h2m1 0h1m3 0h2M2 19.5h1m2 0h1m1 0h5m3 0h1m1 0h2m5 0h1m1 0h1m1 0h2m2 0h2m1 0h5m1 0h1m2 0h3m1 0h4M1 20.5h2m2 0h6m5 0h2m2 0h2m1 0h1m2 0h1m1 0h1m1 0h1m4 0h2m1 0h1m1 0h5m1 0h3m3 0h1M2 21.5h1m1 0h2m1 0h4m1 0h1m2 0h1m2 0h1m6 0h2m3 0h1m2 0h2m2 0h4m1 0h2m2 0h1m2 0h4M0 22.5h1m1 0h5m3 0h1m4 0h3m1 0h1m1 0h4m2 0h1m2 0h1m1 0h1m3 0h1m3 0h1m2 0h6m1 0h1M2 23.5h1m2 0h1m1 0h1m2 0h3m1 0h1m2 0h2m1 0h2m2 0h1m4 0h1m1 0h1m2 0h3m2 0h3m1 0h4m1 0h1m1 0h3M0 24.5h2m2 0h6m1 0h5m3 0h1m3 0h6m2 0h3m2 0h1m2 0h4m1 0h5m1 0h3M0 25.5h3m1 0h1m3 0h1m1 0h3m1 0h5m2 0h1m2 0h1m3 0h1m2 0h3m1 0h2m3 0h1m2 0h2m3 0h2m1 0h1M1 26.5h1m2 0h1m1 0h1m1 0h2m1 0h3m2 0h3m1 0h2m2 0h1m1 0h1m1 0h1m2 0h2m3 0h3m3 0h1m1 0h1m1 0h1m1 0h1m2 0h2M0 27.5h5m3 0h1m1 0h3m3 0h1m2 0h1m1 0h1m2 0h1m3 0h2m4 0h1m1 0h4m2 0h1m1 0h1m3 0h2m1 0h1M1 28.5h8m2 0h2m2 0h1m1 0h6m1 0h5m2 0h4m2 0h1m1 0h1m1 0h10m1 0h1M1 29.5h1m2 0h2m1 0h2m2 0h3m1 0h1m1 0h1m4 0h1m1 0h1m1 0h2m4 0h3m4 0h2m1 0h1m1 0h1m1 0h3m2 0h2M2 30.5h1m1 0h1m1 0h1m2 0h4m1 0h2m6 0h1m1 0h1m2 0h2m1 0h4m1 0h1m1 0h1m5 0h1m2 0h2m2 0h1M2 31.5h4m4 0h1m2 0h1m5 0h1m3 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h2m2 0h1m1 0h1m1 0h2m2 0h1m1 0h2M0 32.5h1m2 0h2m1 0h2m1 0h2m2 0h2m1 0h2m4 0h3m3 0h3m1 0h2m2 0h1m2 0h5m1 0h3m4 0h1M0 33.5h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m2 0h2m1 0h2m2 0h1m1 0h2m1 0h1m2 0h1m2 0h1m1 0h2m2 0h1m1 0h9M0 34.5h2m1 0h6m2 0h1m1 0h1m5 0h2m1 0h1m1 0h1m1 0h10m2 0h1m1 0h4m1 0h1m2 0h1m1 0h3M0 35.5h2m1 0h1m1 0h1m4 0h12m1 0h1m1 0h1m3 0h1m2 0h1m1 0h1m1 0h11m1 0h1m1 0h1m1 0h1M1 36.5h2m1 0h3m1 0h2m3 0h1m2 0h4m2 0h4m1 0h1m3 0h4m1 0h1m5 0h1m1 0h1m1 0h1M0 37.5h1m6 0h3m4 0h4m1 0h4m1 0h2m2 0h1m1 0h3m1 0h3m1 0h1m6 0h1m3 0h3M0 38.5h1m1 0h1m1 0h1m1 0h2m2 0h1m1 0h2m4 0h2m2 0h1m1 0h1m2 0h1m1 0h2m1 0h2m4 0h1m1 0h1m2 0h4m3 0h3M0 39.5h1m1 0h1m2 0h1m1 0h1m1 0h3m5 0h1m2 0h3m1 0h1m2 0h1m2 0h1m4 0h2m2 0h1m1 0h1m3 0h1m1 0h1m2 0h2M1 40.5h1m2 0h3m1 0h1m4 0h6m3 0h2m3 0h2m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m5 0h2m1 0h1m1 0h1m1 0h1M0 41.5h1m1 0h1m2 0h1m1 0h1m2 0h2m2 0h1m2 0h1m1 0h1m1 0h1m2 0h1m3 0h1m2 0h3m1 0h2m2 0h1m4 0h1m4 0h3M0 42.5h2m1 0h4m1 0h4m1 0h3m6 0h1m2 0h3m1 0h1m2 0h2m2 0h2m1 0h1m3 0h1m1 0h1m3 0h1m1 0h2M1 43.5h2m4 0h2m3 0h1m2 0h3m2 0h1m2 0h2m1 0h2m1 0h1m3 0h2m1 0h1m2 0h3m1 0h1m1 0h3m2 0h2M3 44.5h1m2 0h3m3 0h1m1 0h1m3 0h2m2 0h7m4 0h3m2 0h3m1 0h1m1 0h5M8 45.5h5m2 0h2m1 0h1m2 0h1m2 0h1m3 0h4m11 0h2m3 0h2m1 0h1M0 46.5h7m8 0h4m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h1m2 0h2m1 0h1m1 0h1M0 47.5h1m5 0h1m1 0h1m2 0h1m3 0h1m3 0h2m2 0h2m3 0h2m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h2m3 0h2M0 48.5h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h6m1 0h1m1 0h8m4 0h1m1 0h1m5 0h10M0 49.5h1m1 0h3m1 0h1m1 0h1m1 0h1m4 0h1m1 0h1m2 0h1m10 0h1m1 0h5m1 0h4m3 0h1m3 0h2M0 50.5h1m1 0h3m1 0h1m1 0h2m1 0h2m6 0h1m1 0h1m1 0h1m2 0h1m1 0h1m4 0h3m1 0h1m5 0h1m5 0h1m1 0h1M0 51.5h1m5 0h1m2 0h2m1 0h6m1 0h2m4 0h3m1 0h1m2 0h1m1 0h1m1 0h3m6 0h2m1 0h4M0 52.5h7m1 0h1m1 0h1m2 0h1m1 0h1m2 0h3m4 0h1m2 0h1m2 0h3m1 0h1m1 0h1m3 0h9<!--vb:53-->",
+        "startDate": "2026-12-31",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_RUFD39",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-1",
+            "isTable": false,
+            "name": "Admission · 14–23 Dec",
+            "price": 3555,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-2",
+            "isTable": false,
+            "name": "Admission · 24–30 Dec",
+            "price": 4000,
+            "sortOrder": 1,
+            "status": "upcoming"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-3",
+            "isTable": false,
+            "name": "Admission · Door",
+            "price": 4500,
+            "sortOrder": 2,
+            "status": "upcoming"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-4",
+            "isTable": false,
+            "name": "Group admission (4–8 people, per person)",
+            "price": 3111,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-5",
+            "isTable": false,
+            "name": "Dinner, 20:30–23:00 (admission not included)",
+            "price": 1333,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-6",
+            "isTable": true,
+            "name": "Bed for 2 (min. spend 8,888)",
+            "price": 8888,
+            "sortOrder": 5,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-7",
+            "isTable": true,
+            "name": "Bed for 4 (min. spend 17,777)",
+            "price": 17777,
+            "sortOrder": 6,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-8",
+            "isTable": true,
+            "name": "Bed for 6 (min. spend 26,666)",
+            "price": 26666,
+            "sortOrder": 7,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-9",
+            "isTable": true,
+            "name": "DUNA: bed, dinner and admission for 4",
+            "price": 28441,
+            "sortOrder": 8,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ikal27-10",
+            "isTable": true,
+            "name": "CAYO: 2 beds, dinner and admission for 8",
+            "price": 54218,
+            "sortOrder": 9,
+            "status": "on_sale"
+          }
+        ],
+        "time": "20:00 - 08:30",
+        "url": null,
+        "venueName": "IKAL Arena",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57fcyjgwe57jmmrwv7jmwv65x8m3t10",
+      "lastUpdated": "2026-12-15T06:59:14.228Z",
+      "locales": {
+        "en": {
+          "body": "<p>IKAL ARENA's New Year's Eve runs from 31 December 2026 into the morning of 1 January at ARENA Tulum, on the beach road at km 4.2, with doors at 8 pm and the night ending at 8:30 am. Eduardo Castillo opens live through midnight, followed by Ape Chimba live, a DJ set by PAAX and a closing live set by Parra for Cuva at first light. Admission, a Mediterranean dinner with two house cocktails, and beds with a minimum spend are sold separately, prices rise in date windows, and entry is strictly 18+ with ID.</p>",
+          "description": "NYE at ARENA Tulum on the beach road: Eduardo Castillo, Ape Chimba, PAAX and Parra for Cuva play from doors at 8 pm until sunrise. Dinner sold separately. 18+.",
+          "hubBlurb": "",
+          "name": "NYE 2027 at IKAL Arena",
+          "slug": "nye-2027-ikal-arena-parra-for-cuva",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<p>El Año Nuevo de IKAL ARENA va del 31 de diciembre de 2026 a la mañana del 1 de enero en ARENA Tulum, en el km 4.2 de la carretera de la zona hotelera, con apertura de puertas a las 8 pm y cierre a las 8:30 am. Eduardo Castillo abre en vivo y lleva la medianoche, le siguen Ape Chimba en vivo, un set de DJ de PAAX y el cierre en vivo de Parra for Cuva con la primera luz. El acceso, la cena mediterránea con dos cócteles de la casa y las camas con consumo mínimo se venden por separado, los precios suben por ventanas de fecha y el acceso es solo para mayores de 18 años con identificación.</p>",
+          "description": "Año Nuevo en ARENA Tulum, zona hotelera: Eduardo Castillo, Ape Chimba, PAAX y Parra for Cuva desde las 8 pm hasta el amanecer. Cena aparte. Solo mayores de 18.",
+          "hubBlurb": "",
+          "name": "NYE 2027 at IKAL Arena",
+          "slug": "nye-2027-ikal-arena-parra-for-cuva",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://wa.me/529841457101?text=Hello!%20I'm%20interested%20in%20NYE%202027%20at%20Mtulum",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $1,500",
+        "endDate": "2027-01-01T02:00",
+        "eventType": "NYE",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "NYE 2027 at Mtulum flyer",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/0339fb26-b5e9-49bb-7a86-943b74560400/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "NYE 2027 at Mtulum flyer",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/0339fb26-b5e9-49bb-7a86-943b74560400/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": null,
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m2 0h2m2 0h2m1 0h2m1 0h2m2 0h1m1 0h1m3 0h2m1 0h4m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h2m1 0h1m3 0h1m1 0h2m5 0h2m2 0h3m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h2m1 0h4m1 0h7m3 0h3m2 0h1m1 0h2m2 0h1m1 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m3 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h2m1 0h1m1 0h4m6 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h2m1 0h3m2 0h1m1 0h1m1 0h1m1 0h6m1 0h2m2 0h1m1 0h1m1 0h1m4 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m2 0h3m2 0h1m1 0h4m2 0h1m3 0h9m3 0h1m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m2 0h3m1 0h1m1 0h5m3 0h1m3 0h2m2 0h1m1 0h1M0 8.5h1m2 0h6m1 0h2m1 0h1m1 0h3m1 0h2m1 0h10m2 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h3M0 9.5h1m1 0h2m1 0h1m1 0h1m4 0h1m2 0h2m4 0h1m1 0h4m5 0h5m4 0h1m1 0h1m1 0h4M4 10.5h3m2 0h6m1 0h1m1 0h3m4 0h2m2 0h1m3 0h1m1 0h1m1 0h3m1 0h1m3 0h2M0 11.5h1m3 0h2m1 0h1m1 0h2m1 0h1m1 0h7m2 0h1m4 0h2m3 0h1m3 0h3m1 0h1m4 0h1m1 0h1M0 12.5h2m3 0h3m1 0h1m3 0h2m2 0h5m3 0h4m2 0h3m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3M0 13.5h6m2 0h5m1 0h1m1 0h1m4 0h3m1 0h3m1 0h1m2 0h2m2 0h2m2 0h1m1 0h1m1 0h4M0 14.5h5m1 0h4m1 0h1m2 0h3m2 0h4m2 0h1m7 0h2m1 0h2m1 0h1m4 0h2m1 0h2M4 15.5h2m1 0h1m1 0h2m1 0h1m2 0h1m2 0h2m1 0h5m2 0h2m3 0h1m3 0h3m3 0h3m2 0h1M1 16.5h4m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m1 0h2m2 0h2m1 0h1m1 0h2m4 0h1m2 0h1m2 0h2m1 0h1M2 17.5h1m4 0h1m1 0h2m1 0h3m1 0h1m3 0h1m2 0h1m2 0h3m2 0h1m2 0h1m2 0h4m1 0h1m2 0h3M0 18.5h5m1 0h1m3 0h1m1 0h2m2 0h2m1 0h1m4 0h2m3 0h2m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h3M4 19.5h2m1 0h1m2 0h1m1 0h2m2 0h1m1 0h1m2 0h4m3 0h2m1 0h1m8 0h2m3 0h1m2 0h1M0 20.5h2m2 0h1m1 0h4m3 0h2m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h3m3 0h1m3 0h1M0 21.5h2m2 0h1m2 0h1m2 0h1m1 0h2m1 0h1m2 0h1m2 0h3m4 0h2m3 0h1m1 0h6m2 0h1m4 0h1M0 22.5h3m1 0h6m1 0h2m3 0h1m4 0h6m1 0h1m1 0h2m8 0h5m1 0h1m1 0h1M0 23.5h1m1 0h1m1 0h1m3 0h2m1 0h2m3 0h1m1 0h3m1 0h1m3 0h3m4 0h1m2 0h1m1 0h3m3 0h4M0 24.5h2m1 0h2m1 0h1m1 0h1m1 0h7m2 0h2m1 0h1m1 0h1m1 0h1m2 0h3m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1M2 25.5h3m3 0h1m1 0h1m1 0h2m3 0h1m1 0h1m2 0h1m3 0h1m3 0h1m3 0h3m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1M0 26.5h3m1 0h7m1 0h4m1 0h1m1 0h1m1 0h7m2 0h5m4 0h6m1 0h3M0 27.5h1m1 0h2m4 0h2m3 0h2m2 0h1m1 0h1m1 0h2m4 0h3m1 0h3m1 0h3m1 0h1m4 0h1M0 28.5h5m1 0h4m1 0h3m1 0h1m2 0h1m1 0h5m1 0h2m1 0h2m2 0h1m1 0h4m5 0h5M2 29.5h3m5 0h2m6 0h1m2 0h2m1 0h1m1 0h1m3 0h2m1 0h2m3 0h1m2 0h1m2 0h2m1 0h1M1 30.5h1m2 0h1m1 0h2m1 0h2m1 0h2m1 0h3m1 0h2m1 0h5m2 0h1m1 0h3m3 0h1m2 0h4m1 0h2m1 0h1M0 31.5h1m2 0h2m6 0h1m1 0h3m2 0h4m1 0h1m2 0h1m1 0h4m1 0h2m5 0h1m1 0h1m3 0h1M0 32.5h3m3 0h2m2 0h1m1 0h2m1 0h2m1 0h4m3 0h3m1 0h1m1 0h1m2 0h1m2 0h2m1 0h2m1 0h3m1 0h1M0 33.5h1m1 0h1m4 0h4m1 0h1m2 0h1m1 0h2m1 0h2m4 0h1m5 0h1m2 0h2m4 0h1m3 0h2M0 34.5h1m5 0h3m2 0h2m1 0h4m1 0h3m2 0h1m1 0h1m1 0h2m1 0h1m1 0h2m4 0h4m2 0h1m1 0h1M1 35.5h2m2 0h1m2 0h3m3 0h9m5 0h1m3 0h1m1 0h2m1 0h2m1 0h2m1 0h4M0 36.5h1m5 0h6m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m2 0h2m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m3 0h1M0 37.5h1m1 0h1m2 0h1m2 0h1m1 0h5m1 0h1m1 0h3m3 0h2m4 0h1m2 0h1m4 0h1m1 0h2m1 0h1m2 0h1M1 38.5h1m3 0h10m2 0h1m1 0h1m1 0h1m1 0h4m2 0h2m3 0h2m1 0h2m4 0h1m2 0h1M1 39.5h3m3 0h3m2 0h1m5 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h1m1 0h3m1 0h2m1 0h1M0 40.5h3m3 0h1m2 0h1m2 0h1m1 0h1m2 0h2m1 0h8m1 0h5m1 0h2m1 0h8m2 0h1M8 41.5h2m2 0h1m3 0h1m1 0h2m2 0h1m3 0h1m2 0h1m2 0h1m1 0h1m1 0h5m3 0h2m2 0h1M0 42.5h7m1 0h2m1 0h1m1 0h1m6 0h1m1 0h1m1 0h1m1 0h1m4 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h2m1 0h2M0 43.5h1m5 0h1m1 0h1m1 0h3m2 0h2m2 0h1m1 0h2m3 0h2m1 0h1m2 0h3m2 0h1m1 0h2m3 0h1m1 0h1m1 0h1M0 44.5h1m1 0h3m1 0h1m1 0h2m2 0h1m4 0h10m1 0h7m1 0h1m1 0h1m1 0h8M0 45.5h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m1 0h2m5 0h2m2 0h3m2 0h1m2 0h3m3 0h1m1 0h1m1 0h1m2 0h1M0 46.5h1m1 0h3m1 0h1m3 0h2m4 0h2m2 0h1m1 0h1m1 0h2m1 0h3m1 0h1m1 0h2m1 0h1m2 0h1m2 0h3m2 0h2M0 47.5h1m5 0h1m2 0h1m3 0h1m1 0h2m2 0h2m1 0h1m1 0h3m1 0h1m4 0h1m1 0h4m1 0h2m3 0h1m1 0h2M0 48.5h7m1 0h2m3 0h2m1 0h2m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m3 0h1m1 0h4m1 0h1<!--vb:49-->",
+        "startDate": "2026-12-31",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_XZWBDW",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-mtulum27-0",
+            "isTable": false,
+            "name": "General Admission",
+            "price": 1500,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-mtulum27-1",
+            "isTable": true,
+            "name": "VIP Table (reservation fee)",
+            "price": 2000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          }
+        ],
+        "time": "21:00 - 02:00",
+        "url": null,
+        "venueName": "Mtulum",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j579tsaddht49gyezcq90d9v998m3t1n",
+      "lastUpdated": "2026-12-15T06:59:12.791Z",
+      "locales": {
+        "en": {
+          "body": "<p>M Tulum, a hookah and pool lounge on Avenida Tulum in the town centre, holds a New Year's Eve party on 31 December 2026 from 9 pm to 2 am with live DJs playing hip hop, R&B, afrobeats, dancehall, reggaeton and Latin music. General admission is 1,500 MXN and includes a choice of three shots of Don Julio Reposado or three glasses of prosecco. VIP tables carry a 2,000 MXN reservation fee plus a bottle minimum; entry is 18+ with valid ID and tickets are non-refundable.</p>",
+          "description": "New Year's Eve at M Tulum on Avenida Tulum: hip hop, R&B, afrobeats, dancehall and reggaeton with live DJs, hookah and VIP tables, 9 pm to 2 am. 18+.",
+          "hubBlurb": "",
+          "name": "NYE 2027 at Mtulum",
+          "slug": "nye-2027-mtulum",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<p>M Tulum, un lounge de hookah con alberca sobre la Avenida Tulum, en el centro, organiza una fiesta de Año Nuevo el 31 de diciembre de 2026 de 9 pm a 2 am, con DJs en vivo de hip hop, R&B, afrobeats, dancehall, reguetón y música latina. El acceso general cuesta 1,500 MXN e incluye a elegir tres shots de Don Julio Reposado o tres copas de prosecco. Las mesas VIP tienen un cargo de reservación de 2,000 MXN más un mínimo de botellas; acceso solo para mayores de 18 años con identificación y los boletos no son reembolsables.</p>",
+          "description": "Año Nuevo en M Tulum, sobre la Avenida Tulum: hip hop, R&B, afrobeats, dancehall y reguetón con DJs en vivo, hookah y mesas VIP, de 9 pm a 2 am. +18.",
+          "hubBlurb": "",
+          "name": "NYE 2027 at Mtulum",
+          "slug": "nye-2027-mtulum",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://wa.me/529841457101?text=Hello!%20I'm%20interested%20in%20NYE%202027%20at%20Panza",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $1,200",
+        "endDate": "2027-01-01T00:30",
+        "eventType": "NYE",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "NYE 2027 at Panza flyer",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/c2db78ab-9c20-4a53-9be4-53f597e35e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "NYE 2027 at Panza flyer",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/c2db78ab-9c20-4a53-9be4-53f597e35e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "Lorena Bellavia & Jorge Méndez",
+          "Manuscula"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m2 0h2m2 0h2m1 0h2m1 0h2m2 0h1m2 0h1m3 0h6m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h3m3 0h2m1 0h3m1 0h1m3 0h1m1 0h2m1 0h1m3 0h2m2 0h3m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h7m1 0h2m1 0h4m1 0h1m1 0h2m3 0h4m1 0h2m1 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m2 0h2m2 0h1m1 0h1m1 0h2m1 0h1m1 0h4m3 0h3m3 0h2m2 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h2m2 0h2m3 0h3m2 0h10m1 0h1m1 0h1m1 0h1m4 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m4 0h2m1 0h4m2 0h1m1 0h1m3 0h2m1 0h2m1 0h3m3 0h1m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h2m2 0h1m1 0h1m5 0h2m3 0h1m3 0h2m2 0h1m1 0h1M0 8.5h1m2 0h6m2 0h1m1 0h3m1 0h4m1 0h10m2 0h1m1 0h2m1 0h3m2 0h1m1 0h3M0 9.5h1m1 0h4m1 0h2m1 0h4m4 0h1m2 0h1m2 0h3m5 0h5m2 0h1m2 0h1m2 0h4M5 10.5h2m2 0h1m5 0h1m3 0h1m1 0h1m3 0h2m2 0h1m3 0h1m1 0h1m1 0h3m1 0h3m1 0h2M4 11.5h2m1 0h4m1 0h2m2 0h1m2 0h1m3 0h1m4 0h1m4 0h1m3 0h5m4 0h1m1 0h1M0 12.5h2m1 0h1m1 0h2m2 0h8m3 0h2m1 0h1m1 0h12m1 0h4m2 0h4M1 13.5h2m1 0h2m2 0h1m1 0h3m2 0h1m1 0h11m1 0h2m1 0h2m2 0h2m2 0h1m1 0h1m2 0h3M1 14.5h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m7 0h2m1 0h1m7 0h1m2 0h4m4 0h5M0 15.5h2m1 0h3m2 0h5m5 0h1m1 0h1m2 0h3m3 0h2m2 0h1m3 0h1m1 0h1m3 0h2m3 0h1M4 16.5h1m1 0h2m2 0h1m1 0h2m1 0h1m1 0h1m3 0h1m1 0h2m2 0h2m2 0h1m4 0h1m4 0h1m2 0h4M0 17.5h3m1 0h1m2 0h4m1 0h3m1 0h1m3 0h1m2 0h1m2 0h1m2 0h1m5 0h2m1 0h3m1 0h1m2 0h4M0 18.5h3m2 0h3m1 0h1m2 0h2m2 0h3m1 0h1m3 0h3m2 0h1m3 0h1m3 0h1m2 0h1m1 0h1m2 0h2M2 19.5h4m1 0h1m4 0h1m1 0h1m1 0h2m3 0h5m3 0h1m1 0h2m7 0h2m3 0h1M1 20.5h3m2 0h3m1 0h1m1 0h2m2 0h2m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m4 0h1m2 0h3m2 0h2m3 0h1M0 21.5h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m2 0h2m1 0h1m2 0h3m1 0h1m2 0h2m3 0h1m3 0h4m1 0h2m4 0h1M0 22.5h9m1 0h3m1 0h4m3 0h6m3 0h2m8 0h5m1 0h1m1 0h1M0 23.5h1m1 0h1m1 0h1m3 0h2m1 0h1m2 0h1m1 0h1m2 0h2m1 0h1m3 0h3m4 0h1m2 0h1m1 0h3m3 0h4M0 24.5h2m1 0h2m1 0h1m1 0h2m3 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m2 0h3m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1M2 25.5h3m3 0h1m1 0h4m3 0h3m2 0h1m3 0h1m3 0h1m3 0h3m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1M1 26.5h2m1 0h6m1 0h1m1 0h2m1 0h1m1 0h2m1 0h7m2 0h5m4 0h7m1 0h2M1 27.5h3m1 0h1m2 0h7m3 0h2m1 0h2m4 0h3m1 0h3m1 0h2m2 0h2m3 0h1m1 0h1M0 28.5h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m2 0h4m2 0h2m2 0h1m2 0h1m1 0h3m7 0h1m1 0h2M2 29.5h1m1 0h1m2 0h2m1 0h7m1 0h7m1 0h1m4 0h1m5 0h2m2 0h5m1 0h1M0 30.5h1m2 0h1m1 0h3m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h3m2 0h1m1 0h3m3 0h1m2 0h3m3 0h1m1 0h1M0 31.5h2m2 0h2m2 0h1m4 0h3m2 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h2m4 0h1m3 0h1m1 0h2M0 32.5h1m5 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h4m3 0h3m3 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h3M2 33.5h2m4 0h3m1 0h1m2 0h1m1 0h2m2 0h3m2 0h3m2 0h2m1 0h2m3 0h1m1 0h1m1 0h1m1 0h2M1 34.5h1m1 0h1m2 0h2m2 0h3m2 0h3m8 0h1m1 0h4m1 0h1m1 0h1m2 0h1m1 0h6m1 0h1M2 35.5h2m1 0h1m2 0h1m1 0h1m2 0h11m8 0h1m1 0h2m1 0h2m1 0h2m1 0h6M4 36.5h5m1 0h1m2 0h1m2 0h1m2 0h1m1 0h2m1 0h1m2 0h1m2 0h4m4 0h2m1 0h1m1 0h2M1 37.5h2m1 0h2m1 0h5m5 0h1m1 0h2m3 0h1m1 0h1m3 0h2m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m2 0h1M1 38.5h1m3 0h2m3 0h1m1 0h8m1 0h1m1 0h4m2 0h2m1 0h1m1 0h2m1 0h2m4 0h1m2 0h1M1 39.5h3m3 0h2m3 0h1m1 0h2m3 0h1m1 0h2m1 0h1m3 0h1m1 0h4m1 0h3m1 0h1m1 0h3m1 0h2m1 0h1M0 40.5h3m3 0h1m3 0h6m1 0h2m1 0h8m1 0h5m1 0h2m1 0h8m2 0h1M8 41.5h4m2 0h1m1 0h4m2 0h1m3 0h1m2 0h1m2 0h1m1 0h1m1 0h5m3 0h2m2 0h1M0 42.5h7m1 0h1m2 0h2m1 0h4m2 0h1m1 0h1m1 0h1m1 0h1m4 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h5M0 43.5h1m5 0h1m1 0h2m2 0h3m1 0h1m2 0h1m1 0h2m3 0h2m1 0h1m2 0h2m5 0h2m3 0h1m3 0h1M0 44.5h1m1 0h3m1 0h1m1 0h1m2 0h2m4 0h1m1 0h1m1 0h6m1 0h1m1 0h3m3 0h3m1 0h6m1 0h1M0 45.5h1m1 0h3m1 0h1m1 0h4m1 0h2m3 0h1m1 0h1m1 0h4m1 0h2m3 0h1m2 0h4m2 0h3m1 0h1m2 0h1M0 46.5h1m1 0h3m1 0h1m3 0h1m4 0h3m2 0h1m1 0h1m1 0h1m1 0h6m1 0h2m1 0h1m3 0h9M0 47.5h1m5 0h1m2 0h1m2 0h2m1 0h1m5 0h2m1 0h2m6 0h2m1 0h1m1 0h2m1 0h1m6 0h2M0 48.5h7m1 0h2m3 0h2m1 0h2m1 0h1m1 0h3m1 0h3m1 0h1m1 0h5m2 0h1m2 0h6m1 0h1<!--vb:49-->",
+        "startDate": "2026-12-31",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_QEC5GF",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-panza27-0",
+            "isTable": false,
+            "name": "General Admission (dinner)",
+            "price": 2500,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-panza27-1",
+            "isTable": false,
+            "name": "Children under 8",
+            "price": 1200,
+            "sortOrder": 1,
+            "status": "on_sale"
+          }
+        ],
+        "time": "20:00 - 00:30",
+        "url": null,
+        "venueName": "Panza Tulum",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j570jxqzeatneekqdk5c3g7rqs8m32vb",
+      "lastUpdated": "2026-12-15T06:59:11.378Z",
+      "locales": {
+        "en": {
+          "body": "<p>Panza Tulum, the restaurant at Aflora in Aldea Zama, hosts a New Year's Eve dinner on 31 December 2026 from 8 pm to 12:30 am. The five-course menu runs from watermelon and tomato gazpacho to charcoal-grilled sea bass, New York strip steak and white chocolate mousse, with vegan options on request. Lorena Bellavia and Jorge Méndez play live piano and vocals, and Manuscula plays a DJ set; adult tickets are 2,500 MXN per person plus booking fees, and children under 8 are 1,200 MXN.</p>",
+          "description": "New Year's Eve at Panza Tulum in Aldea Zama: a five-course dinner from 8 pm with live piano and vocals, then a DJ set by Manuscula until 12:30 am.",
+          "hubBlurb": "",
+          "name": "NYE 2027 at Panza",
+          "slug": "nye-2027-panza-tulum",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<p>Panza Tulum, el restaurante de Aflora en Aldea Zama, ofrece una cena de Año Nuevo el 31 de diciembre de 2026, de 8 pm a 12:30 am. El menú de cinco tiempos va del gazpacho de sandía y tomate al robalo al carbón, el corte New York y el mousse de chocolate blanco, con opciones veganas bajo solicitud. Lorena Bellavia y Jorge Méndez tocan piano y voz en vivo, y Manuscula cierra con un set de DJ; el boleto de adulto cuesta 2,500 MXN por persona más cargos de servicio, y el de niños menores de 8 años, 1,200 MXN.</p>",
+          "description": "Año Nuevo en Panza Tulum, Aldea Zama: cena de cinco tiempos desde las 8 pm con piano y voz en vivo, y después un set de Manuscula hasta las 12:30 am.",
+          "hubBlurb": "",
+          "name": "NYE 2027 at Panza",
+          "slug": "nye-2027-panza-tulum",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://wa.me/529841457101?text=Hello!%20I'm%20interested%20in%20NYE%202027%20at%20Tora",
+        "categoryIds": [],
+        "cta": "Reserve",
+        "displayPrice": "MXN $3,163",
+        "endDate": "2027-01-01T02:00",
+        "eventType": "NYE",
+        "faqIds": [],
+        "flyerImage": null,
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": null,
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m2 0h2m2 0h2m1 0h2m1 0h2m6 0h1m3 0h1m2 0h2m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h3m2 0h3m1 0h3m1 0h1m3 0h1m2 0h1m3 0h1m1 0h2m2 0h3m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m2 0h4m1 0h1m1 0h3m2 0h4m2 0h1m1 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m2 0h2m3 0h1m1 0h1m2 0h2m1 0h1m2 0h1m3 0h4m2 0h2m2 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m2 0h5m1 0h1m2 0h1m1 0h9m1 0h2m1 0h3m4 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m2 0h1m1 0h1m1 0h3m2 0h2m2 0h1m3 0h2m1 0h6m3 0h1m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m1 0h3m2 0h1m2 0h4m3 0h1m3 0h2m2 0h1m1 0h1M0 8.5h1m2 0h6m4 0h2m2 0h1m1 0h2m1 0h10m2 0h1m1 0h2m1 0h1m1 0h1m2 0h1m1 0h3M0 9.5h1m1 0h4m2 0h1m1 0h3m1 0h1m3 0h1m2 0h1m1 0h4m5 0h5m5 0h1m1 0h5M0 10.5h1m4 0h2m1 0h2m2 0h4m1 0h1m2 0h2m3 0h2m2 0h1m3 0h1m1 0h1m1 0h5m1 0h1m1 0h2M0 11.5h2m2 0h2m2 0h5m1 0h7m2 0h1m4 0h1m4 0h1m4 0h2m1 0h1m2 0h1m1 0h1m1 0h1M1 12.5h1m3 0h2m1 0h2m1 0h3m1 0h3m1 0h5m1 0h4m1 0h7m2 0h1m1 0h1m1 0h5M0 13.5h1m2 0h3m1 0h4m1 0h1m2 0h1m1 0h1m3 0h2m1 0h4m1 0h1m2 0h1m1 0h1m1 0h1m3 0h1m1 0h6M0 14.5h1m1 0h3m1 0h1m2 0h1m4 0h1m1 0h1m2 0h5m1 0h1m7 0h1m2 0h3m1 0h1m3 0h1m1 0h3M0 15.5h2m2 0h2m2 0h3m4 0h1m2 0h2m3 0h3m3 0h1m2 0h2m3 0h1m1 0h1m3 0h3m2 0h1M1 16.5h1m4 0h2m2 0h1m1 0h2m1 0h1m1 0h1m3 0h9m1 0h1m1 0h4m4 0h1m2 0h2m1 0h1M0 17.5h1m7 0h3m1 0h3m1 0h1m3 0h1m2 0h1m2 0h4m1 0h1m2 0h3m1 0h3m1 0h1m2 0h3M0 18.5h3m1 0h4m1 0h2m1 0h3m1 0h3m5 0h2m3 0h2m2 0h2m2 0h2m1 0h1m1 0h1m2 0h3M3 19.5h2m2 0h1m1 0h2m1 0h1m3 0h1m1 0h1m1 0h5m3 0h2m1 0h1m4 0h1m3 0h3m2 0h1m2 0h1M0 20.5h1m2 0h6m3 0h1m1 0h1m4 0h1m1 0h2m1 0h2m1 0h1m1 0h1m2 0h1m1 0h6m2 0h2m3 0h1M4 21.5h1m2 0h1m2 0h1m1 0h4m1 0h1m3 0h3m1 0h2m2 0h1m1 0h1m1 0h1m3 0h5m1 0h1m4 0h1M0 22.5h2m2 0h5m1 0h3m1 0h2m1 0h1m3 0h6m1 0h1m1 0h1m9 0h5m1 0h1m1 0h1M0 23.5h1m2 0h2m3 0h1m1 0h5m3 0h3m1 0h1m3 0h3m4 0h1m2 0h1m1 0h3m3 0h4M0 24.5h2m1 0h2m1 0h1m1 0h1m4 0h1m4 0h3m1 0h1m1 0h1m1 0h1m2 0h3m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1M2 25.5h3m3 0h1m1 0h1m1 0h3m2 0h1m1 0h1m2 0h1m3 0h1m3 0h1m3 0h3m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1M0 26.5h3m1 0h6m2 0h1m2 0h3m1 0h1m1 0h7m2 0h5m4 0h7m1 0h2M0 27.5h1m1 0h2m4 0h1m1 0h2m1 0h4m1 0h2m1 0h2m3 0h4m1 0h7m4 0h1m1 0h1M4 28.5h1m1 0h1m2 0h2m2 0h1m1 0h1m1 0h1m1 0h6m1 0h2m1 0h2m3 0h3m7 0h2m1 0h2M0 29.5h1m1 0h2m3 0h1m1 0h1m1 0h2m3 0h1m7 0h1m1 0h1m2 0h1m1 0h1m5 0h1m3 0h2m2 0h1m1 0h1M0 30.5h1m1 0h1m1 0h3m2 0h2m1 0h2m1 0h1m1 0h1m2 0h1m1 0h5m2 0h5m3 0h1m1 0h2m2 0h1m1 0h1m2 0h1M1 31.5h2m1 0h2m5 0h1m1 0h2m1 0h1m1 0h3m2 0h1m2 0h1m1 0h2m1 0h1m1 0h2m11 0h1M0 32.5h1m5 0h2m2 0h1m1 0h2m1 0h2m1 0h5m2 0h3m4 0h5m3 0h2m1 0h1m1 0h3M0 33.5h1m2 0h1m3 0h4m1 0h1m2 0h1m1 0h2m3 0h1m3 0h1m5 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h4m1 0h1M2 34.5h2m2 0h1m2 0h1m1 0h7m1 0h3m2 0h1m1 0h1m1 0h2m1 0h1m1 0h2m5 0h3m2 0h1M1 35.5h1m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h2m1 0h5m5 0h1m5 0h2m1 0h2m1 0h2m1 0h5M0 36.5h2m1 0h7m1 0h2m3 0h2m1 0h1m1 0h2m1 0h2m4 0h1m1 0h2m1 0h1m2 0h2m1 0h1m1 0h2M1 37.5h5m3 0h2m1 0h1m1 0h1m4 0h2m3 0h1m5 0h2m1 0h1m4 0h1m1 0h2m1 0h1m2 0h1M1 38.5h1m3 0h2m7 0h1m2 0h3m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h2m1 0h2m4 0h1m2 0h1M1 39.5h3m3 0h1m2 0h2m1 0h1m2 0h1m2 0h1m1 0h2m1 0h1m3 0h1m1 0h4m1 0h3m1 0h1m1 0h3m1 0h2m1 0h1M0 40.5h3m3 0h1m2 0h3m3 0h1m1 0h2m1 0h8m1 0h5m1 0h2m1 0h8m2 0h1M8 41.5h1m1 0h5m3 0h2m2 0h1m3 0h1m2 0h1m2 0h1m1 0h1m1 0h5m3 0h2m2 0h1M0 42.5h7m1 0h2m1 0h1m6 0h1m1 0h1m1 0h1m1 0h1m1 0h1m4 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h3M0 43.5h1m5 0h1m1 0h2m2 0h1m2 0h1m2 0h2m2 0h1m3 0h2m1 0h1m2 0h3m4 0h2m3 0h3m1 0h1M0 44.5h1m1 0h3m1 0h1m1 0h2m1 0h2m2 0h2m1 0h2m2 0h5m1 0h1m1 0h4m2 0h1m3 0h6m1 0h1M0 45.5h1m1 0h3m1 0h1m1 0h2m1 0h6m2 0h1m3 0h3m1 0h2m3 0h1m1 0h4m3 0h1m1 0h1m4 0h1M0 46.5h1m1 0h3m1 0h1m3 0h1m1 0h1m2 0h1m1 0h1m4 0h1m1 0h6m1 0h1m1 0h2m1 0h1m2 0h3m1 0h2m1 0h3M0 47.5h1m5 0h1m2 0h1m1 0h1m1 0h1m2 0h1m2 0h2m3 0h1m3 0h1m3 0h2m1 0h1m2 0h1m1 0h2m3 0h1m1 0h2M0 48.5h7m1 0h2m3 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h3m1 0h1m6 0h1m1 0h3m2 0h1<!--vb:49-->",
+        "startDate": "2026-12-31",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_7X35MK",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-tora27-0",
+            "isTable": false,
+            "name": "Adult dinner",
+            "price": 6325,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-tora27-1",
+            "isTable": false,
+            "name": "Children 2–12 dinner",
+            "price": 3163,
+            "sortOrder": 1,
+            "status": "on_sale"
+          }
+        ],
+        "time": "21:30 - 02:00",
+        "url": null,
+        "venueName": "Tora Tulum",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57bdr0p1hr5qyw1sh43yn88sn8m3v8n",
+      "lastUpdated": "2026-12-15T06:59:10.007Z",
+      "locales": {
+        "en": {
+          "body": "<p>Tora Tulum serves a four-course New Year's Eve dinner on 31 December 2026 from 9:30 pm to 2 am, with mains such as Westholme wagyu ribeye, surf and turf or wild mushroom risotto. The price includes a glass of Moët & Chandon for the midnight toast, fireworks, live performances and a resident DJ; drinks are not included. The adult seat is 6,325 MXN per person, children 2 to 12 pay half, and full prepayment is required.</p>",
+          "description": "New Year's Eve dinner at Tora Tulum: a four-course menu, a Moët & Chandon toast at midnight, fireworks, live shows and a resident DJ, 9:30 pm to 2 am.",
+          "hubBlurb": "",
+          "name": "NYE 2027 at Tora",
+          "slug": "nye-2027-tora-tulum",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<p>Tora Tulum ofrece una cena de Año Nuevo de cuatro tiempos el 31 de diciembre de 2026, de 9:30 pm a 2 am, con platos fuertes como ribeye wagyu Westholme, mar y tierra o risotto de hongos silvestres. El precio incluye una copa de Moët & Chandon para el brindis de medianoche, fuegos artificiales, espectáculos en vivo y DJ residente; las bebidas no están incluidas. El lugar de adulto cuesta 6,325 MXN por persona, los niños de 2 a 12 años pagan la mitad y se requiere pago 100% anticipado.</p>",
+          "description": "Cena de Año Nuevo en Tora Tulum: menú de cuatro tiempos, copa de Moët & Chandon a medianoche, fuegos artificiales y DJ residente, de 9:30 pm a 2 am.",
+          "hubBlurb": "",
+          "name": "NYE 2027 at Tora",
+          "slug": "nye-2027-tora-tulum",
           "tableInformation": ""
         }
       }
@@ -10313,7 +10707,7 @@
         "categoryIds": [],
         "cta": "Reserve",
         "displayPrice": "MXN $5,750",
-        "endDate": "2026-12-31T23:59",
+        "endDate": "2027-01-01T02:00",
         "eventType": "NYE",
         "faqIds": [],
         "flyerImage": {
@@ -10330,7 +10724,7 @@
         "lineup": null,
         "noPrice": false,
         "promotion": "normal",
-        "publishedAt": "2026-12-11T16:15:25.541Z",
+        "publishedAt": "2026-12-14T05:43:04.226Z",
         "qrCode": "M0 0.5h7m6 0h2m1 0h1m1 0h1m2 0h4m3 0h1m1 0h1m2 0h1m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h2m1 0h2m1 0h1m2 0h1m1 0h2m14 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h1m5 0h2m2 0h2m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m2 0h3m2 0h2m1 0h2m4 0h2m1 0h2m7 0h2m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h2m1 0h5m2 0h1m1 0h2m3 0h3m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h2m1 0h1m1 0h1m3 0h2m1 0h1m3 0h1m1 0h1m1 0h2m1 0h1m6 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h2m1 0h1m4 0h1m1 0h1m3 0h8M0 8.5h2m1 0h1m2 0h2m1 0h1m1 0h3m1 0h2m1 0h8m1 0h2m1 0h2m2 0h1m1 0h1m1 0h3m1 0h2M0 9.5h3m1 0h2m4 0h1m2 0h1m1 0h2m2 0h2m1 0h1m3 0h1m5 0h3m4 0h4m1 0h1M3 10.5h4m3 0h1m3 0h1m2 0h2m1 0h1m2 0h2m1 0h1m1 0h3m2 0h1m3 0h1m1 0h3m2 0h1M0 11.5h2m1 0h2m3 0h2m1 0h1m2 0h3m1 0h1m3 0h3m5 0h1m1 0h3m6 0h1m1 0h2M0 12.5h2m1 0h2m1 0h2m1 0h1m4 0h9m3 0h1m2 0h3m2 0h6m2 0h3M0 13.5h1m2 0h1m3 0h3m1 0h3m2 0h1m3 0h2m7 0h1m1 0h2m2 0h3m3 0h1m1 0h1M0 14.5h1m2 0h1m1 0h4m1 0h1m5 0h1m5 0h2m1 0h1m4 0h2m1 0h5m3 0h3M0 15.5h1m3 0h2m1 0h2m1 0h4m1 0h2m2 0h2m1 0h2m1 0h3m1 0h3m1 0h1m2 0h1m1 0h3M1 16.5h2m3 0h1m1 0h1m1 0h1m2 0h3m2 0h1m2 0h1m1 0h1m3 0h1m1 0h1m1 0h3m1 0h2m1 0h1m2 0h1M0 17.5h1m4 0h1m1 0h1m1 0h2m1 0h3m2 0h1m1 0h1m2 0h2m2 0h3m3 0h5m1 0h1m3 0h1M0 18.5h2m4 0h3m1 0h1m1 0h1m5 0h5m1 0h1m1 0h1m1 0h4m1 0h4m3 0h5M0 19.5h4m1 0h1m2 0h1m2 0h2m2 0h1m3 0h1m1 0h2m3 0h1m1 0h4m1 0h1m1 0h1m1 0h2m1 0h3M0 20.5h1m2 0h7m1 0h3m1 0h2m1 0h1m1 0h5m2 0h3m1 0h1m1 0h1m2 0h5m1 0h2M0 21.5h5m3 0h4m4 0h2m2 0h1m3 0h1m7 0h1m1 0h3m3 0h2M0 22.5h1m2 0h2m1 0h1m1 0h1m3 0h1m3 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h4m1 0h1m1 0h2m1 0h1m1 0h2m1 0h2M0 23.5h1m2 0h2m3 0h3m1 0h2m1 0h3m2 0h1m3 0h2m4 0h1m1 0h1m3 0h1m3 0h1M0 24.5h2m2 0h5m1 0h4m1 0h10m2 0h1m1 0h1m2 0h3m1 0h6M1 25.5h1m1 0h3m2 0h1m2 0h1m3 0h1m4 0h1m1 0h1m1 0h4m1 0h1m2 0h5m5 0h3M0 26.5h1m2 0h1m2 0h5m1 0h1m1 0h1m1 0h2m6 0h2m4 0h5m3 0h1m1 0h1m1 0h2M0 27.5h4m1 0h1m2 0h1m1 0h2m2 0h5m2 0h1m3 0h2m3 0h1m2 0h3m4 0h1m2 0h1M0 28.5h2m2 0h4m1 0h5m3 0h1m3 0h1m1 0h2m1 0h1m1 0h6m2 0h1m1 0h1m1 0h4M1 29.5h1m5 0h1m2 0h3m1 0h1m1 0h1m2 0h1m4 0h1m4 0h1m2 0h2m1 0h1m2 0h1m3 0h1m1 0h1M0 30.5h1m4 0h3m1 0h2m3 0h3m3 0h1m2 0h5m1 0h3m1 0h2m3 0h2m3 0h2M0 31.5h1m2 0h2m6 0h3m4 0h1m3 0h1m3 0h6m3 0h2m1 0h1m1 0h2m1 0h1M0 32.5h1m1 0h5m1 0h5m2 0h8m1 0h1m1 0h3m2 0h1m1 0h1m1 0h1m2 0h4m1 0h2M1 33.5h1m1 0h1m4 0h2m2 0h1m3 0h1m2 0h2m3 0h1m2 0h1m2 0h1m5 0h2m2 0h1m1 0h3M4 34.5h1m1 0h5m4 0h3m2 0h1m1 0h3m1 0h3m1 0h2m3 0h1m3 0h4m1 0h1M1 35.5h4m2 0h3m1 0h2m1 0h1m5 0h1m1 0h1m2 0h1m4 0h1m1 0h4m2 0h1m4 0h1M0 36.5h1m2 0h2m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m2 0h11m1 0h4m1 0h8M8 37.5h3m2 0h1m1 0h1m1 0h1m1 0h2m3 0h2m2 0h1m2 0h1m2 0h3m3 0h1m1 0h2M0 38.5h7m1 0h1m2 0h4m1 0h1m3 0h1m1 0h1m1 0h1m4 0h4m1 0h3m1 0h1m1 0h1M0 39.5h1m5 0h1m4 0h4m1 0h1m2 0h2m3 0h4m1 0h2m3 0h3m3 0h2M0 40.5h1m1 0h3m1 0h1m2 0h4m2 0h1m1 0h8m3 0h7m1 0h5m3 0h1M0 41.5h1m1 0h3m1 0h1m1 0h1m4 0h2m2 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m5 0h1m1 0h3M0 42.5h1m1 0h3m1 0h1m3 0h4m1 0h1m1 0h1m1 0h1m1 0h3m1 0h3m2 0h2m1 0h5m1 0h3m2 0h1M0 43.5h1m5 0h1m1 0h4m3 0h1m1 0h1m3 0h1m4 0h1m1 0h1m1 0h2m1 0h1M0 44.5h7m1 0h2m2 0h1m1 0h1m1 0h3m2 0h3m1 0h1m1 0h2m3 0h4m1 0h1m1 0h1m2 0h2<!--vb:45-->",
         "startDate": "2026-12-31",
         "status": "Live",
@@ -10356,7 +10750,7 @@
         "vipPrice": null
       },
       "convexId": "j5757znarr8x28fppfgcfx86s98hya75",
-      "lastUpdated": "2026-12-14T05:42:51.167Z",
+      "lastUpdated": "2026-12-14T17:29:07.544Z",
       "locales": {
         "en": {
           "body": "<h2>New Year's Eve Dinner at Tantra Tulum</h2>\n<p>Tantra Tulum, the beach club at km 7 of the Tulum–Boca Paila road, hosts a New Year's Eve buffet dinner on Thursday, December 31, 2026, from 8 PM to 2 AM. The ticket also gets you into the after-dinner party at Taboo Tulum.</p>\n<h3>Dinner and Show</h3>\n<p>The buffet runs across a cold station (ceviche, tiraditos, carpaccios, cheeses and cured meats), a sushi station and a hot station with 12-hour prime rib, wood-fired rack of lamb, paella and chargrilled Alaskan king crab. Live performances and a resident DJ carry the night to the countdown, with a glass of Moët &amp; Chandon for the midnight toast.</p>\n<h3>Price and What to Know</h3>\n<p>Dinner plus the Taboo after-party is MXN $5,750 per person, service included. Drinks are not included, and full prepayment is required. The night is adults only (18+); bring a photo ID.</p>\n<p>Book your place with the button on this page.</p>",
@@ -10383,7 +10777,7 @@
         "categoryIds": [],
         "cta": "Tickets",
         "displayPrice": "MXN $1,000",
-        "endDate": "2026-12-31T23:59",
+        "endDate": "2027-01-01T04:00",
         "eventType": "NYE",
         "faqIds": [],
         "flyerImage": {
@@ -10400,7 +10794,7 @@
         "lineup": null,
         "noPrice": false,
         "promotion": "normal",
-        "publishedAt": "2026-12-12T18:13:25.388Z",
+        "publishedAt": "2026-12-14T05:43:04.226Z",
         "qrCode": "M0 0.5h7m2 0h1m3 0h1m1 0h1m6 0h1m2 0h3m2 0h7M0 1.5h1m5 0h1m1 0h2m1 0h4m2 0h1m2 0h6m1 0h2m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m2 0h3m1 0h1m4 0h1m2 0h2m2 0h2m3 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m4 0h1m2 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m3 0h1m1 0h2m1 0h1m6 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m1 0h1m3 0h2m2 0h1m2 0h1m5 0h2m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M12 7.5h3m1 0h3m2 0h2m1 0h1M0 8.5h5m1 0h5m1 0h1m2 0h1m1 0h3m1 0h3m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1M2 9.5h2m1 0h1m1 0h2m4 0h1m1 0h2m5 0h1m1 0h2m1 0h5m1 0h3M1 10.5h7m1 0h7m5 0h1m1 0h2m2 0h3m2 0h3m1 0h1M7 11.5h2m1 0h2m1 0h1m2 0h3m2 0h2m3 0h2m2 0h1m2 0h1m1 0h1M1 12.5h2m3 0h2m3 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h2m1 0h1M1 13.5h1m1 0h2m2 0h3m2 0h2m4 0h1m6 0h1m1 0h1m1 0h4m1 0h2M1 14.5h3m2 0h3m5 0h1m2 0h2m2 0h1m4 0h2m2 0h2m2 0h3M1 15.5h2m1 0h1m3 0h1m1 0h1m1 0h5m1 0h5m1 0h2m3 0h2m2 0h1m2 0h1M2 16.5h2m2 0h1m2 0h2m1 0h2m1 0h1m4 0h4m3 0h2m2 0h1m1 0h2m1 0h1M2 17.5h3m4 0h1m6 0h3m1 0h1m3 0h2m1 0h4m3 0h2M1 18.5h1m3 0h2m1 0h1m1 0h3m3 0h1m2 0h1m1 0h2m3 0h5m1 0h1m1 0h3M1 19.5h2m2 0h1m3 0h1m1 0h1m3 0h2m1 0h1m9 0h3m5 0h1M0 20.5h9m2 0h1m5 0h3m1 0h1m1 0h1m6 0h3m1 0h3M3 21.5h2m2 0h4m1 0h2m2 0h3m5 0h1m1 0h2m2 0h1m4 0h1M0 22.5h2m1 0h1m1 0h2m2 0h2m2 0h2m1 0h2m3 0h3m1 0h1m1 0h2m5 0h3M2 23.5h1m1 0h1m2 0h1m1 0h1m2 0h2m1 0h7m1 0h2m2 0h4m5 0h1M6 24.5h1m1 0h2m2 0h1m1 0h1m3 0h4m1 0h1m2 0h1m1 0h1m1 0h2m1 0h4M0 25.5h1m1 0h4m1 0h3m5 0h2m1 0h2m2 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1M0 26.5h1m2 0h1m1 0h8m2 0h1m3 0h1m4 0h1m2 0h1m1 0h1m1 0h2m2 0h2M0 27.5h1m2 0h2m4 0h3m2 0h5m2 0h1m1 0h4m1 0h2m1 0h3m2 0h1M0 28.5h1m1 0h1m2 0h2m1 0h4m5 0h2m2 0h3m2 0h1m1 0h7M8 29.5h3m1 0h3m3 0h1m3 0h1m1 0h3m1 0h1m3 0h1m1 0h1M0 30.5h7m1 0h2m3 0h3m1 0h1m6 0h2m1 0h2m1 0h1m1 0h5M0 31.5h1m5 0h1m2 0h1m2 0h2m1 0h2m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m3 0h1M0 32.5h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h1m4 0h1m1 0h1m1 0h2m1 0h10M0 33.5h1m1 0h3m1 0h1m1 0h3m4 0h1m2 0h2m4 0h2m3 0h1m2 0h1m1 0h1m1 0h1M0 34.5h1m1 0h3m1 0h1m1 0h1m1 0h3m4 0h1m1 0h3m1 0h2m2 0h4m5 0h1M0 35.5h1m5 0h1m1 0h1m1 0h2m2 0h1m3 0h1m2 0h1m4 0h1m2 0h1m1 0h1m4 0h1M0 36.5h7m1 0h1m2 0h1m6 0h1m4 0h2m1 0h2m1 0h3m1 0h4<!--vb:37-->",
         "startDate": "2026-12-31",
         "status": "Live",
@@ -10453,7 +10847,7 @@
         "vipPrice": null
       },
       "convexId": "j575v16vnh76g9p0naqmwnm9ex8hym73",
-      "lastUpdated": "2026-12-14T05:42:52.529Z",
+      "lastUpdated": "2026-12-14T17:29:05.824Z",
       "locales": {
         "en": {
           "body": "<h2>New Year's Eve at Taboo Tulum</h2>\n<p>Taboo Tulum, at km 7 of the Tulum–Boca Paila road, runs New Year's Eve in two parts on Thursday, December 31, 2026: a Mediterranean buffet dinner from 8 PM, and a beach party with a guest DJ from 11:30 PM to 4 AM. Dinner guests stay for the party.</p>\n<h3>Dinner</h3>\n<p>The buffet covers cold, sushi and seafood stations (Alaskan king crab, lobster, oysters), a salad bar and a hot station with 12-hour prime rib and wood-fired rack of lamb. It comes with live performances, a resident DJ, cold-spark fountains and a glass of Moët &amp; Chandon for the midnight toast.</p>\n<h3>Party, VIP and Prices</h3>\n<p>Party access starts at MXN $1,000 per person, with a glass of sparkling wine for the toast. VIP high-top tables are MXN $3,000 per person and the VIP lounge in front of the DJ is MXN $4,000 per person; both include a bottle of Moët &amp; Chandon for every two guests. Dinner plus the party is MXN $6,000 per person. All prices include service.</p>\n<p>The night is adults only (18+), and full prepayment is required. Book with the button on this page.</p>",
@@ -10480,7 +10874,7 @@
         "categoryIds": [],
         "cta": "Reserve",
         "displayPrice": "MXN $6,900",
-        "endDate": "2026-12-31T23:59",
+        "endDate": "2027-01-01T02:00",
         "eventType": "NYE",
         "faqIds": [],
         "flyerImage": {
@@ -10497,7 +10891,7 @@
         "lineup": null,
         "noPrice": false,
         "promotion": "normal",
-        "publishedAt": "2026-12-11T16:15:25.541Z",
+        "publishedAt": "2026-12-14T05:43:04.226Z",
         "qrCode": "M0 0.5h7m3 0h1m1 0h2m8 0h1m2 0h3m2 0h7M0 1.5h1m5 0h1m1 0h1m1 0h1m3 0h1m2 0h1m2 0h6m1 0h2m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m5 0h2m1 0h2m1 0h1m2 0h2m2 0h2m3 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h3m3 0h1m2 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m3 0h1m1 0h2m5 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h2m1 0h4m1 0h1m1 0h1m2 0h1m5 0h2m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h3m3 0h1m1 0h2m2 0h2m1 0h1M0 8.5h5m1 0h4m1 0h1m2 0h1m2 0h3m1 0h3m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1M2 9.5h1m6 0h2m1 0h2m1 0h1m6 0h1m1 0h2m1 0h5m1 0h3M2 10.5h1m1 0h3m1 0h3m3 0h2m5 0h1m1 0h2m2 0h3m2 0h3m1 0h1M2 11.5h1m2 0h1m1 0h1m1 0h2m1 0h1m3 0h3m2 0h2m3 0h2m2 0h1m2 0h1m1 0h1M0 12.5h1m2 0h4m3 0h1m1 0h2m1 0h1m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h2m1 0h1M2 13.5h1m1 0h2m3 0h1m5 0h2m1 0h1m6 0h1m1 0h1m1 0h4m1 0h2M0 14.5h5m1 0h2m1 0h4m1 0h2m1 0h2m2 0h1m4 0h2m2 0h2m2 0h3M2 15.5h1m1 0h1m2 0h5m1 0h1m2 0h1m2 0h4m1 0h2m3 0h2m2 0h1m2 0h1M2 16.5h2m1 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h2m1 0h4m3 0h2m2 0h1m1 0h2m1 0h1M2 17.5h1m2 0h1m1 0h1m1 0h2m1 0h1m4 0h2m1 0h1m3 0h2m1 0h4m3 0h2M5 18.5h3m1 0h2m2 0h2m4 0h1m1 0h2m3 0h5m1 0h1m1 0h3M0 19.5h1m2 0h1m1 0h1m2 0h3m1 0h1m2 0h2m1 0h1m9 0h3m5 0h1M1 20.5h1m2 0h1m1 0h2m4 0h1m1 0h2m1 0h3m1 0h1m1 0h1m6 0h3m1 0h3M1 21.5h2m14 0h2m5 0h1m1 0h2m2 0h1m4 0h1M1 22.5h8m1 0h6m1 0h1m3 0h3m1 0h1m1 0h2m5 0h3M0 23.5h4m1 0h1m1 0h1m1 0h3m3 0h7m1 0h2m2 0h4m5 0h1M0 24.5h1m3 0h3m4 0h2m5 0h4m1 0h1m2 0h1m1 0h1m1 0h2m1 0h4M0 25.5h1m1 0h1m1 0h1m3 0h1m3 0h2m2 0h1m1 0h2m2 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1M0 26.5h1m1 0h6m1 0h1m2 0h2m1 0h1m3 0h1m4 0h1m2 0h1m1 0h1m1 0h2m2 0h2M0 27.5h1m3 0h2m2 0h1m3 0h2m2 0h3m2 0h1m1 0h4m1 0h2m1 0h3m2 0h1M0 28.5h1m1 0h2m2 0h1m5 0h1m4 0h2m2 0h3m2 0h1m1 0h7M8 29.5h6m2 0h1m1 0h1m3 0h1m1 0h3m1 0h1m3 0h1m1 0h1M0 30.5h7m1 0h1m2 0h1m1 0h2m1 0h2m6 0h2m1 0h2m1 0h1m1 0h5M0 31.5h1m5 0h1m3 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m3 0h1M0 32.5h1m1 0h3m1 0h1m1 0h1m2 0h3m5 0h1m1 0h1m1 0h2m1 0h10M0 33.5h1m1 0h3m1 0h1m1 0h6m1 0h2m1 0h2m4 0h2m3 0h1m2 0h1m1 0h1m1 0h1M0 34.5h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h2m1 0h1m1 0h3m1 0h2m2 0h4m5 0h1M0 35.5h1m5 0h1m1 0h1m1 0h2m1 0h2m3 0h1m2 0h1m4 0h1m2 0h1m1 0h1m4 0h1M0 36.5h7m1 0h1m2 0h2m5 0h1m4 0h2m1 0h2m1 0h3m1 0h4<!--vb:37-->",
         "startDate": "2026-12-31",
         "status": "Live",
@@ -10532,7 +10926,7 @@
         "vipPrice": null
       },
       "convexId": "j579f0mz59grwmymg6116fsrhn8hyr95",
-      "lastUpdated": "2026-12-14T05:42:58.518Z",
+      "lastUpdated": "2026-12-14T17:29:09.169Z",
       "locales": {
         "en": {
           "body": "<h2>New Year's Eve Dinner at Rosa Negra Tulum</h2>\n<p>Rosa Negra Tulum, at km 7 of the Tulum–Boca Paila road, welcomes 2027 with a four-course dinner on Thursday, December 31, 2026. The seating runs from 9:30 PM to 2 AM, with live performances, a resident DJ, fireworks and a glass of Moët &amp; Chandon for the midnight toast.</p>\n<h3>The Menu</h3>\n<p>It starts with sparkling wine and a tuna tostada, then two family-style courses: hamachi tiradito, a raw bar of shrimp and oysters, and truffled beef carpaccio; then burrata with figs, the Rosanegra salad and spicy grilled octopus. For the main you choose a 300 g Westholme Wagyu ribeye, baked Nordic salmon, lobster and Wagyu surf and turf, or black-truffle mushroom risotto. Dessert is blueberry cheesecake and Valrhona chocolate cake.</p>\n<h3>Price and What to Know</h3>\n<p>Dinner is MXN $6,900 per adult with the 15% service charge included. Drinks are not included, and full prepayment is required. The earlier 5 PM seating is no longer on sale.</p>\n<p>Book your table with the button on this page.</p>",
@@ -13984,7 +14378,7 @@
           "percent": 10
         },
         "displayPrice": "USD $110",
-        "endDate": "2026-12-31T23:59",
+        "endDate": "2027-01-01T03:00",
         "eventType": "NYE",
         "faqIds": [],
         "flyerImage": {
@@ -13999,15 +14393,17 @@
         "isFeatured": false,
         "isPublished": true,
         "lineup": [
-          "IDA ENGBERG",
-          "MACEO PLEX",
-          "SASHA",
-          "SÉBASTIEN LÉGER",
-          "SIRSAX | UNDERS | VHAERA"
+          "Sasha",
+          "Maceo Plex",
+          "Sébastien Léger",
+          "Ida Engberg",
+          "Sirsax",
+          "Unders",
+          "Vhaera"
         ],
         "noPrice": false,
         "promotion": "normal",
-        "publishedAt": "2026-12-09T18:19:32.308Z",
+        "publishedAt": "2026-12-14T05:42:35.105Z",
         "qrCode": "M0 0.5h7m1 0h1m2 0h2m1 0h1m3 0h1m2 0h2m2 0h1m4 0h7M0 1.5h1m5 0h1m2 0h2m2 0h2m4 0h2m1 0h1m3 0h1m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m1 0h3m1 0h1m2 0h4m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m5 0h2m2 0h1m4 0h1m2 0h2m4 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h1m6 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h1m1 0h2m6 0h1m1 0h2m1 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h2m1 0h4m2 0h1m2 0h1m2 0h1m1 0h2M0 8.5h2m1 0h2m1 0h1m2 0h3m2 0h1m2 0h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m5 0h1M1 9.5h1m2 0h2m1 0h2m3 0h3m3 0h2m3 0h1m2 0h2m3 0h2m2 0h1M0 10.5h1m1 0h1m2 0h2m1 0h1m1 0h2m3 0h2m1 0h1m1 0h4m3 0h2m1 0h1m1 0h5M5 11.5h1m1 0h1m1 0h1m1 0h2m4 0h1m1 0h2m5 0h3m1 0h1m1 0h1m1 0h1M0 12.5h3m3 0h1m2 0h4m3 0h1m2 0h2m5 0h2m2 0h1m2 0h1m1 0h2M0 13.5h6m2 0h1m1 0h1m2 0h4m1 0h1m1 0h2m5 0h3m2 0h4M0 14.5h1m1 0h1m1 0h4m2 0h6m2 0h4m3 0h3m1 0h2m4 0h2M1 15.5h2m7 0h2m15 0h1m3 0h2m1 0h1m1 0h1M1 16.5h1m3 0h2m1 0h3m3 0h3m3 0h1m3 0h2m2 0h1m1 0h1m2 0h4M1 17.5h3m1 0h1m2 0h2m1 0h3m1 0h1m2 0h4m4 0h1m4 0h1m1 0h1M4 18.5h1m1 0h1m1 0h1m2 0h1m3 0h3m1 0h1m1 0h1m1 0h5m1 0h2m5 0h1M0 19.5h1m1 0h2m3 0h1m1 0h2m1 0h1m1 0h1m1 0h1m5 0h1m2 0h1m2 0h1m4 0h1m2 0h1M3 20.5h1m2 0h4m2 0h3m1 0h2m1 0h1m6 0h1m1 0h1m1 0h3m2 0h2M0 21.5h4m3 0h2m5 0h2m3 0h1m2 0h2m3 0h1m1 0h1m2 0h4M1 22.5h1m4 0h2m1 0h1m2 0h1m1 0h5m2 0h3m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1M0 23.5h2m2 0h1m2 0h3m4 0h1m2 0h2m4 0h1m5 0h2m1 0h5M2 24.5h2m2 0h1m2 0h2m2 0h3m3 0h2m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1M0 25.5h1m2 0h1m3 0h1m1 0h1m2 0h1m2 0h2m1 0h1m3 0h2m3 0h2m3 0h2m1 0h1M0 26.5h3m1 0h1m1 0h2m2 0h1m3 0h3m1 0h2m4 0h1m1 0h2m1 0h5m1 0h2M0 27.5h1m1 0h3m2 0h1m4 0h3m5 0h1m1 0h2m6 0h2m2 0h1m1 0h1M0 28.5h1m2 0h4m1 0h1m2 0h2m2 0h2m5 0h4m1 0h9M8 29.5h2m1 0h1m3 0h1m2 0h3m1 0h1m1 0h1m2 0h2m3 0h2m1 0h1M0 30.5h7m3 0h1m1 0h4m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h1M0 31.5h1m5 0h1m4 0h1m1 0h1m2 0h1m5 0h1m2 0h1m1 0h2m3 0h2M0 32.5h1m1 0h3m1 0h1m1 0h4m1 0h1m3 0h1m2 0h1m3 0h1m1 0h8M0 33.5h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h2m1 0h1m2 0h3m1 0h3m1 0h2m2 0h1m1 0h2M0 34.5h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h1m4 0h1m1 0h4m2 0h1m2 0h3m2 0h1M0 35.5h1m5 0h1m1 0h2m1 0h3m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m2 0h2m1 0h4M0 36.5h7m1 0h6m2 0h1m2 0h1m3 0h2m2 0h2m2 0h1m1 0h1m2 0h1<!--vb:37-->",
         "startDate": "2026-12-31",
         "status": "Live",
@@ -14229,7 +14625,7 @@
             "status": "on_sale"
           }
         ],
-        "time": "22:00 - 08:00",
+        "time": "22:00 - 03:00",
         "url": null,
         "venueName": "UX Arena",
         "venueSlug": "ux-arena",
@@ -14237,7 +14633,7 @@
         "vipPrice": null
       },
       "convexId": "j575xmftqy93w7s1g67ah531858fg32w",
-      "lastUpdated": "2026-12-14T05:42:17.025Z",
+      "lastUpdated": "2026-12-14T17:29:04.084Z",
       "locales": {
         "en": {
           "body": "<h2>Renaissance New Year's Eve at Zamna Tulum</h2>\n<p>Renaissance hosts New Year's Eve at Zamna Tulum on Thursday, December 31, 2026, at UX Arena in Chemuyil, between Tulum and Playa del Carmen. Sasha, Maceo Plex, Ida Engberg and Sébastien Léger lead the bill, with Sirsax, Unders and Vhaera. Doors open at 10 PM and the party runs into January 1.</p>\n<h3>Ten Years of Renaissance at Zamna</h3>\n<p>Renaissance was founded in England in 1992, and Sasha's Renaissance: The Mix Collection with John Digweed is one of the label's landmark releases. The label has played Zamna for a decade, from the Arena to beach editions and nights on the Island stage. This edition opens Zamna's 10th-anniversary season, which runs to January 10. Expect melodic techno and progressive house: Maceo Plex's hypnotic techno, Ida Engberg's driving sets and Sébastien Léger's melodic house.</p>\n<h3>Tickets, Tables and Hotel Packages</h3>\n<p>General admission starts at USD $109.50 and VIP at USD $236, fees included. Use code <strong>TULUMBIBLE</strong> for 10% off. Backstage and Sky Deck tables start at USD $3,200, plus 15% service charged at the venue; a 50% deposit holds your table. Hotel packages for two (two nights, two tickets and the official hotel–Zamna shuttle) start at USD $1,384.85.</p>\n<p>The event is 18+. Book tickets, a table or a hotel package with the button on this page.</p>",
