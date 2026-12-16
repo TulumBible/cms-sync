@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T16:00:53.833Z",
+  "syncedAt": "2026-12-16T16:14:22.521Z",
   "citySlug": "tulum",
   "events": [
     {
@@ -13776,7 +13776,7 @@
         ],
         "noPrice": false,
         "promotion": "normal",
-        "publishedAt": "2026-12-15T07:50:39.666Z",
+        "publishedAt": "2026-12-16T07:19:31.088Z",
         "qrCode": "M0 0.5h7m1 0h2m4 0h1m1 0h1m1 0h7M0 1.5h1m5 0h1m6 0h1m2 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m2 0h3m1 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h4m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h4m1 0h4m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m2 0h1m2 0h3m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m1 0h1m2 0h3M0 8.5h4m2 0h1m1 0h1m5 0h4m2 0h3m1 0h1M0 9.5h1m1 0h1m1 0h2m2 0h2m9 0h1m3 0h1M0 10.5h1m3 0h3m6 0h1m2 0h1m3 0h1M0 11.5h1m6 0h2m2 0h3m1 0h2m1 0h1m2 0h2M0 12.5h10m1 0h1m1 0h1m4 0h3m1 0h3M1 13.5h1m1 0h1m3 0h1m2 0h2m3 0h6m3 0h1M1 14.5h3m1 0h2m2 0h1m2 0h1m1 0h1m1 0h3m1 0h1m1 0h2M0 15.5h1m2 0h1m3 0h1m4 0h1m3 0h1m2 0h2m3 0h1M2 16.5h1m1 0h1m1 0h2m3 0h1m1 0h12M8 17.5h3m1 0h3m1 0h1m3 0h1m1 0h1m1 0h1M0 18.5h7m4 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3M0 19.5h1m5 0h1m3 0h1m1 0h1m2 0h2m3 0h1m2 0h1M0 20.5h1m1 0h3m1 0h1m4 0h1m2 0h1m1 0h6m2 0h1M0 21.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m2 0h2m1 0h5M0 22.5h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h3m1 0h1m1 0h2M0 23.5h1m5 0h1m1 0h1m2 0h3m3 0h2m1 0h1m1 0h1M0 24.5h7m1 0h1m1 0h5m3 0h7<!--vb:25-->",
         "startDate": "2027-01-06",
         "status": "Live",
@@ -13869,12 +13869,23 @@
           },
           {
             "currency": "USD",
+            "id": "manual-zamna27-bc-diamond-plus",
+            "isTable": true,
+            "maxGuests": 20,
+            "name": "Backstage · Diamond Plus (3 left)",
+            "price": 0,
+            "replacementText": "Price on request",
+            "sortOrder": 8,
+            "status": "on_sale"
+          },
+          {
+            "currency": "USD",
             "id": "manual-zamna27-table-01",
             "isTable": true,
             "maxGuests": 15,
             "name": "Backstage · Diamond",
             "price": 24990,
-            "sortOrder": 8,
+            "sortOrder": 9,
             "status": "sold_out"
           },
           {
@@ -13884,7 +13895,7 @@
             "maxGuests": 10,
             "name": "Backstage · Diamond",
             "price": 16660,
-            "sortOrder": 9,
+            "sortOrder": 10,
             "status": "sold_out"
           },
           {
@@ -13894,8 +13905,8 @@
             "maxGuests": 15,
             "name": "Backstage · Platinum",
             "price": 22500,
-            "sortOrder": 10,
-            "status": "on_sale"
+            "sortOrder": 11,
+            "status": "sold_out"
           },
           {
             "currency": "USD",
@@ -13904,17 +13915,17 @@
             "maxGuests": 10,
             "name": "Backstage · Platinum",
             "price": 15000,
-            "sortOrder": 11,
-            "status": "on_sale"
+            "sortOrder": 12,
+            "status": "sold_out"
           },
           {
             "currency": "USD",
             "id": "manual-zamna27-table-05",
             "isTable": true,
             "maxGuests": 12,
-            "name": "Backstage · Gold",
+            "name": "Backstage · Gold (1 left)",
             "price": 15000,
-            "sortOrder": 12,
+            "sortOrder": 13,
             "status": "on_sale"
           },
           {
@@ -13924,7 +13935,7 @@
             "maxGuests": 10,
             "name": "Backstage · Silver",
             "price": 10000,
-            "sortOrder": 13,
+            "sortOrder": 14,
             "status": "sold_out"
           },
           {
@@ -13934,7 +13945,7 @@
             "maxGuests": 35,
             "name": "Backstage · Bronze Corner",
             "price": 28000,
-            "sortOrder": 14,
+            "sortOrder": 15,
             "status": "on_sale"
           },
           {
@@ -13944,7 +13955,7 @@
             "maxGuests": 12,
             "name": "Backstage · Bronze",
             "price": 9600,
-            "sortOrder": 15,
+            "sortOrder": 16,
             "status": "sold_out"
           },
           {
@@ -13954,7 +13965,7 @@
             "maxGuests": 8,
             "name": "Backstage · Bronze",
             "price": 6400,
-            "sortOrder": 16,
+            "sortOrder": 17,
             "status": "sold_out"
           },
           {
@@ -13964,7 +13975,7 @@
             "maxGuests": 12,
             "name": "Sky Deck · A",
             "price": 12000,
-            "sortOrder": 17,
+            "sortOrder": 18,
             "status": "on_sale"
           },
           {
@@ -13974,7 +13985,7 @@
             "maxGuests": 12,
             "name": "Sky Deck · B",
             "price": 10800,
-            "sortOrder": 18,
+            "sortOrder": 19,
             "status": "on_sale"
           },
           {
@@ -13984,7 +13995,7 @@
             "maxGuests": 10,
             "name": "Sky Deck · C",
             "price": 7500,
-            "sortOrder": 19,
+            "sortOrder": 20,
             "status": "on_sale"
           },
           {
@@ -13994,8 +14005,8 @@
             "maxGuests": 8,
             "name": "Sky Deck · D",
             "price": 4800,
-            "sortOrder": 20,
-            "status": "on_sale"
+            "sortOrder": 21,
+            "status": "sold_out"
           }
         ],
         "time": "22:00 - 08:00",
@@ -14006,20 +14017,20 @@
         "vipPrice": null
       },
       "convexId": "j579txd9ghtsjaj7xn03a0vrqd8g92jv",
-      "lastUpdated": "2026-12-16T07:19:20.441Z",
+      "lastUpdated": "2026-12-16T16:14:03.571Z",
       "locales": {
         "en": {
-          "body": "<h2>Black Coffee at Zamna Tulum</h2>\n<p>Black Coffee headlines Zamna Tulum on Wednesday, January 6, 2027, at Zamna Cenote, the festival's original jungle site on Highway 307 in Tulum. He is the only act announced for the night. Doors open at 10 PM.</p>\n<p>Zamna had planned to move to a new venue, UX Arena, this season. That move has been reversed, and this event takes place at the original Zamna location.</p>\n<h3>A Return for the 10th Anniversary</h3>\n<p>Black Coffee is the South African DJ and producer Nkosinathi Maphumulo, whose album Subconsciously won the Grammy for Best Dance/Electronic Album. His sets are built on deep, soulful and Afro house with a slow, patient build. Zamna bills this as his return to the place where the festival's story began, as part of its 10th-anniversary season.</p>\n<h3>Tickets, Tables and Hotel Packages</h3>\n<p>General admission starts at USD $144 and VIP at USD $408.50, fees included. Use code <strong>TULUMBIBLE</strong> for 10% off. Backstage and Sky Deck tables start at USD $4,800, plus 15% service charged at the venue; a 50% deposit holds your table. Hotel packages for two (two nights, two tickets and the official hotel–Zamna shuttle) start at USD $1,182.45.</p>\n<p>The event is 18+. Book tickets, a table or a hotel package with the button on this page.</p>",
+          "body": "<h2>Black Coffee at Zamna Tulum</h2>\n<p>Black Coffee headlines Zamna Tulum on Wednesday, January 6, 2027, at Zamna Cenote, the festival's original jungle site on Highway 307 in Tulum. He is the only act announced for the night. Doors open at 10 PM.</p>\n<p>Zamna had planned to move to a new venue, UX Arena, this season. That move has been reversed, and this event takes place at the original Zamna location.</p>\n<h3>A Return for the 10th Anniversary</h3>\n<p>Black Coffee is the South African DJ and producer Nkosinathi Maphumulo, whose album Subconsciously won the Grammy for Best Dance/Electronic Album. His sets are built on deep, soulful and Afro house with a slow, patient build. Zamna bills this as his return to the place where the festival's story began, as part of its 10th-anniversary season.</p>\n<h3>Tickets, Tables and Hotel Packages</h3>\n<p>General admission starts at USD $144 and VIP at USD $408.50, fees included. Use code <strong>TULUMBIBLE</strong> for 10% off. Backstage and Sky Deck tables start at USD $7,500, plus 15% service charged at the venue; a 50% deposit holds your table. Hotel packages for two (two nights, two tickets and the official hotel–Zamna shuttle) start at USD $1,182.45.</p>\n<p>The event is 18+. Book tickets, a table or a hotel package with the button on this page.</p>",
           "description": "Black Coffee returns to Zamna Tulum for its 10th anniversary, playing a headline night of deep, soulful house at the original site on January 6.",
-          "hubBlurb": "<p><strong>Black Coffee headlines Zamna Tulum's 10th anniversary at its original jungle site.</strong> The South African DJ returns to the festival where he has played for years, with a night of deep and Afro house.</p><p><strong>Date:</strong> Wednesday, January 6, 2027, from 10 PM<br><strong>Lineup:</strong> Black Coffee<br><strong>Tickets:</strong> From USD $144 with fees · 10% off with code TULUMBIBLE · hotel packages for two from USD $1,182.45<br><strong>Tables:</strong> From USD $4,800 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "hubBlurb": "<p><strong>Black Coffee headlines Zamna Tulum's 10th anniversary at its original jungle site.</strong> The South African DJ returns to the festival where he has played for years, with a night of deep and Afro house.</p><p><strong>Date:</strong> Wednesday, January 6, 2027, from 10 PM<br><strong>Lineup:</strong> Black Coffee<br><strong>Tickets:</strong> From USD $144 with fees · 10% off with code TULUMBIBLE · hotel packages for two from USD $1,182.45<br><strong>Tables:</strong> From USD $7,500 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
           "name": "Black Coffee Tulum 2027",
           "slug": "black-coffee-tulum-2027-zamna",
           "tableInformation": "<p>Zamna Backstage and VIP tables are booked through Tulum Bible. The table prices and floor plan for this night are on this page.</p><p>A 50% deposit confirms your table and area, plus a 5% admin fee. Pay 100% up front to pick a specific table and skip the admin fee. Full payments are final, non-refundable and non-transferable, except where the law requires.</p><p>The balance is paid at the event. A 15% service charge is added to your final bill at the venue. It works like a tip, not a booking fee.</p><p><a href=\"#vip-tables\">Request your table</a> and we send your payment link, valid 72 hours.</p>"
         },
         "es": {
-          "body": "<h2>Black Coffee en Zamna Tulum</h2>\n<p>Black Coffee encabeza Zamna Tulum el miércoles 6 de enero de 2027, en Zamna Cenote, la sede original del festival en la selva, sobre la Carretera 307 en Tulum. Es el único artista anunciado para la noche. Las puertas abren a las 10 PM.</p>\n<p>Zamna tenía previsto mudarse esta temporada a un nuevo recinto, UX Arena. Ese cambio se canceló y el evento se celebra en la sede original de Zamna.</p>\n<h3>Un regreso para el 10.º aniversario</h3>\n<p>Black Coffee es el DJ y productor sudafricano Nkosinathi Maphumulo, cuyo álbum Subconsciously ganó el Grammy a Mejor Álbum Dance/Electrónico. Sus sets van del deep house al afro house, con una construcción lenta y paciente. Zamna presenta esta fecha como su regreso al lugar donde empezó la historia del festival, dentro de la temporada de su 10.º aniversario.</p>\n<h3>Entradas, mesas y paquetes de hotel</h3>\n<p>La entrada general cuesta desde 144 USD y el VIP 408.50 USD, con cargos incluidos. Usa el código <strong>TULUMBIBLE</strong> para 10% de descuento. Las mesas Backstage y Sky Deck van desde 4.800 USD, más 15% de servicio que se cobra en el evento; un anticipo del 50% aparta tu mesa. Los paquetes de hotel para dos (dos noches, dos entradas y el shuttle oficial hotel–Zamna) van desde 1,182.45 USD.</p>\n<p>Evento para mayores de 18 años. Reserva entradas, mesa o paquete de hotel con el botón de esta página.</p>",
+          "body": "<h2>Black Coffee en Zamna Tulum</h2>\n<p>Black Coffee encabeza Zamna Tulum el miércoles 6 de enero de 2027, en Zamna Cenote, la sede original del festival en la selva, sobre la Carretera 307 en Tulum. Es el único artista anunciado para la noche. Las puertas abren a las 10 PM.</p>\n<p>Zamna tenía previsto mudarse esta temporada a un nuevo recinto, UX Arena. Ese cambio se canceló y el evento se celebra en la sede original de Zamna.</p>\n<h3>Un regreso para el 10.º aniversario</h3>\n<p>Black Coffee es el DJ y productor sudafricano Nkosinathi Maphumulo, cuyo álbum Subconsciously ganó el Grammy a Mejor Álbum Dance/Electrónico. Sus sets van del deep house al afro house, con una construcción lenta y paciente. Zamna presenta esta fecha como su regreso al lugar donde empezó la historia del festival, dentro de la temporada de su 10.º aniversario.</p>\n<h3>Entradas, mesas y paquetes de hotel</h3>\n<p>La entrada general cuesta desde 144 USD y el VIP 408.50 USD, con cargos incluidos. Usa el código <strong>TULUMBIBLE</strong> para 10% de descuento. Las mesas Backstage y Sky Deck van desde 7,500 USD, más 15% de servicio que se cobra en el evento; un anticipo del 50% aparta tu mesa. Los paquetes de hotel para dos (dos noches, dos entradas y el shuttle oficial hotel–Zamna) van desde 1,182.45 USD.</p>\n<p>Evento para mayores de 18 años. Reserva entradas, mesa o paquete de hotel con el botón de esta página.</p>",
           "description": "Black Coffee regresa a Zamna Tulum para su 10.º aniversario con una noche de deep house y afro house en la sede original, el 6 de enero.",
-          "hubBlurb": "<p><strong>Black Coffee encabeza el 10.º aniversario de Zamna Tulum en su sede original.</strong> El DJ sudafricano regresa al festival donde ha tocado por años, con una noche de deep y afro house.</p><p><strong>Fecha:</strong> miércoles 6 de enero de 2027, desde las 10 PM<br><strong>Lineup:</strong> Black Coffee<br><strong>Entradas:</strong> Desde 144 USD con cargos · 10% de descuento con el código TULUMBIBLE · paquetes de hotel para dos desde 1,182.45 USD<br><strong>Mesas:</strong> Desde 4.800 USD más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "hubBlurb": "<p><strong>Black Coffee encabeza el 10.º aniversario de Zamna Tulum en su sede original.</strong> El DJ sudafricano regresa al festival donde ha tocado por años, con una noche de deep y afro house.</p><p><strong>Fecha:</strong> miércoles 6 de enero de 2027, desde las 10 PM<br><strong>Lineup:</strong> Black Coffee<br><strong>Entradas:</strong> Desde 144 USD con cargos · 10% de descuento con el código TULUMBIBLE · paquetes de hotel para dos desde 1,182.45 USD<br><strong>Mesas:</strong> Desde 7,500 USD más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
           "name": "Black Coffee Tulum 2027",
           "slug": "black-coffee-tulum-2027-zamna",
           "tableInformation": "<p>Las reservas para las mesas Zamna Backstage y VIP se realizan a través de Tulum Bible. Los precios de las mesas y el plano de la sala para esta noche se encuentran en esta página.</p><p>Un depósito del 50 % confirma tu mesa y zona, más un 5 % en concepto de gastos de gestión. Paga el 100 % por adelantado para elegir una mesa concreta y ahorrarte los gastos de gestión. Los pagos completos son definitivos, no reembolsables ni transferibles, salvo en los casos en que lo exija la ley.</p><p>El importe restante se abona en el evento. Se añade un 15 % en concepto de servicio a la factura final en el local. Se trata de una propina, no de una tasa de reserva.</p><p><a href=\"#vip-tables\">Solicita tu mesa</a> y te enviaremos un enlace de pago, válido durante 72 horas.</p>"
