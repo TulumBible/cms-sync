@@ -1,7 +1,913 @@
 {
-  "syncedAt": "2026-12-18T16:47:13.867Z",
+  "syncedAt": "2026-12-18T18:45:58.037Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bagatelle/bagatellesunday-superflu-jan24?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $800",
+        "endDate": "2027-01-24T23:59",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Super Flu at Bagatelle Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/a20bba41-e6d7-425c-c068-59f0dacad800/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Bagatelle Sundays with Super Flu and Gio de Lira, January 24, Bagatelle Tulum, doors open 7 PM.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/184b4ae5-259e-4ae7-d4db-41c74aa9fa00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Super Flu",
+          "Gio de Lira"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h2m2 0h1m1 0h2m1 0h1m2 0h2m4 0h2m1 0h2m2 0h1m3 0h1m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m1 0h3m2 0h3m1 0h2m1 0h2m1 0h1m1 0h1m3 0h5m1 0h4m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h4m2 0h10m3 0h1m1 0h1m2 0h1m2 0h2m2 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h2m2 0h3m1 0h1m1 0h2m2 0h1m1 0h2m2 0h1m2 0h1m1 0h2m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h4m3 0h3m1 0h10m1 0h1m1 0h2m5 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m3 0h2m3 0h6m1 0h1m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m4 0h2m4 0h2m3 0h1m2 0h1m2 0h1m1 0h5m1 0h1M0 8.5h2m2 0h3m3 0h1m1 0h3m3 0h2m1 0h7m1 0h2m1 0h1m2 0h2m2 0h1m3 0h1m1 0h4M2 9.5h1m5 0h2m1 0h1m3 0h1m4 0h2m4 0h1m2 0h2m2 0h1m1 0h2m1 0h2m1 0h2M0 10.5h2m2 0h1m1 0h2m2 0h1m1 0h1m4 0h1m2 0h3m1 0h3m2 0h4m1 0h1m3 0h1m1 0h7M0 11.5h1m1 0h1m1 0h2m4 0h4m2 0h1m2 0h1m2 0h6m4 0h1m1 0h1m1 0h1m4 0h1m2 0h1m1 0h1m1 0h1M6 12.5h1m6 0h2m3 0h3m1 0h3m1 0h2m1 0h1m2 0h2m1 0h2m2 0h4m1 0h3m1 0h1M3 13.5h2m4 0h4m1 0h5m2 0h4m1 0h2m1 0h2m2 0h1m2 0h4m1 0h7M1 14.5h1m1 0h1m2 0h2m2 0h3m1 0h2m2 0h1m1 0h2m3 0h1m1 0h7m4 0h1m1 0h4M0 15.5h2m5 0h1m2 0h4m5 0h2m2 0h1m1 0h1m1 0h1m2 0h2m3 0h4m1 0h2m1 0h1m2 0h2M2 16.5h7m5 0h6m4 0h4m1 0h2m1 0h5m1 0h1m1 0h2m2 0h5M0 17.5h1m1 0h1m4 0h1m1 0h3m2 0h2m4 0h1m2 0h2m1 0h2m1 0h2m1 0h2m4 0h2m1 0h3m3 0h1M0 18.5h1m1 0h1m1 0h3m1 0h1m1 0h5m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h3m5 0h5M0 19.5h1m1 0h1m4 0h1m4 0h1m1 0h1m2 0h2m3 0h1m1 0h4m1 0h1m2 0h1m3 0h3m1 0h1m1 0h1m1 0h3m1 0h1M2 20.5h2m1 0h2m3 0h3m2 0h1m1 0h1m2 0h5m2 0h1m1 0h5m1 0h3m2 0h1m1 0h1m1 0h4M9 21.5h1m2 0h3m3 0h3m2 0h1m2 0h1m1 0h3m4 0h1m2 0h2m1 0h3m1 0h1m1 0h1M0 22.5h10m4 0h1m1 0h4m1 0h8m1 0h1m2 0h1m2 0h1m1 0h1m1 0h5m1 0h1M1 23.5h2m1 0h1m3 0h1m1 0h2m2 0h5m3 0h1m3 0h1m2 0h1m2 0h3m1 0h2m2 0h1m3 0h1m1 0h2M1 24.5h1m2 0h1m1 0h1m1 0h2m4 0h5m3 0h1m1 0h1m1 0h2m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h5M0 25.5h2m1 0h2m3 0h1m1 0h5m5 0h1m1 0h1m3 0h1m2 0h5m1 0h2m1 0h3m3 0h1m1 0h3M3 26.5h8m4 0h1m1 0h1m1 0h1m1 0h6m1 0h4m1 0h1m4 0h1m1 0h6M0 27.5h2m2 0h1m3 0h2m3 0h1m1 0h2m2 0h1m3 0h1m2 0h2m3 0h2m2 0h2m4 0h6M1 28.5h4m1 0h1m1 0h3m1 0h3m3 0h3m5 0h2m2 0h1m1 0h3m1 0h1m3 0h2m4 0h2M0 29.5h4m1 0h1m3 0h1m2 0h1m1 0h5m3 0h3m1 0h8m1 0h1m2 0h1m1 0h2m2 0h1m2 0h1M0 30.5h3m1 0h1m1 0h1m3 0h4m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m3 0h3m1 0h1m1 0h1m2 0h3m2 0h1m1 0h1M2 31.5h1m1 0h1m2 0h1m2 0h1m2 0h1m5 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h7m3 0h2m3 0h2M0 32.5h1m2 0h1m2 0h2m2 0h1m1 0h1m1 0h6m1 0h3m1 0h3m1 0h2m1 0h2m1 0h4m1 0h1m1 0h2m2 0h1M0 33.5h1m1 0h2m1 0h1m2 0h1m3 0h2m1 0h1m4 0h2m1 0h3m1 0h1m1 0h2m1 0h2m1 0h2m1 0h2m1 0h2m1 0h3M1 34.5h2m2 0h2m1 0h2m3 0h2m3 0h1m2 0h1m3 0h1m3 0h3m1 0h1m2 0h1m1 0h2m3 0h1M2 35.5h3m2 0h3m4 0h1m2 0h2m3 0h1m3 0h2m3 0h2m1 0h1m1 0h3m3 0h1m2 0h3M0 36.5h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m1 0h1m2 0h1m1 0h1m6 0h2m1 0h2m1 0h2m4 0h2m3 0h3M0 37.5h2m3 0h1m1 0h2m3 0h3m3 0h3m1 0h6m1 0h3m1 0h1m1 0h2m1 0h3m1 0h1m1 0h1M1 38.5h1m3 0h3m2 0h1m2 0h1m2 0h1m1 0h2m3 0h3m2 0h5m5 0h3m2 0h1M1 39.5h3m3 0h1m1 0h3m2 0h5m2 0h1m1 0h1m2 0h1m2 0h4m1 0h1m1 0h1m1 0h1m2 0h4m1 0h2M0 40.5h3m3 0h1m1 0h4m1 0h4m1 0h1m3 0h5m2 0h2m1 0h3m1 0h1m1 0h1m1 0h5m1 0h1m1 0h1M8 41.5h2m1 0h2m4 0h1m2 0h1m1 0h1m3 0h1m1 0h4m1 0h1m1 0h2m1 0h3m3 0h4M0 42.5h7m2 0h1m1 0h2m2 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h3m1 0h1m2 0h5m1 0h1m1 0h1M0 43.5h1m5 0h1m1 0h3m2 0h1m2 0h1m2 0h1m1 0h2m3 0h2m2 0h1m1 0h1m1 0h7m3 0h1m1 0h1M0 44.5h1m1 0h3m1 0h1m1 0h1m3 0h3m3 0h3m1 0h6m2 0h1m1 0h1m1 0h3m1 0h7m1 0h3M0 45.5h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h5m2 0h1m3 0h1m3 0h2m1 0h2m1 0h1m1 0h2m1 0h4m1 0h1M0 46.5h1m1 0h3m1 0h1m2 0h5m1 0h1m1 0h1m2 0h3m2 0h1m3 0h3m1 0h1m2 0h1m1 0h4m1 0h1m2 0h3M0 47.5h1m5 0h1m1 0h2m2 0h1m4 0h4m2 0h1m1 0h1m1 0h1m4 0h1m1 0h4m2 0h1m2 0h1m1 0h3M0 48.5h7m1 0h2m3 0h4m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h2m1 0h2m5 0h4<!--vb:49-->",
+        "startDate": "2027-01-24",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_A5YNFM",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-bagatellesunday-superflu-jan24-00",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 800,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bagatellesunday-superflu-jan24-01",
+            "isTable": false,
+            "name": "General · Tier 1",
+            "price": 1100,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bagatellesunday-superflu-jan24-02",
+            "isTable": false,
+            "name": "VIP · Tier 1",
+            "price": 1400,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bagatellesunday-superflu-jan24-03",
+            "isTable": false,
+            "name": "Backstage · Tier 1",
+            "price": 2000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bagatellesunday-superflu-jan24-04",
+            "isTable": true,
+            "maxGuests": 8,
+            "name": "Sala Deck (VIP) + 15% service",
+            "price": 20000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bagatellesunday-superflu-jan24-05",
+            "isTable": true,
+            "maxGuests": 8,
+            "name": "Salas Frontstage + 15% service",
+            "price": 30000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bagatellesunday-superflu-jan24-06",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Medias Lunas + 15% service",
+            "price": 50000,
+            "sortOrder": 6,
+            "status": "on_sale"
+          }
+        ],
+        "time": "19:00 - Late",
+        "url": null,
+        "venueName": "Bagatelle Tulum",
+        "venueSlug": "bagatelle-tulum",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57e12y82845kdjb7v2bmteq7n8m8n7z",
+      "lastUpdated": "2026-12-17T19:35:18.969Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Super Flu at Bagatelle Tulum</h2><p>Super Flu headlines Bagatelle Sundays at Bagatelle Tulum on Sunday, January 24, 2027, with Gio de Lira also playing. Doors open at 7 PM.</p><h3>Bagatelle Sundays</h3><p>Bagatelle Sundays is the beach club's Sunday night of electronic music, on the beach road in Tulum's Hotel Zone.</p><h3>Tickets and Tables</h3><p>General admission starts at MXN $800 for the Early Bird. VIP and Backstage tickets add their own entrance, bar and restrooms. Tables start at MXN $20,000 plus 15% service for 8 guests on the Sala Deck (VIP); entry is included and the price goes toward food and drinks. Salas Frontstage and Medias Lunas tables cost more.</p><p>Bagatelle asks for a photo ID and the card you paid with at the door. Book tickets or a table with the button on this page.</p>",
+          "description": "Super Flu headlines Bagatelle Sundays at Bagatelle Tulum on Sunday, January 24, with Gio de Lira. Electronic music at the beach club, doors open at 7 PM.",
+          "hubBlurb": "<p><strong>Super Flu plays Bagatelle Sundays on January 24.</strong> A Sunday night of electronic music at the beach club, with Gio de Lira.</p><p><strong>Date:</strong> Sunday, January 24, 2027, from 7 PM<br><strong>Lineup:</strong> Super Flu, Gio de Lira<br><strong>Tickets:</strong> From MXN $800<br><strong>Tables:</strong> From MXN $20,000 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Bagatelle Sundays: Super Flu",
+          "slug": "bagatelle-sundays-super-flu-tulum-2027-01",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Super Flu en Bagatelle Tulum</h2><p>Super Flu encabeza Bagatelle Sundays en Bagatelle Tulum el domingo 24 de enero de 2027, con Gio de Lira también en el lineup. Las puertas abren a las 19:00.</p><h3>Bagatelle Sundays</h3><p>Bagatelle Sundays es la noche de domingo del beach club con música electrónica, en la carretera costera de la Zona Hotelera de Tulum.</p><h3>Entradas y mesas</h3><p>La entrada general empieza en 800 MXN con la Early Bird. Las entradas VIP y Backstage tienen acceso, barra y baños propios. Las mesas empiezan en 20,000 MXN más 15% de servicio para 8 personas en el Sala Deck (VIP); la entrada va incluida y el precio se consume en comida y bebida. Las mesas de Salas Frontstage y Medias Lunas cuestan más.</p><p>En la puerta Bagatelle pide identificación oficial y la tarjeta con la que pagaste. Reserva entradas o mesa con el botón de esta página.</p>",
+          "description": "Super Flu encabeza Bagatelle Sundays en Bagatelle Tulum el domingo 24 de enero, con Gio de Lira. Música electrónica en el beach club desde las 19:00.",
+          "hubBlurb": "<p><strong>Super Flu toca en Bagatelle Sundays el 24 de enero.</strong> Un domingo de música electrónica en el beach club, con Gio de Lira.</p><p><strong>Fecha:</strong> Domingo 24 de enero de 2027, desde las 19:00<br><strong>Lineup:</strong> Super Flu, Gio de Lira<br><strong>Entradas:</strong> Desde 800 MXN<br><strong>Mesas:</strong> Desde 20,000 MXN más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Bagatelle Sundays: Super Flu",
+          "slug": "bagatelle-sundays-super-flu-tulum-2027-01",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bonbonniere/ancestral-soul-jan24?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $500",
+        "endDate": "2027-01-24T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Ancestral Soul presents Moska and Cato Anaya at Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/2bedf5a5-4fa0-4965-1eec-410157fd2b00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Ancestral Soul presents Moska and Cato Anaya, with Rami b2b Leonardo, Sunday January 24, Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/03993378-c90d-4c51-bc3d-b7ec000bf100/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Moska",
+          "Cato Anaya",
+          "Rami b2b Leonardo"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h3m3 0h2m1 0h1m2 0h2m4 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h2m1 0h2m2 0h2m2 0h3m1 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m5 0h8m1 0h1m3 0h3m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h5m2 0h1m4 0h2m2 0h2m2 0h1m2 0h1m3 0h2m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m3 0h1m1 0h1m4 0h5m1 0h2m1 0h3m1 0h4m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m6 0h1m2 0h3m3 0h1m2 0h3m2 0h1m5 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m2 0h3m1 0h2m2 0h1m3 0h2m1 0h1m2 0h4m1 0h1M0 8.5h2m2 0h3m2 0h4m1 0h1m1 0h3m1 0h8m1 0h1m2 0h3m4 0h1m1 0h4M0 9.5h3m4 0h3m3 0h1m1 0h1m5 0h2m3 0h2m1 0h2m1 0h2m1 0h2m1 0h1m1 0h3M0 10.5h4m1 0h2m1 0h1m1 0h1m1 0h3m1 0h1m3 0h2m3 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1M0 11.5h4m4 0h1m1 0h2m1 0h1m2 0h1m2 0h1m2 0h1m1 0h2m6 0h1m1 0h2m1 0h1m3 0h1M0 12.5h1m2 0h1m1 0h2m1 0h1m2 0h2m1 0h5m1 0h1m1 0h4m4 0h4m3 0h3m1 0h1m2 0h1M5 13.5h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h3m4 0h2m1 0h2m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1M0 14.5h3m2 0h2m2 0h1m2 0h1m4 0h1m2 0h2m4 0h1m2 0h3m3 0h2m1 0h1m1 0h2m1 0h1M1 15.5h1m1 0h3m1 0h1m6 0h1m4 0h1m2 0h1m1 0h1m2 0h1m4 0h1m1 0h2m1 0h1m1 0h1m3 0h2M0 16.5h1m1 0h2m2 0h1m1 0h3m1 0h1m1 0h5m1 0h4m3 0h1m2 0h1m1 0h2m3 0h3m1 0h1m1 0h2M2 17.5h1m1 0h2m1 0h1m2 0h1m1 0h2m1 0h1m3 0h2m1 0h1m2 0h2m1 0h3m2 0h1m1 0h2m1 0h2M0 18.5h3m1 0h3m1 0h2m2 0h1m1 0h4m2 0h1m1 0h1m3 0h1m1 0h1m1 0h3m5 0h3m2 0h1M5 19.5h1m3 0h1m4 0h1m3 0h2m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h4M2 20.5h8m4 0h1m1 0h3m1 0h5m1 0h2m1 0h2m1 0h2m1 0h8m1 0h1M0 21.5h1m3 0h1m3 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m3 0h1m1 0h2m1 0h5m1 0h2m3 0h1m1 0h3M0 22.5h2m2 0h1m1 0h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h2M0 23.5h1m1 0h3m3 0h1m1 0h1m1 0h2m1 0h2m3 0h1m3 0h3m5 0h1m1 0h3m3 0h2m1 0h2M1 24.5h1m2 0h5m1 0h3m1 0h1m1 0h9m2 0h1m1 0h4m2 0h7m2 0h1M0 25.5h2m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m6 0h1m1 0h1m1 0h2m1 0h2m1 0h2m4 0h2M2 26.5h1m1 0h1m1 0h2m8 0h1m3 0h1m1 0h3m1 0h1m1 0h5m2 0h1m1 0h1m1 0h1m1 0h3M1 27.5h1m1 0h1m3 0h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h1m2 0h2m3 0h1m1 0h3m1 0h2m2 0h1M0 28.5h4m2 0h2m1 0h1m1 0h1m2 0h5m1 0h2m3 0h1m1 0h1m1 0h1m2 0h2m2 0h3m1 0h1m1 0h2M0 29.5h3m1 0h1m2 0h1m1 0h5m1 0h1m1 0h1m3 0h2m1 0h1m1 0h2m1 0h2m2 0h1m4 0h2M0 30.5h1m1 0h5m5 0h1m3 0h1m3 0h1m1 0h6m1 0h4m2 0h3m2 0h4M1 31.5h4m4 0h2m1 0h1m1 0h1m3 0h3m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1M0 32.5h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h5m1 0h2m2 0h2m1 0h1m2 0h1m1 0h3m5 0h1M1 33.5h2m8 0h1m1 0h1m1 0h1m4 0h3m1 0h1m1 0h5m4 0h1m5 0h3M4 34.5h1m1 0h1m1 0h1m2 0h7m2 0h1m1 0h3m1 0h1m3 0h4m2 0h2m1 0h2m2 0h1M1 35.5h4m3 0h1m3 0h1m1 0h1m1 0h3m1 0h3m2 0h1m1 0h1m2 0h1m1 0h3m1 0h3m1 0h1M0 36.5h1m2 0h2m1 0h1m4 0h1m1 0h2m1 0h12m1 0h2m1 0h1m1 0h1m1 0h5m2 0h1M8 37.5h2m2 0h1m7 0h1m3 0h1m1 0h1m2 0h2m2 0h1m1 0h2m3 0h2M0 38.5h7m2 0h1m1 0h1m1 0h4m1 0h1m1 0h1m1 0h1m1 0h2m2 0h3m3 0h3m1 0h1m1 0h1m1 0h1M0 39.5h1m5 0h1m1 0h3m6 0h4m3 0h4m4 0h1m2 0h2m3 0h2m2 0h1M0 40.5h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h3m1 0h7m4 0h2m1 0h1m1 0h1m1 0h5m2 0h2M0 41.5h1m1 0h3m1 0h1m2 0h1m2 0h2m1 0h1m1 0h1m2 0h2m4 0h2m1 0h2m2 0h1m6 0h3m1 0h1M0 42.5h1m1 0h3m1 0h1m2 0h2m5 0h2m1 0h3m2 0h1m1 0h1m2 0h2m2 0h1m6 0h3m1 0h1M0 43.5h1m5 0h1m1 0h3m3 0h1m5 0h3m1 0h4m4 0h1m3 0h2m3 0h1M0 44.5h7m1 0h1m1 0h2m1 0h2m1 0h3m1 0h1m1 0h3m2 0h1m1 0h2m1 0h3m1 0h2m1 0h3m2 0h1<!--vb:45-->",
+        "startDate": "2027-01-24",
+        "status": "Live",
+        "tableLayoutImage": {
+          "alt": "Bonbonniere Tulum table map: Backstage, Diamond, Platinum, Gold, Silver and Green Room tables around the dance floor.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b4ef4623-0900-4bb9-6b51-a66068e84e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "tbeId": "TBE_2TZAKG",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan24-00",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 500,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan24-01",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Silver + 15% service",
+            "price": 30000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan24-02",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Gold + 15% service",
+            "price": 40000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan24-03",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Platinum + 15% service",
+            "price": 50000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan24-04",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Diamond + 15% service",
+            "price": 60000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan24-05",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Backstage + 15% service",
+            "price": 80000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          }
+        ],
+        "time": "22:00 - Late",
+        "url": null,
+        "venueName": "Bonbonniere Tulum",
+        "venueSlug": "bonbonniere",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j570y2cqvv61nhf3swfv1957sn8m8ha8",
+      "lastUpdated": "2026-12-17T19:35:04.932Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Ancestral Soul Presents Moska and Cato Anaya at Bonbonniere Tulum</h2><p>Ancestral Soul brings Moska and Cato Anaya to Bonbonniere Tulum on Sunday, January 24, 2027, with hosts Rami b2b Leonardo. Doors open at 10 PM.</p><h3>About Ancestral Soul</h3><p>Rami and Leonardo founded Ancestral Soul, the club's Sunday series of deep rhythms, organic house and hypnotic melodies.</p><h3>Tickets and Tables</h3><p>General admission starts at MXN $500 and lets you in at any time of the night. Tables start at MXN $30,000 plus 15% service and include entry for up to 10 guests; the table price is credit toward food and drinks. Tables can't add guests, so bigger groups need a second table, and the exact spot isn't guaranteed.</p><p>The dress code is formal and elegant: no sandals, swimwear, sportswear, shorts, tank tops, caps or hats, and men need closed shoes. Bring a valid photo ID and the physical card you paid with; both are checked at the door. Book tickets or a table with the button on this page.</p>",
+          "description": "Ancestral Soul presents Moska and Cato Anaya at Bonbonniere Tulum on Sunday, January 24, with hosts Rami b2b Leonardo. From 10 PM, tickets from MXN $500.",
+          "hubBlurb": "<p><strong>Ancestral Soul presents Moska and Cato Anaya at Bonbonniere Tulum on January 24.</strong> The club's Sunday series, with hosts Rami b2b Leonardo.</p><p><strong>Date:</strong> Sunday, January 24, 2027, from 10 PM<br><strong>Lineup:</strong> Moska, Cato Anaya, Rami b2b Leonardo<br><strong>Tickets:</strong> From MXN $500<br><strong>Tables:</strong> From MXN $30,000 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Ancestral Soul: Moska & Cato Anaya",
+          "slug": "ancestral-soul-moska-cato-anaya-bonbonniere-2027",
+          "tableInformation": "<p>Table prices are before a 15% service charge. Each table includes entry for 10 guests, and the table price goes towards food and drink. Tables can't add guests: groups of more than 10 need a second table. A table's exact spot isn't guaranteed.</p>"
+        },
+        "es": {
+          "body": "<h2>Ancestral Soul presenta a Moska y Cato Anaya en Bonbonniere Tulum</h2><p>Ancestral Soul trae a Moska y Cato Anaya a Bonbonniere Tulum el domingo 24 de enero de 2027, con sus anfitriones Rami b2b Leonardo. Las puertas abren a las 22:00.</p><h3>Sobre Ancestral Soul</h3><p>Rami y Leonardo crearon Ancestral Soul, la serie de domingos del club con ritmos profundos, organic house y melodías hipnóticas.</p><h3>Entradas y mesas</h3><p>El acceso general empieza en 500 MXN y te deja entrar a cualquier hora de la noche. Las mesas empiezan en 30,000 MXN más 15% de servicio e incluyen acceso para hasta 10 personas; el precio de la mesa es crédito para comida y bebida. No se pueden agregar personas, así que los grupos más grandes necesitan una segunda mesa, y la ubicación exacta no está garantizada.</p><p>El código de vestimenta es formal y elegante: no se permiten sandalias, trajes de baño, ropa deportiva, shorts, camisetas sin mangas, gorras ni sombreros, y los hombres deben llevar zapato cerrado. Lleva una identificación oficial vigente y la tarjeta física con la que pagaste; ambas se revisan en la entrada. Reserva entradas o mesa con el botón de esta página.</p>",
+          "description": "Ancestral Soul presenta a Moska y Cato Anaya en Bonbonniere Tulum el domingo 24 de enero, con Rami b2b Leonardo desde las 22:00. Entradas desde 500 MXN.",
+          "hubBlurb": "<p><strong>Ancestral Soul presenta a Moska y Cato Anaya en Bonbonniere Tulum el 24 de enero.</strong> La serie de domingos del club, con sus anfitriones Rami b2b Leonardo.</p><p><strong>Fecha:</strong> Domingo 24 de enero de 2027, desde las 22:00<br><strong>Lineup:</strong> Moska, Cato Anaya, Rami b2b Leonardo<br><strong>Entradas:</strong> Desde 500 MXN<br><strong>Mesas:</strong> Desde 30,000 MXN más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Ancestral Soul: Moska & Cato Anaya",
+          "slug": "ancestral-soul-moska-cato-anaya-bonbonniere-2027",
+          "tableInformation": "<p>Los precios de las mesas son antes del 15% de servicio. Cada mesa incluye la entrada de 10 personas, y el precio de la mesa se abona a consumo. Las mesas no admiten personas extra: los grupos de más de 10 necesitan una segunda mesa. La ubicación exacta de la mesa no está garantizada.</p>"
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bonbonniere/ancestral-soul-jan17?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $500",
+        "endDate": "2027-01-17T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Ancestral Soul presents Nomis and Vito at Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/8c64ad94-a2d5-4f34-cc5a-1c791daf3e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Ancestral Soul presents Nomis and Vito, with Rami b2b Leonardo, Sunday January 17, Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/2850eac0-8fa8-4d92-11d5-16b4c97fce00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Nomis",
+          "Vito",
+          "Rami b2b Leonardo"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h3m3 0h2m1 0h1m2 0h2m4 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m3 0h1m2 0h1m2 0h1m1 0h2m1 0h2m2 0h2m2 0h3m1 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h2m2 0h1m5 0h8m1 0h1m3 0h3m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m4 0h1m4 0h2m2 0h2m2 0h1m2 0h1m3 0h2m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m6 0h1m1 0h1m4 0h5m1 0h2m1 0h3m1 0h4m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m2 0h1m3 0h1m2 0h3m3 0h1m2 0h3m2 0h1m5 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m2 0h3m1 0h2m2 0h1m3 0h2m1 0h1m2 0h4m1 0h1M0 8.5h2m2 0h3m2 0h4m1 0h1m1 0h3m1 0h8m1 0h1m2 0h3m4 0h1m1 0h4M0 9.5h3m2 0h1m1 0h1m1 0h1m3 0h1m1 0h1m5 0h2m3 0h2m1 0h2m1 0h2m1 0h2m1 0h1m1 0h3M0 10.5h4m1 0h2m3 0h1m1 0h3m1 0h1m3 0h2m3 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1M1 11.5h3m4 0h1m2 0h1m1 0h1m2 0h1m2 0h1m2 0h1m1 0h2m6 0h1m1 0h2m1 0h1m3 0h1M3 12.5h1m1 0h2m1 0h1m1 0h2m2 0h5m1 0h1m1 0h4m4 0h4m3 0h3m1 0h1m2 0h1M0 13.5h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h3m4 0h2m1 0h2m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1M0 14.5h4m1 0h2m2 0h1m2 0h1m4 0h1m2 0h2m4 0h1m2 0h3m3 0h2m1 0h1m1 0h2m1 0h1M1 15.5h2m1 0h2m1 0h2m2 0h1m2 0h1m4 0h1m2 0h1m1 0h1m2 0h1m4 0h1m1 0h2m1 0h1m1 0h1m3 0h2M0 16.5h1m1 0h2m1 0h3m1 0h2m1 0h1m1 0h5m1 0h4m3 0h1m2 0h1m1 0h2m3 0h3m1 0h1m1 0h2M2 17.5h1m2 0h1m4 0h1m1 0h2m1 0h1m3 0h2m1 0h1m2 0h2m1 0h3m2 0h1m1 0h2m1 0h2M1 18.5h2m1 0h1m1 0h1m1 0h1m3 0h1m1 0h4m2 0h1m1 0h1m3 0h1m1 0h1m1 0h3m5 0h3m2 0h1M0 19.5h1m4 0h1m3 0h1m4 0h1m3 0h2m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h4M0 20.5h1m1 0h1m1 0h6m1 0h1m2 0h1m1 0h3m1 0h5m1 0h2m1 0h2m1 0h2m1 0h8m1 0h1M0 21.5h1m1 0h1m1 0h1m3 0h2m2 0h2m1 0h1m1 0h1m2 0h1m3 0h1m1 0h2m1 0h5m1 0h2m3 0h1m1 0h3M0 22.5h2m2 0h1m1 0h1m1 0h3m3 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h2M0 23.5h1m1 0h1m1 0h1m3 0h1m1 0h4m1 0h2m3 0h1m3 0h3m5 0h1m1 0h3m3 0h2m1 0h2M1 24.5h1m2 0h5m1 0h3m1 0h1m1 0h9m2 0h1m1 0h4m2 0h7m2 0h1M0 25.5h2m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m6 0h1m1 0h1m1 0h2m1 0h2m1 0h2m4 0h2M2 26.5h1m1 0h1m1 0h2m8 0h1m3 0h1m1 0h3m1 0h1m1 0h5m2 0h1m1 0h1m1 0h1m1 0h3M1 27.5h1m1 0h1m3 0h1m3 0h1m1 0h1m2 0h2m1 0h2m1 0h1m2 0h2m3 0h1m1 0h3m1 0h2m2 0h1M0 28.5h2m2 0h3m3 0h2m2 0h5m1 0h2m3 0h1m1 0h1m1 0h1m2 0h2m2 0h3m1 0h1m1 0h2M7 29.5h2m1 0h4m1 0h1m1 0h1m3 0h2m1 0h1m1 0h2m1 0h2m2 0h1m4 0h2M0 30.5h1m2 0h1m1 0h2m5 0h1m3 0h1m3 0h1m1 0h6m1 0h4m2 0h3m2 0h4M1 31.5h1m3 0h1m3 0h2m1 0h1m1 0h1m3 0h3m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1M0 32.5h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h5m1 0h2m2 0h2m1 0h1m2 0h1m1 0h3m5 0h1M1 33.5h2m8 0h1m1 0h1m1 0h1m4 0h3m1 0h1m1 0h5m4 0h1m5 0h3M4 34.5h1m1 0h1m1 0h1m1 0h8m2 0h1m1 0h3m1 0h1m3 0h4m2 0h2m1 0h2m2 0h1M1 35.5h4m3 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h3m2 0h1m1 0h1m2 0h1m1 0h3m1 0h3m1 0h1M0 36.5h1m2 0h2m1 0h1m2 0h1m1 0h1m1 0h2m1 0h12m1 0h2m1 0h1m1 0h1m1 0h5m2 0h1M8 37.5h3m1 0h1m7 0h1m3 0h1m1 0h1m2 0h2m2 0h1m1 0h2m3 0h2M0 38.5h7m2 0h1m2 0h5m1 0h1m1 0h1m1 0h1m1 0h2m2 0h3m3 0h3m1 0h1m1 0h1m1 0h1M0 39.5h1m5 0h1m1 0h3m6 0h4m3 0h4m4 0h1m2 0h2m3 0h2m2 0h1M0 40.5h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h3m1 0h7m4 0h2m1 0h1m1 0h1m1 0h5m2 0h2M0 41.5h1m1 0h3m1 0h1m2 0h1m2 0h2m1 0h1m1 0h1m2 0h2m4 0h2m1 0h2m2 0h1m6 0h3m1 0h1M0 42.5h1m1 0h3m1 0h1m9 0h2m1 0h3m2 0h1m1 0h1m2 0h2m2 0h1m6 0h3m1 0h1M0 43.5h1m5 0h1m1 0h3m2 0h1m6 0h3m1 0h4m4 0h1m3 0h2m3 0h1M0 44.5h7m1 0h2m1 0h1m1 0h2m1 0h3m1 0h1m1 0h3m2 0h1m1 0h2m1 0h3m1 0h2m1 0h3m2 0h1<!--vb:45-->",
+        "startDate": "2027-01-17",
+        "status": "Live",
+        "tableLayoutImage": {
+          "alt": "Bonbonniere Tulum table map: Backstage, Diamond, Platinum, Gold, Silver and Green Room tables around the dance floor.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b4ef4623-0900-4bb9-6b51-a66068e84e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "tbeId": "TBE_34B7XS",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan17-00",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 500,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan17-01",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Silver + 15% service",
+            "price": 30000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan17-02",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Gold + 15% service",
+            "price": 40000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan17-03",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Platinum + 15% service",
+            "price": 50000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan17-04",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Diamond + 15% service",
+            "price": 60000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral-soul-jan17-05",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Backstage + 15% service",
+            "price": 80000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          }
+        ],
+        "time": "22:00 - Late",
+        "url": null,
+        "venueName": "Bonbonniere Tulum",
+        "venueSlug": "bonbonniere",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57dj9qm8258wrp51y36zap2ed8m9jba",
+      "lastUpdated": "2026-12-17T19:34:52.740Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Ancestral Soul Presents Nomis and Vito at Bonbonniere Tulum</h2><p>Ancestral Soul brings Nomis and Vito to Bonbonniere Tulum on Sunday, January 17, 2027, with hosts Rami b2b Leonardo. Doors open at 10 PM.</p><h3>About Ancestral Soul</h3><p>Rami and Leonardo founded Ancestral Soul, the club's Sunday series of deep rhythms, organic house and hypnotic melodies.</p><h3>Tickets and Tables</h3><p>General admission starts at MXN $500 and lets you in at any time of the night. Tables start at MXN $30,000 plus 15% service and include entry for up to 10 guests; the table price is credit toward food and drinks. Tables can't add guests, so bigger groups need a second table, and the exact spot isn't guaranteed.</p><p>The dress code is formal and elegant: no sandals, swimwear, sportswear, shorts, tank tops, caps or hats, and men need closed shoes. Bring a valid photo ID and the physical card you paid with; both are checked at the door. Book tickets or a table with the button on this page.</p>",
+          "description": "Ancestral Soul presents Nomis and Vito at Bonbonniere Tulum on Sunday, January 17, with hosts Rami b2b Leonardo. From 10 PM, tickets from MXN $500.",
+          "hubBlurb": "<p><strong>Ancestral Soul presents Nomis and Vito at Bonbonniere Tulum on January 17.</strong> The club's Sunday series, with hosts Rami b2b Leonardo.</p><p><strong>Date:</strong> Sunday, January 17, 2027, from 10 PM<br><strong>Lineup:</strong> Nomis, Vito, Rami b2b Leonardo<br><strong>Tickets:</strong> From MXN $500<br><strong>Tables:</strong> From MXN $30,000 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Ancestral Soul: Nomis & Vito",
+          "slug": "ancestral-soul-nomis-vito-bonbonniere-2027",
+          "tableInformation": "<p>Table prices are before a 15% service charge. Each table includes entry for 10 guests, and the table price goes towards food and drink. Tables can't add guests: groups of more than 10 need a second table. A table's exact spot isn't guaranteed.</p>"
+        },
+        "es": {
+          "body": "<h2>Ancestral Soul presenta a Nomis y Vito en Bonbonniere Tulum</h2><p>Ancestral Soul trae a Nomis y Vito a Bonbonniere Tulum el domingo 17 de enero de 2027, con sus anfitriones Rami b2b Leonardo. Las puertas abren a las 22:00.</p><h3>Sobre Ancestral Soul</h3><p>Rami y Leonardo crearon Ancestral Soul, la serie de domingos del club con ritmos profundos, organic house y melodías hipnóticas.</p><h3>Entradas y mesas</h3><p>El acceso general empieza en 500 MXN y te deja entrar a cualquier hora de la noche. Las mesas empiezan en 30,000 MXN más 15% de servicio e incluyen acceso para hasta 10 personas; el precio de la mesa es crédito para comida y bebida. No se pueden agregar personas, así que los grupos más grandes necesitan una segunda mesa, y la ubicación exacta no está garantizada.</p><p>El código de vestimenta es formal y elegante: no se permiten sandalias, trajes de baño, ropa deportiva, shorts, camisetas sin mangas, gorras ni sombreros, y los hombres deben llevar zapato cerrado. Lleva una identificación oficial vigente y la tarjeta física con la que pagaste; ambas se revisan en la entrada. Reserva entradas o mesa con el botón de esta página.</p>",
+          "description": "Ancestral Soul presenta a Nomis y Vito en Bonbonniere Tulum el domingo 17 de enero, con Rami b2b Leonardo desde las 22:00. Entradas desde 500 MXN.",
+          "hubBlurb": "<p><strong>Ancestral Soul presenta a Nomis y Vito en Bonbonniere Tulum el 17 de enero.</strong> La serie de domingos del club, con sus anfitriones Rami b2b Leonardo.</p><p><strong>Fecha:</strong> Domingo 17 de enero de 2027, desde las 22:00<br><strong>Lineup:</strong> Nomis, Vito, Rami b2b Leonardo<br><strong>Entradas:</strong> Desde 500 MXN<br><strong>Mesas:</strong> Desde 30,000 MXN más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Ancestral Soul: Nomis & Vito",
+          "slug": "ancestral-soul-nomis-vito-bonbonniere-2027",
+          "tableInformation": "<p>Los precios de las mesas son antes del 15% de servicio. Cada mesa incluye la entrada de 10 personas, y el precio de la mesa se abona a consumo. Las mesas no admiten personas extra: los grupos de más de 10 necesitan una segunda mesa. La ubicación exacta de la mesa no está garantizada.</p>"
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bonbonniere/yamagucci-jan06?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $800",
+        "endDate": "2027-01-06T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Bontan and Yamagucci at Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/568a181a-b286-4a19-e542-5660ee4d0000/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Bontan and Yamagucci, with Adib and Xandro, January 6, Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/36eb899c-c1c1-4beb-ff62-75f5bd91f400/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Bontan",
+          "Yamagucci",
+          "Adib",
+          "Xandro"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m1 0h4m1 0h1m1 0h1m1 0h4m3 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m1 0h5m2 0h1m1 0h1m1 0h4m2 0h2m2 0h3m1 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m1 0h1m8 0h2m1 0h5m1 0h1m3 0h2m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h1m2 0h2m7 0h2m2 0h3m1 0h1m2 0h1m3 0h2m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m3 0h1m1 0h1m7 0h5m1 0h1m2 0h2m1 0h5m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m1 0h2m2 0h1m1 0h2m1 0h2m3 0h1m2 0h1m10 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M11 7.5h1m1 0h1m5 0h2m3 0h2m1 0h1m2 0h4m2 0h1M0 8.5h2m2 0h3m4 0h4m1 0h12m1 0h1m2 0h3m4 0h1m1 0h4M0 9.5h1m4 0h1m3 0h1m1 0h5m1 0h1m1 0h6m1 0h2m1 0h2m1 0h2m1 0h2m1 0h1m1 0h3M0 10.5h1m4 0h2m1 0h3m2 0h1m1 0h1m1 0h1m2 0h2m3 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1M1 11.5h2m1 0h1m2 0h1m2 0h2m2 0h3m2 0h1m2 0h1m9 0h4m1 0h1m3 0h1M0 12.5h1m2 0h1m2 0h1m1 0h3m2 0h2m1 0h3m3 0h2m1 0h3m2 0h1m1 0h5m1 0h2m4 0h1M0 13.5h1m1 0h4m1 0h2m1 0h1m1 0h1m2 0h1m4 0h1m5 0h1m1 0h3m2 0h1m1 0h2m1 0h3m1 0h1M2 14.5h1m3 0h1m1 0h1m3 0h3m1 0h1m3 0h1m5 0h1m2 0h5m1 0h4m2 0h1M1 15.5h2m2 0h1m4 0h2m2 0h4m1 0h1m2 0h1m1 0h1m2 0h1m4 0h1m1 0h2m1 0h1m1 0h1m4 0h1M1 16.5h1m4 0h2m3 0h1m4 0h3m1 0h1m1 0h2m3 0h1m2 0h1m1 0h2m3 0h3m1 0h1m2 0h1M1 17.5h1m1 0h2m3 0h1m4 0h3m1 0h1m1 0h1m2 0h1m2 0h2m1 0h3m2 0h1m1 0h2m1 0h2m1 0h2M2 18.5h1m2 0h3m1 0h2m1 0h3m1 0h1m3 0h1m1 0h1m3 0h1m1 0h1m1 0h3m5 0h6M1 19.5h2m5 0h3m2 0h3m2 0h2m2 0h2m3 0h1m1 0h3m3 0h2m2 0h1M0 20.5h2m2 0h7m1 0h1m1 0h1m1 0h3m1 0h5m1 0h2m1 0h2m1 0h10m2 0h1M0 21.5h3m1 0h1m3 0h3m1 0h1m2 0h1m1 0h1m1 0h2m3 0h1m1 0h2m1 0h2m1 0h2m1 0h2m3 0h1m1 0h2M0 22.5h5m1 0h1m1 0h1m6 0h1m4 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h4m2 0h1m1 0h1m1 0h1m1 0h2M0 23.5h3m1 0h1m3 0h6m1 0h1m3 0h2m3 0h3m5 0h1m1 0h3m3 0h2m1 0h1M1 24.5h8m3 0h3m1 0h3m1 0h5m2 0h1m1 0h4m2 0h7m2 0h1M3 25.5h2m5 0h2m2 0h2m6 0h3m1 0h2m1 0h2m1 0h2m2 0h2m1 0h1m1 0h2M0 26.5h2m1 0h1m1 0h2m1 0h1m2 0h2m2 0h1m4 0h5m1 0h1m1 0h5m2 0h1m1 0h1m5 0h1M0 27.5h6m6 0h1m1 0h3m2 0h2m1 0h1m2 0h1m1 0h1m4 0h1m1 0h1m1 0h1m1 0h3M0 28.5h2m1 0h4m4 0h1m1 0h2m1 0h3m1 0h2m5 0h1m1 0h2m1 0h1m3 0h3m1 0h2m1 0h1M0 29.5h1m1 0h2m1 0h1m4 0h1m1 0h1m2 0h1m6 0h1m1 0h1m1 0h1m1 0h6m4 0h2m3 0h2M0 30.5h1m1 0h1m3 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h4m1 0h1m1 0h3m2 0h4M1 31.5h1m1 0h2m2 0h1m2 0h1m3 0h1m2 0h1m4 0h1m4 0h1m2 0h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1M0 32.5h3m1 0h3m1 0h1m2 0h2m3 0h6m1 0h3m1 0h1m2 0h1m1 0h3m2 0h4m2 0h1M1 33.5h3m1 0h1m1 0h1m1 0h2m1 0h4m1 0h1m2 0h5m1 0h5m8 0h1m1 0h3M4 34.5h1m1 0h2m1 0h2m2 0h2m2 0h1m2 0h1m2 0h2m1 0h1m3 0h4m2 0h2m3 0h1m1 0h1M1 35.5h4m6 0h1m1 0h1m4 0h1m1 0h1m1 0h1m2 0h1m4 0h3m1 0h1m1 0h1m1 0h1m4 0h2M0 36.5h1m2 0h2m1 0h1m1 0h1m2 0h2m1 0h1m1 0h9m1 0h2m1 0h2m1 0h2m2 0h5m2 0h2M8 37.5h5m6 0h2m3 0h4m2 0h1m1 0h1m2 0h2m3 0h2m2 0h1M0 38.5h7m2 0h2m1 0h1m3 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h2M0 39.5h1m5 0h1m1 0h2m1 0h1m1 0h1m1 0h1m3 0h2m3 0h4m4 0h1m2 0h2m3 0h2m1 0h1M0 40.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h4m1 0h8m4 0h2m1 0h1m1 0h1m1 0h5m2 0h1M0 41.5h1m1 0h3m1 0h1m3 0h2m2 0h2m3 0h3m4 0h2m1 0h2m2 0h1m1 0h1m4 0h2m2 0h1M0 42.5h1m1 0h3m1 0h1m3 0h4m2 0h2m6 0h1m1 0h1m2 0h2m2 0h1m1 0h1m4 0h1m3 0h1M0 43.5h1m5 0h1m1 0h2m2 0h3m3 0h1m1 0h3m1 0h2m1 0h1m2 0h3m1 0h1m2 0h1M0 44.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h2m1 0h1m1 0h4m1 0h4m1 0h1<!--vb:45-->",
+        "startDate": "2027-01-06",
+        "status": "Live",
+        "tableLayoutImage": {
+          "alt": "Bonbonniere Tulum table map: Backstage, Diamond, Platinum, Gold, Silver and Green Room tables around the dance floor.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b4ef4623-0900-4bb9-6b51-a66068e84e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "tbeId": "TBE_S2C3XB",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-yamagucci-jan06-00",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 800,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-yamagucci-jan06-01",
+            "isTable": false,
+            "name": "Backstage Access",
+            "price": 3000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-yamagucci-jan06-02",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Silver + 15% service",
+            "price": 40000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-yamagucci-jan06-03",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Gold + 15% service",
+            "price": 50000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-yamagucci-jan06-04",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Platinum + 15% service",
+            "price": 60000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-yamagucci-jan06-05",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Diamond + 15% service",
+            "price": 80000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-yamagucci-jan06-06",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Backstage + 15% service",
+            "price": 100000,
+            "sortOrder": 6,
+            "status": "on_sale"
+          }
+        ],
+        "time": "22:00 - Late",
+        "url": null,
+        "venueName": "Bonbonniere Tulum",
+        "venueSlug": "bonbonniere",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j575d8hnwnxk534mmyzg2t1sy98m8kbt",
+      "lastUpdated": "2026-12-17T19:34:39.146Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Bontan and Yamagucci at Bonbonniere Tulum</h2><p>Bontan and Yamagucci headline Bonbonniere Tulum on Wednesday, January 6, 2027, with Adib and Xandro also playing. Doors open at 10 PM.</p><h3>The Night</h3><p>Four DJs share a night of electronic music inside the indoor club in Tulum's Hotel Zone.</p><h3>Tickets and Tables</h3><p>General admission starts at MXN $800 and lets you in at any time of the night. Backstage Access (MXN $3,000) gets you into the backstage area. Tables start at MXN $40,000 plus 15% service and include entry for up to 10 guests; the table price is credit toward food and drinks. Tables can't add guests, so bigger groups need a second table, and the exact spot isn't guaranteed.</p><p>The dress code is formal and elegant: no sandals, swimwear, sportswear, shorts, tank tops, caps or hats, and men need closed shoes. Bring a valid photo ID and the physical card you paid with; both are checked at the door. Book tickets or a table with the button on this page.</p>",
+          "description": "Bontan and Yamagucci headline a night of electronic music at Bonbonniere Tulum on Wednesday, January 6, with Adib and Xandro. Doors open at 10 PM.",
+          "hubBlurb": "<p><strong>Bontan and Yamagucci headline Bonbonniere Tulum on January 6.</strong> A Wednesday night of electronic music with Adib and Xandro.</p><p><strong>Date:</strong> Wednesday, January 6, 2027, from 10 PM<br><strong>Lineup:</strong> Bontan, Yamagucci, Adib, Xandro<br><strong>Tickets:</strong> From MXN $800 · Backstage Access MXN $3,000<br><strong>Tables:</strong> From MXN $40,000 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Bontan & Yamagucci",
+          "slug": "bontan-yamagucci-bonbonniere-tulum-2027",
+          "tableInformation": "<p>Table prices are before a 15% service charge. Each table includes entry for 10 guests, and the table price goes towards food and drink. Tables can't add guests: groups of more than 10 need a second table. A table's exact spot isn't guaranteed.</p>"
+        },
+        "es": {
+          "body": "<h2>Bontan y Yamagucci en Bonbonniere Tulum</h2><p>Bontan y Yamagucci encabezan Bonbonniere Tulum el miércoles 6 de enero de 2027, con Adib y Xandro también en el lineup. Las puertas abren a las 22:00.</p><h3>La noche</h3><p>Cuatro DJs comparten una noche de música electrónica dentro del club cerrado de la Zona Hotelera de Tulum.</p><h3>Entradas y mesas</h3><p>El acceso general empieza en 800 MXN y te deja entrar a cualquier hora de la noche. Backstage Access (3,000 MXN) te da acceso a la zona backstage. Las mesas empiezan en 40,000 MXN más 15% de servicio e incluyen acceso para hasta 10 personas; el precio de la mesa es crédito para comida y bebida. No se pueden agregar personas, así que los grupos más grandes necesitan una segunda mesa, y la ubicación exacta no está garantizada.</p><p>El código de vestimenta es formal y elegante: no se permiten sandalias, trajes de baño, ropa deportiva, shorts, camisetas sin mangas, gorras ni sombreros, y los hombres deben llevar zapato cerrado. Lleva una identificación oficial vigente y la tarjeta física con la que pagaste; ambas se revisan en la entrada. Reserva entradas o mesa con el botón de esta página.</p>",
+          "description": "Bontan y Yamagucci encabezan una noche de música electrónica en Bonbonniere Tulum el miércoles 6 de enero, con Adib y Xandro desde las 22:00.",
+          "hubBlurb": "<p><strong>Bontan y Yamagucci encabezan Bonbonniere Tulum el 6 de enero.</strong> Un miércoles de música electrónica con Adib y Xandro.</p><p><strong>Fecha:</strong> Miércoles 6 de enero de 2027, desde las 22:00<br><strong>Lineup:</strong> Bontan, Yamagucci, Adib, Xandro<br><strong>Entradas:</strong> Desde 800 MXN · Backstage Access 3,000 MXN<br><strong>Mesas:</strong> Desde 40,000 MXN más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Bontan & Yamagucci",
+          "slug": "bontan-yamagucci-bonbonniere-tulum-2027",
+          "tableInformation": "<p>Los precios de las mesas son antes del 15% de servicio. Cada mesa incluye la entrada de 10 personas, y el precio de la mesa se abona a consumo. Las mesas no admiten personas extra: los grupos de más de 10 necesitan una segunda mesa. La ubicación exacta de la mesa no está garantizada.</p>"
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bonbonniere/giorgio-stefano-xandro-dec26?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $500",
+        "endDate": "2026-12-26T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Bonbonniere Tulum artwork: the club logo over glowing orange petals.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/79120474-9c8d-4bf9-9b9b-d2a86c3eac00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Giorgio Stefano and Xandro, December 26, Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/60dd2b48-fcf2-4eb4-1c87-21191950a200/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Giorgio Stefano",
+          "Xandro"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h2m1 0h1m2 0h2m4 0h2m2 0h1m1 0h2m1 0h2m2 0h1m3 0h1m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m1 0h2m3 0h3m1 0h1m2 0h4m1 0h1m3 0h5m1 0h4m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h4m2 0h5m2 0h3m2 0h2m2 0h1m1 0h1m2 0h2m2 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h2m2 0h3m1 0h1m1 0h2m2 0h1m1 0h2m2 0h1m1 0h2m1 0h2m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h4m3 0h3m1 0h10m1 0h1m1 0h2m5 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m3 0h1m1 0h2m1 0h1m2 0h1m1 0h1m3 0h2m3 0h6m1 0h1m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m4 0h2m1 0h1m2 0h2m3 0h1m2 0h1m2 0h1m1 0h5m1 0h1M0 8.5h2m2 0h3m2 0h2m1 0h3m3 0h1m2 0h7m1 0h2m1 0h1m2 0h2m2 0h1m3 0h1m1 0h4M0 9.5h3m5 0h1m2 0h1m3 0h1m4 0h2m4 0h1m2 0h2m2 0h1m1 0h2m1 0h2m1 0h2M0 10.5h2m1 0h2m1 0h2m2 0h2m5 0h1m4 0h1m1 0h1m1 0h1m2 0h4m1 0h1m3 0h1m1 0h7M0 11.5h1m4 0h1m4 0h2m1 0h1m2 0h1m2 0h1m2 0h1m1 0h4m2 0h1m1 0h1m1 0h1m1 0h1m4 0h1m2 0h1m1 0h1m1 0h1M5 12.5h4m4 0h2m3 0h3m1 0h3m1 0h2m4 0h2m1 0h2m2 0h4m1 0h3m1 0h1M3 13.5h1m4 0h5m1 0h5m2 0h3m2 0h5m2 0h1m2 0h4m1 0h7M0 14.5h1m2 0h4m1 0h1m1 0h3m1 0h2m2 0h1m1 0h2m1 0h1m1 0h1m3 0h5m4 0h1m1 0h4M7 15.5h1m1 0h5m5 0h2m2 0h1m1 0h3m2 0h2m3 0h4m1 0h2m1 0h1m2 0h2M2 16.5h1m1 0h5m1 0h2m2 0h6m4 0h1m2 0h1m1 0h2m1 0h5m1 0h1m1 0h2m2 0h5M1 17.5h1m5 0h1m1 0h1m2 0h1m1 0h2m4 0h2m1 0h2m1 0h2m1 0h2m1 0h2m4 0h2m1 0h3m3 0h1M0 18.5h1m3 0h3m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h2m1 0h1m1 0h3m5 0h5M0 19.5h1m1 0h1m1 0h2m8 0h1m2 0h4m1 0h1m1 0h4m1 0h1m2 0h1m3 0h3m1 0h1m1 0h1m1 0h3m1 0h1M2 20.5h5m1 0h1m1 0h3m2 0h1m1 0h1m2 0h1m1 0h3m6 0h3m1 0h3m2 0h1m1 0h1m1 0h4M5 21.5h1m1 0h1m1 0h1m2 0h3m3 0h3m2 0h2m1 0h2m1 0h2m4 0h1m2 0h2m1 0h3m1 0h1m1 0h1M0 22.5h9m5 0h1m1 0h1m2 0h1m1 0h6m1 0h3m2 0h1m2 0h1m1 0h1m1 0h5m1 0h1M0 23.5h1m1 0h1m1 0h1m3 0h2m1 0h1m2 0h4m4 0h1m3 0h1m2 0h1m2 0h3m1 0h2m2 0h1m3 0h1m1 0h2M2 24.5h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h6m2 0h1m1 0h1m1 0h2m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h5M3 25.5h2m3 0h1m1 0h2m1 0h2m5 0h1m1 0h1m3 0h1m2 0h5m1 0h2m1 0h3m3 0h1m1 0h3M3 26.5h10m2 0h1m1 0h1m1 0h1m1 0h6m1 0h4m1 0h1m4 0h1m1 0h6M0 27.5h3m2 0h1m2 0h2m1 0h1m1 0h1m1 0h2m4 0h1m2 0h1m1 0h2m2 0h3m2 0h2m4 0h6M1 28.5h4m1 0h1m1 0h3m1 0h3m3 0h3m4 0h3m1 0h1m2 0h3m1 0h1m3 0h2m4 0h2M0 29.5h4m1 0h1m3 0h1m2 0h1m1 0h5m3 0h4m2 0h6m1 0h1m2 0h1m1 0h2m2 0h1m2 0h1M2 30.5h1m1 0h1m1 0h1m4 0h3m1 0h1m4 0h1m2 0h1m1 0h1m1 0h5m1 0h1m1 0h1m2 0h3m2 0h1m1 0h1M1 31.5h2m1 0h1m2 0h1m2 0h1m2 0h1m5 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h7m3 0h2m3 0h2M0 32.5h5m1 0h1m3 0h1m1 0h1m1 0h6m1 0h2m2 0h3m1 0h2m1 0h2m1 0h4m1 0h1m1 0h2m2 0h1M0 33.5h2m1 0h3m2 0h1m1 0h1m1 0h2m1 0h1m4 0h2m2 0h2m1 0h1m1 0h2m1 0h2m1 0h2m1 0h2m1 0h2m1 0h3M1 34.5h3m2 0h1m2 0h1m3 0h2m3 0h1m2 0h1m2 0h2m3 0h3m1 0h1m2 0h1m1 0h2m3 0h1M2 35.5h2m1 0h1m1 0h3m4 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h3m1 0h1m1 0h3m3 0h1m2 0h3M0 36.5h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m1 0h1m2 0h3m3 0h2m4 0h2m1 0h2m4 0h2m3 0h3M0 37.5h2m3 0h1m1 0h2m3 0h3m3 0h3m2 0h2m2 0h1m1 0h3m1 0h1m1 0h2m1 0h3m1 0h1m1 0h1M1 38.5h1m3 0h3m2 0h1m2 0h1m2 0h2m1 0h1m3 0h3m2 0h5m5 0h3m2 0h1M1 39.5h3m3 0h1m3 0h1m2 0h3m1 0h1m2 0h3m2 0h1m2 0h4m1 0h1m1 0h1m1 0h1m2 0h4m1 0h2M0 40.5h3m3 0h1m2 0h3m1 0h4m1 0h1m3 0h5m2 0h2m1 0h3m1 0h1m1 0h1m1 0h5m1 0h1m1 0h1M8 41.5h5m4 0h1m2 0h1m1 0h1m3 0h1m1 0h4m1 0h1m1 0h2m1 0h3m3 0h4M0 42.5h7m2 0h1m1 0h2m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m2 0h3m1 0h1m2 0h5m1 0h1m1 0h1M0 43.5h1m5 0h1m1 0h3m2 0h1m2 0h1m2 0h4m3 0h2m2 0h1m1 0h1m1 0h7m3 0h1m1 0h1M0 44.5h1m1 0h3m1 0h1m1 0h1m3 0h3m3 0h3m1 0h6m4 0h1m1 0h3m1 0h7m1 0h3M0 45.5h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h5m2 0h1m3 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h2m1 0h4m1 0h1M0 46.5h1m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1m1 0h1m2 0h1m4 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h4m1 0h1m2 0h3M0 47.5h1m5 0h1m1 0h1m3 0h1m4 0h4m4 0h1m1 0h1m4 0h1m1 0h4m2 0h1m2 0h1m1 0h3M0 48.5h7m1 0h1m1 0h1m2 0h4m1 0h2m5 0h1m1 0h1m1 0h1m1 0h3m1 0h2m1 0h2m5 0h4<!--vb:49-->",
+        "startDate": "2026-12-26",
+        "status": "Live",
+        "tableLayoutImage": {
+          "alt": "Bonbonniere Tulum table map: Backstage, Diamond, Platinum, Gold, Silver and Green Room tables around the dance floor.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b4ef4623-0900-4bb9-6b51-a66068e84e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "tbeId": "TBE_TD5WHY",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-giorgio-stefano-xandro-dec26-00",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 500,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-giorgio-stefano-xandro-dec26-01",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Silver + 15% service",
+            "price": 30000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-giorgio-stefano-xandro-dec26-02",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Gold + 15% service",
+            "price": 40000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-giorgio-stefano-xandro-dec26-03",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Platinum + 15% service",
+            "price": 50000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-giorgio-stefano-xandro-dec26-04",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Diamond + 15% service",
+            "price": 60000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-giorgio-stefano-xandro-dec26-05",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Backstage + 15% service",
+            "price": 80000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          }
+        ],
+        "time": "22:00 - Late",
+        "url": null,
+        "venueName": "Bonbonniere Tulum",
+        "venueSlug": "bonbonniere",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57ed6d3aswc1gmmdas1t3d73x8m91n3",
+      "lastUpdated": "2026-12-17T19:34:25.800Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Giorgio Stefano and Xandro at Bonbonniere Tulum</h2><p>Giorgio Stefano and Xandro play Bonbonniere Tulum on Saturday, December 26, 2026. Doors open at 10 PM.</p><h3>The Music</h3><p>Expect deep rhythms, hypnotic grooves and electronic sounds, played inside the indoor club in Tulum's Hotel Zone.</p><h3>Tickets and Tables</h3><p>General admission starts at MXN $500 and lets you in at any time of the night. Tables start at MXN $30,000 plus 15% service and include entry for up to 10 guests; the table price is credit toward food and drinks. Tables can't add guests, so bigger groups need a second table, and the exact spot isn't guaranteed.</p><p>The dress code is formal and elegant: no sandals, swimwear, sportswear, shorts, tank tops, caps or hats, and men need closed shoes. Bring a valid photo ID and the physical card you paid with; both are checked at the door. Book tickets or a table with the button on this page.</p>",
+          "description": "Giorgio Stefano and Xandro play Bonbonniere Tulum on Saturday, December 26: deep rhythms and hypnotic grooves at the Hotel Zone's indoor club from 10 PM.",
+          "hubBlurb": "<p><strong>Giorgio Stefano and Xandro play Bonbonniere Tulum on December 26.</strong> A Saturday club night of deep rhythms and hypnotic grooves.</p><p><strong>Date:</strong> Saturday, December 26, 2026, from 10 PM<br><strong>Lineup:</strong> Giorgio Stefano, Xandro<br><strong>Tickets:</strong> From MXN $500<br><strong>Tables:</strong> From MXN $30,000 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Giorgio Stefano & Xandro",
+          "slug": "giorgio-stefano-xandro-bonbonniere-tulum-2026",
+          "tableInformation": "<p>Table prices are before a 15% service charge. Each table includes entry for 10 guests, and the table price goes towards food and drink. Tables can't add guests: groups of more than 10 need a second table. A table's exact spot isn't guaranteed.</p>"
+        },
+        "es": {
+          "body": "<h2>Giorgio Stefano y Xandro en Bonbonniere Tulum</h2><p>Giorgio Stefano y Xandro tocan en Bonbonniere Tulum el sábado 26 de diciembre de 2026. Las puertas abren a las 22:00.</p><h3>La música</h3><p>Ritmos profundos, grooves hipnóticos y sonidos electrónicos, dentro del club cerrado de la Zona Hotelera de Tulum.</p><h3>Entradas y mesas</h3><p>El acceso general empieza en 500 MXN y te deja entrar a cualquier hora de la noche. Las mesas empiezan en 30,000 MXN más 15% de servicio e incluyen acceso para hasta 10 personas; el precio de la mesa es crédito para comida y bebida. No se pueden agregar personas, así que los grupos más grandes necesitan una segunda mesa, y la ubicación exacta no está garantizada.</p><p>El código de vestimenta es formal y elegante: no se permiten sandalias, trajes de baño, ropa deportiva, shorts, camisetas sin mangas, gorras ni sombreros, y los hombres deben llevar zapato cerrado. Lleva una identificación oficial vigente y la tarjeta física con la que pagaste; ambas se revisan en la entrada. Reserva entradas o mesa con el botón de esta página.</p>",
+          "description": "Giorgio Stefano y Xandro tocan en Bonbonniere Tulum el sábado 26 de diciembre: ritmos profundos y grooves hipnóticos en el club desde las 22:00.",
+          "hubBlurb": "<p><strong>Giorgio Stefano y Xandro tocan en Bonbonniere Tulum el 26 de diciembre.</strong> Un sábado de club con ritmos profundos y grooves hipnóticos.</p><p><strong>Fecha:</strong> Sábado 26 de diciembre de 2026, desde las 22:00<br><strong>Lineup:</strong> Giorgio Stefano, Xandro<br><strong>Entradas:</strong> Desde 500 MXN<br><strong>Mesas:</strong> Desde 30,000 MXN más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Giorgio Stefano & Xandro",
+          "slug": "giorgio-stefano-xandro-bonbonniere-tulum-2026",
+          "tableInformation": "<p>Los precios de las mesas son antes del 15% de servicio. Cada mesa incluye la entrada de 10 personas, y el precio de la mesa se abona a consumo. Las mesas no admiten personas extra: los grupos de más de 10 necesitan una segunda mesa. La ubicación exacta de la mesa no está garantizada.</p>"
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bonbonniere/rene-maubo-dec25?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $500",
+        "endDate": "2026-12-25T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Bonbonniere Tulum artwork: the club's egg emblem over glowing orange petals.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/0ca9f8c0-e0a5-4c99-db47-84f855ad4a00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Maubo and Renê, December 25, Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/600f7de0-1cb6-4e85-ad21-de9ae2839000/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Renê",
+          "Maubo"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h2m1 0h3m1 0h1m4 0h3m3 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h2m1 0h1m1 0h2m1 0h2m3 0h1m1 0h2m2 0h2m2 0h2m2 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h7m2 0h4m4 0h1m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h1m4 0h1m1 0h1m1 0h1m3 0h1m2 0h1m3 0h2m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h1m3 0h1m4 0h5m1 0h1m1 0h3m3 0h3m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h5m2 0h1m1 0h1m1 0h2m3 0h1m1 0h3m4 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m5 0h5m3 0h2m1 0h1m2 0h4m1 0h1M0 8.5h2m2 0h3m2 0h1m2 0h1m1 0h1m1 0h1m1 0h10m1 0h1m2 0h3m4 0h1m1 0h4M2 9.5h1m1 0h2m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m2 0h3m3 0h2m1 0h2m1 0h2m1 0h2m1 0h1m1 0h3M0 10.5h2m2 0h1m1 0h1m2 0h4m3 0h1m3 0h2m3 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m2 0h3M0 11.5h1m1 0h1m5 0h3m1 0h1m1 0h2m3 0h1m2 0h2m1 0h3m3 0h1m3 0h1m1 0h3m1 0h1M1 12.5h1m4 0h2m1 0h2m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h2m1 0h4m3 0h1m1 0h1m2 0h1M1 13.5h5m4 0h3m2 0h1m3 0h1m1 0h2m3 0h2m1 0h2m1 0h2m1 0h2m1 0h3m1 0h2M0 14.5h1m4 0h3m3 0h1m1 0h1m1 0h2m1 0h1m1 0h1m4 0h2m1 0h6m3 0h5m1 0h1M2 15.5h1m1 0h2m3 0h1m3 0h1m2 0h1m2 0h1m2 0h1m1 0h1m2 0h1m4 0h1m1 0h2m1 0h1m1 0h1m3 0h1M0 16.5h1m1 0h1m2 0h2m2 0h1m2 0h3m1 0h4m2 0h2m3 0h1m2 0h1m1 0h2m3 0h3m1 0h1m2 0h1M1 17.5h3m4 0h2m3 0h3m1 0h1m1 0h2m1 0h2m1 0h2m1 0h3m2 0h1m1 0h2m1 0h2m1 0h2M4 18.5h1m1 0h2m1 0h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h3m5 0h4m1 0h1M2 19.5h3m4 0h3m1 0h1m1 0h2m2 0h1m2 0h1m4 0h1m4 0h6m3 0h1M0 20.5h1m1 0h8m3 0h2m1 0h3m1 0h8m2 0h1m1 0h9m3 0h1M1 21.5h1m2 0h1m3 0h1m1 0h1m4 0h1m3 0h2m3 0h1m1 0h1m1 0h6m1 0h2m3 0h1m1 0h3M4 22.5h1m1 0h1m1 0h3m1 0h3m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h4m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2M0 23.5h1m3 0h1m3 0h2m4 0h1m2 0h1m2 0h1m3 0h3m5 0h1m1 0h3m3 0h2m2 0h1M0 24.5h1m1 0h1m1 0h5m1 0h3m3 0h3m1 0h5m2 0h1m1 0h4m2 0h7m1 0h1M0 25.5h3m1 0h2m2 0h1m3 0h4m1 0h1m4 0h3m1 0h2m1 0h2m1 0h2m4 0h2m1 0h2M0 26.5h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h2m3 0h1m1 0h5m1 0h1m1 0h5m4 0h1m3 0h3M0 27.5h1m1 0h1m2 0h1m3 0h3m1 0h2m4 0h2m8 0h4m3 0h3M6 28.5h3m1 0h3m1 0h1m1 0h3m1 0h2m4 0h2m1 0h2m1 0h3m1 0h3m1 0h2m1 0h1M0 29.5h2m2 0h1m2 0h1m1 0h1m1 0h2m9 0h1m1 0h1m1 0h2m1 0h2m1 0h2m4 0h2m4 0h1M0 30.5h2m1 0h5m1 0h1m2 0h1m9 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m2 0h4M0 31.5h1m1 0h1m1 0h2m2 0h1m1 0h2m1 0h1m8 0h1m4 0h1m2 0h1m1 0h3m3 0h1m2 0h1m1 0h1M0 32.5h2m1 0h2m1 0h2m1 0h1m2 0h4m1 0h5m3 0h1m1 0h1m2 0h1m1 0h3m2 0h3m3 0h1M0 33.5h1m1 0h1m5 0h4m2 0h2m4 0h5m1 0h5m6 0h1m1 0h1m1 0h3M4 34.5h1m1 0h1m2 0h4m3 0h2m2 0h5m1 0h1m3 0h4m1 0h3m2 0h1m2 0h1M1 35.5h4m2 0h1m2 0h1m1 0h1m1 0h1m5 0h1m1 0h1m2 0h1m1 0h1m3 0h2m1 0h1m1 0h1m1 0h1M0 36.5h1m2 0h2m1 0h2m4 0h3m1 0h9m2 0h1m1 0h2m1 0h1m3 0h6m2 0h1M8 37.5h1m2 0h2m2 0h1m1 0h1m2 0h1m3 0h1m1 0h2m1 0h3m1 0h1m1 0h2m3 0h2M0 38.5h7m2 0h1m2 0h4m2 0h3m1 0h1m1 0h1m1 0h1m2 0h3m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1M0 39.5h1m5 0h1m1 0h2m4 0h4m1 0h2m3 0h4m4 0h1m2 0h2m3 0h2M0 40.5h1m1 0h3m1 0h1m1 0h1m2 0h2m3 0h9m4 0h2m1 0h1m1 0h1m1 0h5m3 0h1M0 41.5h1m1 0h3m1 0h1m3 0h1m1 0h4m1 0h1m2 0h2m4 0h2m1 0h2m2 0h1m6 0h3m1 0h1M0 42.5h1m1 0h3m1 0h1m6 0h2m1 0h1m2 0h3m2 0h1m1 0h1m2 0h2m2 0h1m6 0h2m2 0h1M0 43.5h1m5 0h1m1 0h1m2 0h1m1 0h1m2 0h1m3 0h6m4 0h1m1 0h1m1 0h1m1 0h2M0 44.5h7m1 0h4m2 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m2 0h5m2 0h2m1 0h2m3 0h1<!--vb:45-->",
+        "startDate": "2026-12-25",
+        "status": "Live",
+        "tableLayoutImage": {
+          "alt": "Bonbonniere Tulum table map: Backstage, Diamond, Platinum, Gold, Silver and Green Room tables around the dance floor.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b4ef4623-0900-4bb9-6b51-a66068e84e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "tbeId": "TBE_N6Y8SJ",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-rene-maubo-dec25-00",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 500,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-rene-maubo-dec25-01",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Silver + 15% service",
+            "price": 30000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-rene-maubo-dec25-02",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Gold + 15% service",
+            "price": 40000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-rene-maubo-dec25-03",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Platinum + 15% service",
+            "price": 50000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-rene-maubo-dec25-04",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Diamond + 15% service",
+            "price": 60000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-rene-maubo-dec25-05",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Backstage + 15% service",
+            "price": 80000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          }
+        ],
+        "time": "22:00 - Late",
+        "url": null,
+        "venueName": "Bonbonniere Tulum",
+        "venueSlug": "bonbonniere",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57em2bfhrsvsdd71zxry5m7bn8m8gke",
+      "lastUpdated": "2026-12-17T19:34:12.304Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Renê and Maubo at Bonbonniere Tulum</h2><p>Renê and Maubo take over Bonbonniere Tulum on Christmas Day, Friday, December 25, 2026. Doors open at 10 PM.</p><h3>The Music</h3><p>Expect deep rhythms, hypnotic grooves and electronic sounds, played inside the indoor club in Tulum's Hotel Zone.</p><h3>Tickets and Tables</h3><p>General admission starts at MXN $500 and lets you in at any time of the night. Tables start at MXN $30,000 plus 15% service and include entry for up to 10 guests; the table price is credit toward food and drinks. Tables can't add guests, so bigger groups need a second table, and the exact spot isn't guaranteed.</p><p>The dress code is formal and elegant: no sandals, swimwear, sportswear, shorts, tank tops, caps or hats, and men need closed shoes. Bring a valid photo ID and the physical card you paid with; both are checked at the door. Book tickets or a table with the button on this page.</p>",
+          "description": "Renê and Maubo play Bonbonniere Tulum on Christmas Day, Friday, December 25: deep rhythms and hypnotic grooves at the Hotel Zone's indoor club from 10 PM.",
+          "hubBlurb": "<p><strong>Renê and Maubo play Bonbonniere Tulum on Christmas Day.</strong> Deep rhythms and hypnotic grooves at the Hotel Zone's indoor club.</p><p><strong>Date:</strong> Friday, December 25, 2026, from 10 PM<br><strong>Lineup:</strong> Renê, Maubo<br><strong>Tickets:</strong> From MXN $500<br><strong>Tables:</strong> From MXN $30,000 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Renê & Maubo",
+          "slug": "rene-maubo-bonbonniere-tulum-2026",
+          "tableInformation": "<p>Table prices are before a 15% service charge. Each table includes entry for 10 guests, and the table price goes towards food and drink. Tables can't add guests: groups of more than 10 need a second table. A table's exact spot isn't guaranteed.</p>"
+        },
+        "es": {
+          "body": "<h2>Renê y Maubo en Bonbonniere Tulum</h2><p>Renê y Maubo toman Bonbonniere Tulum en Navidad, el viernes 25 de diciembre de 2026. Las puertas abren a las 22:00.</p><h3>La música</h3><p>Ritmos profundos, grooves hipnóticos y sonidos electrónicos, dentro del club cerrado de la Zona Hotelera de Tulum.</p><h3>Entradas y mesas</h3><p>El acceso general empieza en 500 MXN y te deja entrar a cualquier hora de la noche. Las mesas empiezan en 30,000 MXN más 15% de servicio e incluyen acceso para hasta 10 personas; el precio de la mesa es crédito para comida y bebida. No se pueden agregar personas, así que los grupos más grandes necesitan una segunda mesa, y la ubicación exacta no está garantizada.</p><p>El código de vestimenta es formal y elegante: no se permiten sandalias, trajes de baño, ropa deportiva, shorts, camisetas sin mangas, gorras ni sombreros, y los hombres deben llevar zapato cerrado. Lleva una identificación oficial vigente y la tarjeta física con la que pagaste; ambas se revisan en la entrada. Reserva entradas o mesa con el botón de esta página.</p>",
+          "description": "Renê y Maubo tocan en Bonbonniere Tulum en Navidad, el viernes 25 de diciembre: ritmos profundos y grooves hipnóticos en el club desde las 22:00.",
+          "hubBlurb": "<p><strong>Renê y Maubo tocan en Bonbonniere Tulum en Navidad.</strong> Ritmos profundos y grooves hipnóticos en el club cerrado de la Zona Hotelera.</p><p><strong>Fecha:</strong> Viernes 25 de diciembre de 2026, desde las 22:00<br><strong>Lineup:</strong> Renê, Maubo<br><strong>Entradas:</strong> Desde 500 MXN<br><strong>Mesas:</strong> Desde 30,000 MXN más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Renê & Maubo",
+          "slug": "rene-maubo-bonbonniere-tulum-2026",
+          "tableInformation": "<p>Los precios de las mesas son antes del 15% de servicio. Cada mesa incluye la entrada de 10 personas, y el precio de la mesa se abona a consumo. Las mesas no admiten personas extra: los grupos de más de 10 necesitan una segunda mesa. La ubicación exacta de la mesa no está garantizada.</p>"
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bonbonniere/ruben-alegre-xandro-dec24?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $500",
+        "endDate": "2026-12-24T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Bonbonniere Tulum artwork: the club logo over a glowing red leaf.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/407201b2-fbc9-467d-2450-c1784748ef00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Ruben Alegre and Xandro, December 24, Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/611db808-1fe5-4942-bade-841457e6d900/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Ruben Alegre",
+          "Xandro"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h2m1 0h1m7 0h1m3 0h1m1 0h1m1 0h4m5 0h1m3 0h1m1 0h7M0 1.5h1m5 0h1m2 0h3m2 0h1m1 0h2m2 0h3m6 0h2m1 0h1m1 0h2m2 0h3m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h2m1 0h2m4 0h1m3 0h1m1 0h1m3 0h1m1 0h5m2 0h2m1 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m2 0h2m1 0h2m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h4m1 0h4m2 0h1m1 0h6m1 0h1m4 0h1m3 0h1m4 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m2 0h3m5 0h1m1 0h4m3 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m1 0h6m2 0h1m2 0h1m3 0h1m1 0h2m1 0h1m4 0h4M0 8.5h4m2 0h1m1 0h2m1 0h1m3 0h3m1 0h2m1 0h8m3 0h3m1 0h1m3 0h1m2 0h3m1 0h1M0 9.5h4m1 0h1m1 0h5m2 0h1m4 0h1m1 0h1m1 0h3m2 0h4m3 0h1m1 0h1m3 0h2m2 0h1M0 10.5h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m2 0h3m1 0h2m3 0h5m2 0h1m1 0h1m2 0h1m1 0h4M5 11.5h1m4 0h2m1 0h2m3 0h1m1 0h3m1 0h4m1 0h9m1 0h2m2 0h4m1 0h1M0 12.5h1m1 0h2m1 0h2m3 0h5m2 0h1m1 0h1m1 0h5m5 0h1m3 0h4m1 0h4m2 0h1m1 0h1M0 13.5h3m1 0h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m2 0h1m4 0h4m2 0h1m1 0h1m1 0h1m2 0h2m4 0h1m3 0h1M0 14.5h2m1 0h1m1 0h4m1 0h2m3 0h2m4 0h3m1 0h3m2 0h1m1 0h1m2 0h1m1 0h4m1 0h1m2 0h1m1 0h1M0 15.5h1m1 0h4m3 0h1m2 0h1m1 0h2m1 0h1m3 0h1m2 0h1m7 0h1m2 0h2m1 0h1m2 0h2m1 0h1m3 0h1M0 16.5h4m2 0h1m1 0h2m1 0h1m2 0h4m3 0h1m2 0h1m2 0h1m3 0h4m2 0h2m1 0h1m2 0h2m1 0h1M1 17.5h3m3 0h1m1 0h3m2 0h1m1 0h4m1 0h2m1 0h1m2 0h3m3 0h2m4 0h2m3 0h1m1 0h3M1 18.5h4m1 0h1m2 0h2m4 0h1m2 0h3m2 0h1m2 0h1m1 0h1m4 0h6m4 0h2m1 0h3M1 19.5h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h3m3 0h1m3 0h2m1 0h1m1 0h2m3 0h2m1 0h2m1 0h2m1 0h1M1 20.5h2m2 0h2m1 0h2m2 0h2m2 0h1m2 0h1m3 0h1m1 0h2m1 0h1m1 0h2m1 0h3m1 0h2m6 0h1m1 0h1M0 21.5h6m1 0h1m2 0h4m2 0h5m1 0h1m1 0h2m3 0h5m1 0h1m1 0h1m3 0h2m1 0h1m2 0h1M1 22.5h1m2 0h5m4 0h2m1 0h2m3 0h7m1 0h2m1 0h1m1 0h1m1 0h1m2 0h7M1 23.5h1m2 0h1m3 0h1m1 0h4m1 0h1m2 0h1m1 0h1m1 0h1m3 0h1m2 0h1m1 0h6m2 0h2m3 0h1m1 0h1M0 24.5h1m1 0h3m1 0h1m1 0h1m9 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m3 0h3m1 0h2m1 0h1m1 0h1m1 0h3M1 25.5h1m2 0h1m3 0h1m2 0h1m3 0h1m2 0h5m3 0h2m3 0h1m3 0h6m3 0h1m1 0h1m1 0h1M0 26.5h2m2 0h7m3 0h2m1 0h4m1 0h7m1 0h2m3 0h4m1 0h5m2 0h1M0 27.5h1m1 0h2m1 0h1m3 0h1m1 0h2m1 0h2m7 0h1m2 0h4m1 0h2m1 0h1m5 0h1m2 0h3m1 0h1M0 28.5h1m1 0h6m1 0h5m1 0h1m2 0h3m1 0h1m2 0h3m2 0h6m1 0h1m2 0h1m5 0h1m1 0h1M0 29.5h3m2 0h1m1 0h2m1 0h4m2 0h1m2 0h1m9 0h1m1 0h1m1 0h4m2 0h1m2 0h1m2 0h1m1 0h2M2 30.5h3m1 0h2m1 0h3m1 0h1m3 0h3m2 0h4m1 0h1m3 0h1m1 0h2m1 0h1m1 0h1m2 0h4m2 0h2M0 31.5h1m1 0h1m1 0h2m1 0h4m1 0h1m4 0h1m2 0h1m1 0h2m3 0h2m1 0h1m2 0h1m1 0h3m1 0h2m1 0h1m1 0h2m1 0h1M0 32.5h2m1 0h2m1 0h1m5 0h1m3 0h1m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1m4 0h1m7 0h3m2 0h1M1 33.5h1m5 0h1m2 0h1m1 0h3m2 0h1m1 0h1m1 0h4m2 0h1m2 0h3m2 0h2m4 0h3m2 0h1M0 34.5h1m1 0h3m1 0h3m3 0h1m1 0h4m2 0h1m4 0h4m1 0h2m1 0h2m2 0h1m2 0h1m2 0h4M0 35.5h2m1 0h1m1 0h1m1 0h1m2 0h2m3 0h3m3 0h1m3 0h3m1 0h2m1 0h5m1 0h1m2 0h3m2 0h3M0 36.5h3m1 0h3m1 0h1m3 0h1m2 0h1m2 0h1m2 0h1m2 0h3m4 0h1m3 0h8m1 0h3m1 0h1M2 37.5h2m3 0h2m3 0h5m2 0h1m4 0h1m2 0h1m5 0h1m3 0h2m1 0h1m2 0h2m2 0h2M1 38.5h1m3 0h3m1 0h2m1 0h1m4 0h5m2 0h2m1 0h2m1 0h1m1 0h2m1 0h1m1 0h5m2 0h4M1 39.5h3m3 0h1m1 0h1m1 0h1m1 0h1m2 0h2m1 0h2m2 0h1m2 0h4m1 0h1m5 0h2m1 0h2m1 0h2m2 0h2M0 40.5h3m3 0h5m2 0h4m4 0h7m3 0h3m3 0h2m1 0h7m1 0h1M8 41.5h1m1 0h2m2 0h5m2 0h2m3 0h4m3 0h2m1 0h1m2 0h2m3 0h2m1 0h2M0 42.5h7m3 0h5m2 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h2m1 0h3m1 0h3m1 0h1m1 0h1m1 0h3M0 43.5h1m5 0h1m5 0h1m2 0h5m1 0h2m3 0h1m1 0h1m1 0h1m2 0h1m1 0h3m2 0h1m3 0h2m2 0h1M0 44.5h1m1 0h3m1 0h1m2 0h3m2 0h5m2 0h8m1 0h1m4 0h1m3 0h6m2 0h2M0 45.5h1m1 0h3m1 0h1m1 0h3m1 0h1m2 0h1m2 0h1m2 0h1m3 0h1m3 0h3m3 0h1m3 0h4m1 0h2m1 0h2M0 46.5h1m1 0h3m1 0h1m1 0h2m3 0h3m1 0h1m1 0h2m4 0h2m1 0h5m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h3M0 47.5h1m5 0h1m1 0h1m4 0h1m2 0h1m1 0h2m1 0h3m1 0h1m1 0h1m1 0h1m1 0h6m3 0h2m3 0h2M0 48.5h7m1 0h2m3 0h1m2 0h1m1 0h1m1 0h1m2 0h1m6 0h2m1 0h1m1 0h3m5 0h2m2 0h2<!--vb:49-->",
+        "startDate": "2026-12-24",
+        "status": "Live",
+        "tableLayoutImage": {
+          "alt": "Bonbonniere Tulum table map: Backstage, Diamond, Platinum, Gold, Silver and Green Room tables around the dance floor.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b4ef4623-0900-4bb9-6b51-a66068e84e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "tbeId": "TBE_ZMWAFE",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-ruben-alegre-xandro-dec24-00",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 500,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ruben-alegre-xandro-dec24-01",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Silver + 15% service",
+            "price": 30000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ruben-alegre-xandro-dec24-02",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Gold + 15% service",
+            "price": 40000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ruben-alegre-xandro-dec24-03",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Platinum + 15% service",
+            "price": 50000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ruben-alegre-xandro-dec24-04",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Diamond + 15% service",
+            "price": 60000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ruben-alegre-xandro-dec24-05",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Backstage + 15% service",
+            "price": 80000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          }
+        ],
+        "time": "22:00 - Late",
+        "url": null,
+        "venueName": "Bonbonniere Tulum",
+        "venueSlug": "bonbonniere",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j578rpqttzd7bxwerg7rav145d8m84mt",
+      "lastUpdated": "2026-12-17T19:33:57.619Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Ruben Alegre and Xandro at Bonbonniere Tulum</h2><p>Ruben Alegre and Xandro play Bonbonniere Tulum on Christmas Eve, Thursday, December 24, 2026. Doors open at 10 PM.</p><h3>The Music</h3><p>Expect deep rhythms, hypnotic grooves and electronic sounds, played inside the indoor club in Tulum's Hotel Zone.</p><h3>Tickets and Tables</h3><p>General admission starts at MXN $500 and lets you in at any time of the night. Tables start at MXN $30,000 plus 15% service and include entry for up to 10 guests; the table price is credit toward food and drinks. Tables can't add guests, so bigger groups need a second table, and the exact spot isn't guaranteed.</p><p>The dress code is formal and elegant: no sandals, swimwear, sportswear, shorts, tank tops, caps or hats, and men need closed shoes. Bring a valid photo ID and the physical card you paid with; both are checked at the door. Book tickets or a table with the button on this page.</p>",
+          "description": "Ruben Alegre and Xandro play Bonbonniere Tulum on Christmas Eve, December 24: deep rhythms and hypnotic grooves at the Hotel Zone's indoor club from 10 PM.",
+          "hubBlurb": "<p><strong>Ruben Alegre and Xandro play Bonbonniere Tulum on Christmas Eve.</strong> A late club night in the Hotel Zone, with deep rhythms and hypnotic grooves.</p><p><strong>Date:</strong> Thursday, December 24, 2026, from 10 PM<br><strong>Lineup:</strong> Ruben Alegre, Xandro<br><strong>Tickets:</strong> From MXN $500<br><strong>Tables:</strong> From MXN $30,000 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Ruben Alegre & Xandro",
+          "slug": "ruben-alegre-xandro-bonbonniere-tulum-2026",
+          "tableInformation": "<p>Table prices are before a 15% service charge. Each table includes entry for 10 guests, and the table price goes towards food and drink. Tables can't add guests: groups of more than 10 need a second table. A table's exact spot isn't guaranteed.</p>"
+        },
+        "es": {
+          "body": "<h2>Ruben Alegre y Xandro en Bonbonniere Tulum</h2><p>Ruben Alegre y Xandro tocan en Bonbonniere Tulum en Nochebuena, el jueves 24 de diciembre de 2026. Las puertas abren a las 22:00.</p><h3>La música</h3><p>Ritmos profundos, grooves hipnóticos y sonidos electrónicos, dentro del club cerrado de la Zona Hotelera de Tulum.</p><h3>Entradas y mesas</h3><p>El acceso general empieza en 500 MXN y te deja entrar a cualquier hora de la noche. Las mesas empiezan en 30,000 MXN más 15% de servicio e incluyen acceso para hasta 10 personas; el precio de la mesa es crédito para comida y bebida. No se pueden agregar personas, así que los grupos más grandes necesitan una segunda mesa, y la ubicación exacta no está garantizada.</p><p>El código de vestimenta es formal y elegante: no se permiten sandalias, trajes de baño, ropa deportiva, shorts, camisetas sin mangas, gorras ni sombreros, y los hombres deben llevar zapato cerrado. Lleva una identificación oficial vigente y la tarjeta física con la que pagaste; ambas se revisan en la entrada. Reserva entradas o mesa con el botón de esta página.</p>",
+          "description": "Ruben Alegre y Xandro tocan en Bonbonniere Tulum en Nochebuena, 24 de diciembre: ritmos profundos y grooves hipnóticos en el club desde las 22:00.",
+          "hubBlurb": "<p><strong>Ruben Alegre y Xandro tocan en Bonbonniere Tulum en Nochebuena.</strong> Una noche de club en la Zona Hotelera, con ritmos profundos y grooves hipnóticos.</p><p><strong>Fecha:</strong> Jueves 24 de diciembre de 2026, desde las 22:00<br><strong>Lineup:</strong> Ruben Alegre, Xandro<br><strong>Entradas:</strong> Desde 500 MXN<br><strong>Mesas:</strong> Desde 30,000 MXN más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Ruben Alegre & Xandro",
+          "slug": "ruben-alegre-xandro-bonbonniere-tulum-2026",
+          "tableInformation": "<p>Los precios de las mesas son antes del 15% de servicio. Cada mesa incluye la entrada de 10 personas, y el precio de la mesa se abona a consumo. Las mesas no admiten personas extra: los grupos de más de 10 necesitan una segunda mesa. La ubicación exacta de la mesa no está garantizada.</p>"
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
@@ -6217,6 +7123,137 @@
     {
       "base": {
         "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bagatelle/bagatellesunday-malive-jan17?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $800",
+        "endDate": "2027-01-18T01:00",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Malive at Bagatelle Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/64bfe274-98a4-4b28-87b0-f7d83268ef00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Bagatelle Sundays with Malive and Story Behind, January 17, Bagatelle Tulum, doors open 7 PM.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/d979874a-c170-43ee-f787-268edaed1900/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Malive",
+          "Story Behind"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m2 0h3m1 0h1m5 0h1m5 0h1m2 0h4m3 0h1m4 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m3 0h3m2 0h1m1 0h1m1 0h3m2 0h1m1 0h2m1 0h2m1 0h2m2 0h3m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m2 0h3m2 0h3m2 0h3m2 0h1m2 0h2m1 0h1m1 0h1m1 0h1m4 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h7m2 0h1m1 0h1m3 0h1m1 0h1m3 0h3m1 0h1m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h1m3 0h1m2 0h1m2 0h6m1 0h3m1 0h1m2 0h3m4 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m1 0h3m1 0h1m4 0h1m1 0h2m3 0h1m7 0h5m3 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m3 0h2m5 0h2m3 0h1m3 0h1m1 0h2m1 0h3M0 8.5h5m1 0h3m1 0h2m1 0h1m2 0h3m1 0h1m1 0h5m3 0h2m1 0h1m1 0h3m1 0h3m1 0h1m1 0h1m1 0h1M0 9.5h2m3 0h1m2 0h1m1 0h2m3 0h1m9 0h1m3 0h3m4 0h2m3 0h5m1 0h1M1 10.5h3m2 0h2m2 0h3m2 0h1m2 0h2m1 0h1m1 0h1m1 0h2m1 0h1m4 0h4m1 0h1m4 0h3m1 0h2M0 11.5h1m1 0h2m1 0h1m1 0h1m4 0h2m3 0h3m7 0h4m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m2 0h2M0 12.5h3m2 0h2m2 0h1m1 0h2m2 0h1m2 0h1m2 0h4m1 0h1m2 0h1m1 0h1m3 0h4m1 0h4m2 0h3M0 13.5h5m4 0h1m3 0h1m2 0h5m1 0h4m3 0h4m3 0h1m4 0h2m2 0h1m1 0h1M0 14.5h1m1 0h3m1 0h2m2 0h1m1 0h2m1 0h2m1 0h1m1 0h5m1 0h2m3 0h6m1 0h1m4 0h1m1 0h4M0 15.5h1m1 0h1m5 0h1m2 0h3m2 0h5m1 0h4m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m3 0h2m1 0h1m3 0h1M0 16.5h5m1 0h2m5 0h1m3 0h2m1 0h2m2 0h1m4 0h3m3 0h2m2 0h2m1 0h2m1 0h4M3 17.5h1m1 0h1m1 0h1m2 0h2m2 0h1m4 0h1m1 0h1m1 0h3m3 0h4m4 0h1m3 0h5m1 0h1M1 18.5h2m1 0h3m1 0h2m3 0h2m1 0h2m2 0h1m3 0h1m1 0h1m6 0h3m2 0h1m1 0h1m5 0h3M3 19.5h1m3 0h1m6 0h2m3 0h1m3 0h1m2 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h2m2 0h2m1 0h1M0 20.5h1m4 0h2m4 0h4m2 0h1m1 0h1m2 0h4m3 0h2m4 0h2m1 0h3m1 0h2m2 0h2M4 21.5h1m5 0h1m4 0h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h7m1 0h1m1 0h1m3 0h2m1 0h2m1 0h1M1 22.5h2m1 0h5m1 0h1m2 0h1m3 0h1m1 0h1m1 0h7m1 0h1m3 0h3m2 0h1m1 0h5m1 0h3M2 23.5h1m1 0h1m3 0h2m4 0h2m6 0h1m3 0h1m1 0h1m3 0h1m5 0h1m1 0h1m3 0h1m3 0h1M2 24.5h3m1 0h1m1 0h5m2 0h1m2 0h5m1 0h1m1 0h1m2 0h3m2 0h4m1 0h2m1 0h1m1 0h5M0 25.5h5m3 0h1m1 0h2m1 0h2m2 0h1m1 0h1m1 0h2m3 0h2m1 0h4m2 0h3m2 0h1m3 0h3M0 26.5h1m1 0h8m2 0h1m3 0h1m1 0h2m1 0h6m1 0h1m2 0h8m1 0h9M0 27.5h2m2 0h2m4 0h2m1 0h1m3 0h2m1 0h1m1 0h1m1 0h1m1 0h7m1 0h1m4 0h2m2 0h3m1 0h1M1 28.5h2m1 0h5m2 0h2m2 0h1m2 0h1m2 0h1m2 0h2m4 0h2m2 0h1m1 0h7m1 0h3m1 0h1M5 29.5h1m2 0h1m1 0h2m1 0h1m2 0h8m1 0h1m2 0h3m4 0h1m1 0h1m1 0h5m3 0h1M3 30.5h1m1 0h2m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m4 0h1m2 0h1m2 0h1m1 0h2m1 0h1m1 0h1m3 0h3m2 0h2M1 31.5h2m1 0h1m4 0h1m1 0h2m3 0h5m2 0h1m2 0h6m5 0h1m2 0h1m2 0h3m2 0h1M0 32.5h1m5 0h1m2 0h4m3 0h1m1 0h1m1 0h1m1 0h2m5 0h1m1 0h1m3 0h3m1 0h2m1 0h1m1 0h1m1 0h1M0 33.5h1m2 0h3m1 0h1m3 0h1m2 0h1m2 0h1m1 0h1m3 0h2m1 0h1m2 0h3m1 0h1m3 0h1m3 0h3m2 0h2M1 34.5h3m1 0h4m3 0h3m2 0h1m3 0h5m5 0h6m1 0h2m1 0h3m2 0h3M0 35.5h1m4 0h1m5 0h1m2 0h1m1 0h1m2 0h2m2 0h2m1 0h7m2 0h1m1 0h2m1 0h2m3 0h1m1 0h1M1 36.5h6m1 0h2m1 0h4m2 0h1m1 0h1m1 0h2m1 0h4m1 0h3m3 0h5m1 0h3m1 0h3M2 37.5h2m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m2 0h1m2 0h2m1 0h1m4 0h2m1 0h1m2 0h3m1 0h2m2 0h1m2 0h1M1 38.5h1m3 0h3m3 0h3m3 0h3m2 0h4m5 0h2m1 0h3m1 0h2m1 0h2m1 0h1m2 0h2M1 39.5h3m4 0h1m1 0h1m1 0h1m1 0h2m1 0h1m3 0h1m1 0h2m1 0h1m1 0h2m2 0h1m2 0h1m1 0h2m1 0h2M0 40.5h3m3 0h1m2 0h1m3 0h1m2 0h1m1 0h1m1 0h7m4 0h1m1 0h5m1 0h6m1 0h2M8 41.5h8m1 0h1m1 0h1m1 0h2m3 0h2m2 0h1m4 0h2m3 0h1m3 0h1m1 0h3M0 42.5h7m1 0h1m1 0h1m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h7m1 0h1m1 0h1m1 0h3M0 43.5h1m5 0h1m2 0h5m1 0h1m1 0h2m2 0h2m3 0h4m2 0h1m4 0h4m3 0h1m2 0h2M0 44.5h1m1 0h3m1 0h1m1 0h2m2 0h1m2 0h1m2 0h1m2 0h6m3 0h2m1 0h5m2 0h8M0 45.5h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h5m4 0h3m1 0h3m3 0h1m4 0h3m1 0h2m1 0h2M0 46.5h1m1 0h3m1 0h1m1 0h1m4 0h1m1 0h3m2 0h1m1 0h3m3 0h1m2 0h1m1 0h3m2 0h1m3 0h2M0 47.5h1m5 0h1m1 0h4m1 0h1m2 0h2m1 0h2m3 0h2m2 0h2m1 0h2m4 0h2m2 0h3m4 0h1M0 48.5h7m1 0h2m1 0h1m1 0h1m2 0h3m1 0h1m2 0h1m2 0h1m2 0h3m3 0h3m5 0h2m1 0h3<!--vb:49-->",
+        "startDate": "2027-01-17",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_ZH4U3F",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-bgt-8jm8gz-ga-early",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 800,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bgt-8jm8gz-ga-t1",
+            "isTable": false,
+            "name": "General · Tier 1",
+            "price": 1100,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bgt-8jm8gz-vip-t1",
+            "isTable": false,
+            "name": "VIP · Tier 1",
+            "price": 1400,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bgt-8jm8gz-backstage-t1",
+            "isTable": false,
+            "name": "Backstage · Tier 1",
+            "price": 2000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bgt-8jm8gz-table-0",
+            "isTable": true,
+            "maxGuests": 8,
+            "name": "Sala Deck (VIP) + 15% service",
+            "price": 20000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bgt-8jm8gz-table-1",
+            "isTable": true,
+            "maxGuests": 8,
+            "name": "Salas Frontstage + 15% service",
+            "price": 30000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-bgt-8jm8gz-table-2",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Medias Lunas + 15% service",
+            "price": 50000,
+            "sortOrder": 6,
+            "status": "on_sale"
+          }
+        ],
+        "time": "19:00 - Late",
+        "url": null,
+        "venueName": "Bagatelle Tulum",
+        "venueSlug": "bagatelle-tulum",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j573y47yv8dan2ybwn23w48c0d8jm8gz",
+      "lastUpdated": "2026-12-17T19:33:39.282Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Malive at Bagatelle Tulum</h2><p>Malive headlines Bagatelle Sundays at Bagatelle Tulum on Sunday, January 17, 2027, with Story Behind also playing. Doors open at 7 PM.</p><h3>Bagatelle Sundays</h3><p>Bagatelle Sundays is the beach club's Sunday night of electronic music, on the beach road in Tulum's Hotel Zone.</p><h3>Tickets and Tables</h3><p>General admission starts at MXN $800 for the Early Bird. VIP and Backstage tickets add their own entrance, bar and restrooms. Tables start at MXN $20,000 plus 15% service for 8 guests on the Sala Deck (VIP); entry is included and the price goes toward food and drinks. Salas Frontstage and Medias Lunas tables cost more.</p><p>Bagatelle asks for a photo ID and the card you paid with at the door. Book tickets or a table with the button on this page.</p>",
+          "description": "Malive headlines Bagatelle Sundays at Bagatelle Tulum on Sunday, January 17, with Story Behind. Electronic music at the beach club, doors open at 7 PM.",
+          "hubBlurb": "<p><strong>Malive plays Bagatelle Sundays on January 17.</strong> A Sunday night of electronic music at the beach club, with Story Behind.</p><p><strong>Date:</strong> Sunday, January 17, 2027, from 7 PM<br><strong>Lineup:</strong> Malive, Story Behind<br><strong>Tickets:</strong> From MXN $800<br><strong>Tables:</strong> From MXN $20,000 plus 15% service<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Bagatelle Sundays: Malive",
+          "slug": "bagatelle-sundays-tulum-2027-01",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Malive en Bagatelle Tulum</h2><p>Malive encabeza Bagatelle Sundays en Bagatelle Tulum el domingo 17 de enero de 2027, con Story Behind también en el lineup. Las puertas abren a las 19:00.</p><h3>Bagatelle Sundays</h3><p>Bagatelle Sundays es la noche de domingo del beach club con música electrónica, en la carretera costera de la Zona Hotelera de Tulum.</p><h3>Entradas y mesas</h3><p>La entrada general empieza en 800 MXN con la Early Bird. Las entradas VIP y Backstage tienen acceso, barra y baños propios. Las mesas empiezan en 20,000 MXN más 15% de servicio para 8 personas en el Sala Deck (VIP); la entrada va incluida y el precio se consume en comida y bebida. Las mesas de Salas Frontstage y Medias Lunas cuestan más.</p><p>En la puerta Bagatelle pide identificación oficial y la tarjeta con la que pagaste. Reserva entradas o mesa con el botón de esta página.</p>",
+          "description": "Malive encabeza Bagatelle Sundays en Bagatelle Tulum el domingo 17 de enero, con Story Behind. Música electrónica en el beach club desde las 19:00.",
+          "hubBlurb": "<p><strong>Malive toca en Bagatelle Sundays el 17 de enero.</strong> Un domingo de música electrónica en el beach club, con Story Behind.</p><p><strong>Fecha:</strong> Domingo 17 de enero de 2027, desde las 19:00<br><strong>Lineup:</strong> Malive, Story Behind<br><strong>Entradas:</strong> Desde 800 MXN<br><strong>Mesas:</strong> Desde 20,000 MXN más 15% de servicio<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Bagatelle Sundays: Malive",
+          "slug": "bagatelle-sundays-tulum-2027-01",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
         "buyLink": "https://mandalatickets.com/es/tulum/events/bagatelle/summerians-jan16?r=wCT9ZEf4",
         "categoryIds": [],
         "cta": "Tickets",
@@ -8375,6 +9412,136 @@
           "name": "NYE at Bonbonniere",
           "slug": "nye-2027-bonbonniere-tulum",
           "tableInformation": "<p>Los precios de las mesas no incluyen el 15 % de cargo por servicio. Cada mesa incluye la entrada para 10 comensales, y el precio de la mesa se destina a la comida y la bebida. No se pueden añadir comensales adicionales a una mesa: los grupos de más de 10 personas deben reservar una segunda mesa. No se garantiza la ubicación exacta de la mesa.</p>"
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://mandalatickets.com/es/tulum/events/bonbonniere/ancestral-soul-dec27?r=wCT9ZEf4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $500",
+        "endDate": "2026-12-27T23:59",
+        "eventType": "NightClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Ancestral Soul presents Baron and Dorian Craft at Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/403dd250-1eef-4634-02b0-81c3ba617a00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": {
+          "alt": "Ancestral Soul presents Baron b2b Dorian Craft, Rami b2b Leonardo, Miul, Sunday Dec 27 2026, Bonbonniere Tulum.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/6992597b-0e47-4e1f-e147-ebfe4c091f00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Baron",
+          "Dorian Craft",
+          "Rami",
+          "Leonardo",
+          "Miul"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h3m3 0h2m1 0h1m2 0h2m4 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h2m1 0h2m2 0h2m2 0h3m1 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h1m3 0h1m5 0h8m1 0h1m3 0h3m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h1m3 0h1m2 0h1m4 0h2m2 0h2m2 0h1m2 0h1m3 0h2m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h1m4 0h5m1 0h2m1 0h3m1 0h4m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m2 0h2m2 0h1m2 0h3m3 0h1m2 0h3m2 0h1m5 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m1 0h1m1 0h2m1 0h2m2 0h1m3 0h2m1 0h1m2 0h4m1 0h1M0 8.5h2m2 0h3m2 0h4m1 0h1m1 0h3m1 0h8m1 0h1m2 0h3m4 0h1m1 0h4M0 9.5h3m2 0h1m1 0h1m1 0h1m3 0h1m1 0h1m5 0h2m3 0h2m1 0h2m1 0h2m1 0h2m1 0h1m1 0h3M0 10.5h1m1 0h3m1 0h2m4 0h3m1 0h1m3 0h2m3 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1M1 11.5h3m4 0h1m1 0h2m1 0h1m2 0h1m2 0h1m2 0h1m1 0h2m6 0h1m1 0h2m1 0h1m3 0h1M1 12.5h1m1 0h1m1 0h2m1 0h1m1 0h1m3 0h5m1 0h1m1 0h4m4 0h4m3 0h3m1 0h1m2 0h1M1 13.5h1m1 0h1m1 0h1m1 0h1m1 0h5m1 0h1m1 0h1m1 0h3m4 0h2m1 0h2m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1M0 14.5h2m3 0h2m2 0h1m1 0h2m4 0h1m2 0h2m4 0h1m2 0h3m3 0h2m1 0h1m1 0h2m1 0h1M1 15.5h1m2 0h2m5 0h1m2 0h1m4 0h1m2 0h1m1 0h1m2 0h1m4 0h1m1 0h2m1 0h1m1 0h1m3 0h2M0 16.5h1m1 0h2m2 0h1m1 0h3m1 0h1m1 0h5m1 0h4m3 0h1m2 0h1m1 0h2m3 0h3m1 0h1m1 0h2M2 17.5h1m5 0h1m1 0h1m1 0h2m1 0h1m3 0h2m1 0h1m2 0h2m1 0h3m2 0h1m1 0h2m1 0h2M0 18.5h3m2 0h3m1 0h1m2 0h2m1 0h3m2 0h1m1 0h1m3 0h1m1 0h1m1 0h3m5 0h3m2 0h1M0 19.5h1m4 0h1m3 0h1m8 0h2m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h4M1 20.5h1m2 0h7m1 0h1m1 0h1m1 0h3m1 0h5m1 0h2m1 0h2m1 0h2m1 0h8m1 0h1M1 21.5h1m2 0h1m3 0h3m2 0h1m1 0h1m1 0h1m2 0h1m3 0h1m1 0h2m1 0h5m1 0h2m3 0h1m1 0h3M0 22.5h2m2 0h1m1 0h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h2M0 23.5h1m1 0h3m3 0h1m1 0h1m1 0h2m1 0h2m3 0h1m3 0h3m5 0h1m1 0h3m3 0h2m1 0h2M1 24.5h1m2 0h5m1 0h3m1 0h1m1 0h9m2 0h1m1 0h4m2 0h7m2 0h1M0 25.5h2m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m6 0h1m1 0h1m1 0h2m1 0h2m1 0h2m4 0h2M2 26.5h1m1 0h1m1 0h2m1 0h2m2 0h1m2 0h1m3 0h1m1 0h3m1 0h1m1 0h5m2 0h1m1 0h1m1 0h1m1 0h3M0 27.5h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m2 0h2m1 0h2m1 0h1m2 0h2m3 0h1m1 0h3m1 0h2m2 0h1M0 28.5h1m2 0h2m1 0h1m2 0h1m1 0h1m2 0h5m1 0h2m3 0h1m1 0h1m1 0h1m2 0h2m2 0h3m1 0h1m1 0h2M2 29.5h3m2 0h1m1 0h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m1 0h2m1 0h2m2 0h1m4 0h2M0 30.5h1m4 0h3m4 0h1m3 0h1m3 0h1m1 0h6m1 0h4m2 0h3m2 0h4M1 31.5h5m3 0h2m1 0h1m1 0h1m3 0h3m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1M0 32.5h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h5m1 0h2m2 0h2m1 0h1m2 0h1m1 0h3m5 0h1M1 33.5h2m8 0h1m1 0h1m1 0h1m4 0h3m1 0h1m1 0h5m4 0h1m5 0h3M4 34.5h1m1 0h1m1 0h1m2 0h2m2 0h3m2 0h1m1 0h3m1 0h1m3 0h4m2 0h2m1 0h2m2 0h1M1 35.5h4m3 0h2m2 0h3m1 0h3m1 0h3m2 0h1m1 0h1m2 0h1m1 0h3m1 0h3m1 0h1M0 36.5h1m2 0h2m1 0h3m1 0h2m1 0h2m1 0h12m1 0h2m1 0h1m1 0h1m1 0h5m2 0h1M8 37.5h3m1 0h1m7 0h1m3 0h1m1 0h1m2 0h2m2 0h1m1 0h2m3 0h2M0 38.5h7m2 0h1m2 0h5m1 0h1m1 0h1m1 0h1m1 0h2m2 0h3m3 0h3m1 0h1m1 0h1m1 0h1M0 39.5h1m5 0h1m1 0h3m6 0h4m3 0h4m4 0h1m2 0h2m3 0h2m2 0h1M0 40.5h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h3m1 0h7m4 0h2m1 0h1m1 0h1m1 0h5m2 0h2M0 41.5h1m1 0h3m1 0h1m2 0h1m2 0h2m1 0h1m1 0h1m2 0h2m4 0h2m1 0h2m2 0h1m6 0h3m1 0h1M0 42.5h1m1 0h3m1 0h1m9 0h2m1 0h3m2 0h1m1 0h1m2 0h2m2 0h1m6 0h3m1 0h1M0 43.5h1m5 0h1m1 0h2m4 0h1m5 0h3m1 0h4m4 0h1m3 0h2m3 0h1M0 44.5h7m1 0h4m1 0h2m1 0h3m1 0h1m1 0h3m2 0h1m1 0h2m1 0h3m1 0h2m1 0h3m2 0h1<!--vb:45-->",
+        "startDate": "2026-12-27",
+        "status": "Live",
+        "tableLayoutImage": {
+          "alt": "Bonbonniere Tulum table map: Backstage, Diamond, Platinum, Gold, Silver and Green Room tables around the dance floor.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b4ef4623-0900-4bb9-6b51-a66068e84e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "tbeId": "TBE_USKSCB",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral27dec-ga-early",
+            "isTable": false,
+            "name": "General · Early Bird",
+            "price": 500,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral27dec-table-0",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Silver + 15% service",
+            "price": 30000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral27dec-table-1",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Gold + 15% service",
+            "price": 40000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral27dec-table-2",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Platinum + 15% service",
+            "price": 50000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral27dec-table-3",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Diamond + 15% service",
+            "price": 60000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ancestral27dec-table-4",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "Backstage + 15% service",
+            "price": 80000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          }
+        ],
+        "time": "22:00 - Late",
+        "url": null,
+        "venueName": "Bonbonniere Tulum",
+        "venueSlug": "bonbonniere",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j578hcx9jvgsnjdp42rj0yydrh8jfj7a",
+      "lastUpdated": "2026-12-17T19:33:44.768Z",
+      "locales": {
+        "en": {
+          "body": "<h3>Sunday, December 27, 2026 · Bonbonniere Tulum · From 10:00 PM</h3><p><strong>Tickets are on sale from MXN $500.</strong> Book and pay for tickets or a table online with the button on this page.</p><p><strong>Ancestral Soul, hosted by Rami & Leonardo, presents Baron b2b Dorian Craft at Bonbonniere Tulum</strong> for a night of deep rhythms, hypnotic melodies and immersive electronic sounds.</p><h2>Lineup</h2><p><strong>Baron b2b Dorian Craft</strong><br>Rami b2b Leonardo<br>Miul</p><h2>About Ancestral Soul</h2><p>Rami & Leonardo are the creators and hosts of Ancestral Soul. They also take the decks on the night, setting the tone for the journey alongside their special guests.</p><h2>Tickets</h2><ul><li><p>General · Early Bird: MXN $500. Entry to the venue and the event at any time.</p></li></ul><p>Tickets don't include a table, drinks, tips or transport.</p><h2>Tables</h2><ul><li><p>Silver, 10 guests: MXN $30,000 + 15% service</p></li><li><p>Gold, 10 guests: MXN $40,000 + 15% service</p></li><li><p>Platinum, 10 guests: MXN $50,000 + 15% service</p></li><li><p>Diamond, 10 guests: MXN $60,000 + 15% service</p></li><li><p>Backstage, 10 guests: MXN $80,000 + 15% service</p></li></ul><p>Each table includes entry for 10 guests, and the table price goes towards food and drink. Tables can't add guests: bigger groups need a second table. A table's exact spot isn't guaranteed.</p><h2>Good to know</h2><ul><li><p>Date: Sunday, December 27, 2026</p></li><li><p>Venue: Bonbonniere Tulum, Carretera Tulum–Boca Paila</p></li><li><p>Dress code: formal and elegant. No sandals, swimwear or sportswear. Men need closed shoes. No shorts, tank tops, caps or hats.</p></li><li><p>Bring the physical card you paid with and a valid photo ID: they're checked at the door.</p></li></ul>",
+          "description": "Ancestral Soul presents Baron b2b Dorian Craft at Bonbonniere Tulum on December 27, with hosts Rami b2b Leonardo and Miul. From MXN 500.",
+          "hubBlurb": "<p><strong>Ancestral Soul</strong> brings Baron b2b Dorian Craft to Bonbonniere Tulum, with hosts Rami b2b Leonardo and Miul.</p><p>Deep rhythms, hypnotic melodies and immersive electronic sounds at one of Tulum's best-known nightclubs.</p><p><strong>Date:</strong> Sunday, December 27, 2026, from 10:00 PM<br><strong>Lineup:</strong> Baron b2b Dorian Craft, Rami b2b Leonardo, Miul<br><strong>Tickets:</strong> General · Early Bird MXN $500<br><strong>Tables:</strong> From MXN $30,000 + 15% service for 10<br><strong>Dress code:</strong> Formal and elegant<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Ancestral Soul: Baron b2b Dorian Craft at Bonbonniere Tulum",
+          "slug": "ancestral-soul-baron-dorian-craft-bonbonniere-2026",
+          "tableInformation": "<p>Table prices are before a 15% service charge. Each table includes entry for 10 guests, and the table price goes towards food and drink. Tables can't add guests: groups of more than 10 need a second table. A table's exact spot isn't guaranteed.</p>"
+        },
+        "es": {
+          "body": "<h3>Domingo 27 de diciembre de 2026 · Bonbonniere Tulum · Desde las 22:00 h</h3><p><strong>Los boletos ya están a la venta desde 500 MXN.</strong> Reserva y paga boletos o mesa en línea con el botón de esta página.</p><p><strong>Ancestral Soul, con Rami & Leonardo como anfitriones, presenta a Baron b2b Dorian Craft en Bonbonniere Tulum</strong> para una noche de ritmos profundos, melodías hipnóticas y sonidos electrónicos envolventes.</p><h2>Cartel</h2><p><strong>Baron b2b Dorian Craft</strong><br>Rami b2b Leonardo<br>Miul</p><h2>Sobre Ancestral Soul</h2><p>Rami & Leonardo son los creadores y anfitriones de Ancestral Soul. Esa noche también toman las tornamesas y marcan el tono del viaje junto a sus invitados especiales.</p><h2>Boletos</h2><ul><li><p>General · Early Bird: 500 MXN. Acceso al lugar y al evento a cualquier hora.</p></li></ul><p>Los boletos no incluyen mesa, consumo, propinas ni transporte.</p><h2>Mesas</h2><ul><li><p>Silver, 10 personas: 30,000 MXN + 15% de servicio</p></li><li><p>Gold, 10 personas: 40,000 MXN + 15% de servicio</p></li><li><p>Platinum, 10 personas: 50,000 MXN + 15% de servicio</p></li><li><p>Diamond, 10 personas: 60,000 MXN + 15% de servicio</p></li><li><p>Backstage, 10 personas: 80,000 MXN + 15% de servicio</p></li></ul><p>Cada mesa incluye la entrada de 10 personas, y el precio de la mesa se abona a consumo. Las mesas no admiten personas extra: los grupos más grandes necesitan una segunda mesa. La ubicación exacta de la mesa no está garantizada.</p><h2>Datos clave</h2><ul><li><p>Fecha: Domingo 27 de diciembre de 2026</p></li><li><p>Lugar: Bonbonniere Tulum, Carretera Tulum–Boca Paila</p></li><li><p>Código de vestimenta: formal y elegante. No se permiten sandalias, trajes de baño ni ropa deportiva. Los hombres deben llevar zapato cerrado. No se permiten shorts, camisetas sin mangas, gorras ni sombreros.</p></li><li><p>Lleva la tarjeta física con la que pagaste y una identificación oficial vigente: se piden en la entrada.</p></li></ul>",
+          "description": "Ancestral Soul presenta a Baron b2b Dorian Craft en Bonbonniere Tulum el 27 de diciembre, con Rami b2b Leonardo y Miul. Desde 500 MXN.",
+          "hubBlurb": "<p><strong>Ancestral Soul</strong> trae a Baron b2b Dorian Craft a Bonbonniere Tulum, con Rami b2b Leonardo y Miul.</p><p>Ritmos profundos, melodías hipnóticas y sonidos electrónicos envolventes en uno de los clubes más conocidos de Tulum.</p><p><strong>Fecha:</strong> Domingo 27 de diciembre de 2026, desde las 22:00 h<br><strong>Cartel:</strong> Baron b2b Dorian Craft, Rami b2b Leonardo, Miul<br><strong>Boletos:</strong> General · Early Bird 500 MXN<br><strong>Mesas:</strong> desde 30,000 MXN + 15% de servicio para 10<br><strong>Código de vestimenta:</strong> formal y elegante<br><strong>Reserva:</strong> con Tulum Bible</p>",
+          "name": "Ancestral Soul: Baron b2b Dorian Craft at Bonbonniere Tulum",
+          "slug": "ancestral-soul-baron-dorian-craft-bonbonniere-2026",
+          "tableInformation": "<p>Los precios de las mesas son antes del 15% de servicio. Cada mesa incluye la entrada de 10 personas, y el precio de la mesa se abona a consumo. Las mesas no admiten personas extra: los grupos de más de 10 necesitan una segunda mesa. La ubicación exacta de la mesa no está garantizada.</p>"
         }
       }
     },
