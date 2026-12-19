@@ -43,6 +43,10 @@ export const COLLECTIONS: readonly CollectionDef[] = [
      The CMS route also had to move from a camelCase envelope key to the
      kebab slug, since `rowsOf(envelope, slug)` uses this same string. */
   { slug: "event-types", filename: "event-types.json", publishable: true },
+  /* Series pages (/gypsy-disco-tulum): one permanent page per recurring
+     night; events join on `base.seriesSlug`. Needs the CMS route
+     /cms-snapshot/series deployed first, or the fetch 404s. */
+  { slug: "series", filename: "series.json", publishable: true },
   // Standalone publishable tables.
   { slug: "yachts", filename: "yachts.json", publishable: true },
   { slug: "villas", filename: "villas.json", publishable: true },
