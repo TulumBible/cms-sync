@@ -1,7 +1,82 @@
 {
-  "syncedAt": "2026-12-21T04:24:17.647Z",
+  "syncedAt": "2026-12-21T04:36:21.485Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/r67cmj7i",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "USD $87",
+        "endDate": "2026-12-31T23:59",
+        "eventType": null,
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/75c49049-2c0a-405b-b669-bd1401868400/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "ARMEN MIRAN",
+          "FRANKEY & SANDRINO",
+          "VITTO BRION",
+          "LUCIANO LOZZ"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": "2026-12-21T04:35:55.268Z",
+        "qrCode": "M0 0.5h7m3 0h1m1 0h2m2 0h6m1 0h1m2 0h1m1 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m1 0h1m4 0h1m5 0h2m2 0h1m1 0h2m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m5 0h1m1 0h1m5 0h2m5 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h4m4 0h1m1 0h1m1 0h5m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m6 0h2m1 0h2m2 0h1m4 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h2m1 0h3m1 0h3m2 0h2m3 0h1m1 0h2m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h3m4 0h1m3 0h3m3 0h1m1 0h1M0 8.5h5m1 0h4m1 0h1m1 0h2m1 0h2m2 0h1m1 0h5m2 0h1m1 0h1m1 0h1m1 0h1M5 9.5h1m1 0h1m2 0h1m1 0h2m1 0h2m1 0h6m4 0h2m3 0h3M0 10.5h2m1 0h1m2 0h1m1 0h2m4 0h5m2 0h2m3 0h5m1 0h3m1 0h1M0 11.5h1m1 0h2m4 0h3m1 0h1m2 0h2m2 0h5m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1M0 12.5h5m1 0h1m1 0h2m2 0h3m2 0h1m4 0h2m1 0h1m1 0h8m1 0h1M0 13.5h2m1 0h3m1 0h1m1 0h1m6 0h1m1 0h2m5 0h2m1 0h1m5 0h2M1 14.5h1m2 0h4m1 0h4m1 0h3m1 0h1m1 0h3m3 0h3m1 0h1m1 0h1m1 0h3M1 15.5h1m1 0h1m3 0h2m1 0h2m2 0h3m3 0h3m3 0h1m1 0h2m3 0h1m2 0h1M3 16.5h1m1 0h2m1 0h4m3 0h3m5 0h4m1 0h7m1 0h1M2 17.5h4m1 0h2m3 0h2m2 0h5m1 0h2m2 0h3m2 0h1m2 0h2M1 18.5h2m1 0h4m1 0h2m2 0h3m4 0h3m1 0h1m2 0h3m1 0h2m1 0h3M0 19.5h1m1 0h2m1 0h1m6 0h2m1 0h2m2 0h4m3 0h7m3 0h1M0 20.5h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m4 0h1m2 0h2m2 0h2m1 0h1m1 0h3M1 21.5h4m2 0h2m7 0h1m2 0h3m1 0h1m2 0h1m1 0h1m6 0h1M0 22.5h3m1 0h1m1 0h2m3 0h2m2 0h2m1 0h1m1 0h3m2 0h1m1 0h1m3 0h3m1 0h2M2 23.5h1m1 0h1m6 0h1m2 0h3m1 0h1m2 0h2m4 0h2m3 0h1m3 0h1M1 24.5h2m2 0h2m2 0h3m3 0h3m4 0h1m3 0h3m1 0h1m1 0h5M0 25.5h1m1 0h1m1 0h1m3 0h3m1 0h3m1 0h1m1 0h6m1 0h2m1 0h2m1 0h1m3 0h1M0 26.5h1m5 0h1m2 0h1m3 0h3m2 0h1m3 0h1m1 0h7m1 0h5M0 27.5h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h2m1 0h2m4 0h1m1 0h1m2 0h4m1 0h3m2 0h1M0 28.5h1m1 0h1m1 0h1m1 0h4m2 0h1m1 0h4m2 0h1m1 0h1m1 0h11M8 29.5h1m7 0h6m1 0h2m3 0h1m3 0h1m1 0h1M0 30.5h7m1 0h5m2 0h2m1 0h1m1 0h3m2 0h1m2 0h1m1 0h1m1 0h5M0 31.5h1m5 0h1m2 0h1m1 0h1m2 0h3m2 0h4m3 0h1m1 0h1m3 0h1M0 32.5h1m1 0h3m1 0h1m1 0h1m2 0h1m4 0h2m1 0h2m1 0h1m1 0h11M0 33.5h1m1 0h3m1 0h1m1 0h2m2 0h3m3 0h1m1 0h1m2 0h1m1 0h1m2 0h3m1 0h1m1 0h3M0 34.5h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h3m1 0h1m4 0h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h2M0 35.5h1m5 0h1m1 0h2m2 0h2m2 0h1m3 0h2m4 0h1m1 0h1m2 0h1m4 0h1M0 36.5h7m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h4m1 0h2m1 0h5<!--vb:37-->",
+        "seriesSlug": null,
+        "startDate": "2026-12-31",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_NZ5SQJ",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "USD",
+            "id": "Vp2Mht5mytwsAr6hNlAgRbtGBd70DhG4QyezXE8UTlWUET+4mpTn7ZhN5pd2sc5Sk5OGX46lYvwNnbXa0GpQAQ==",
+            "isTable": false,
+            "name": "GA - Early Bird",
+            "price": 70,
+            "priceWithFees": 86.5,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "US$"
+          }
+        ],
+        "time": "18:00 - Late",
+        "url": "https://tf.link/r67cmj7i",
+        "venueName": "ODEA HOUSE OF MUSIC TULUM",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j5759paqtwf36chnqgx8tb5xx18mbq51",
+      "lastUpdated": "2026-12-21T04:36:03.429Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Four Acts for the Turn into 2027</h2>\n<p>ODEA sees in the new year with a single night built around four acts. Armen Miran leads the bill, followed by the duo Frankey &amp; Sandrino, with Vitto Brion and Luciano Lozz filling out the lineup. The music runs through melodic techno, organic house and deeper electronic sounds, the kind of sets that build slowly and hold a room. The countdown to 2027 falls in the middle of it, by the Caribbean coastline. Doors open at 6:00 pm, so the night starts in daylight and carries through to midnight and beyond. Tickets start at USD $87.</p>\n<h3>Armen Miran and Frankey &amp; Sandrino Head the Bill</h3>\n<p>Armen Miran works in organic and melodic house, the slow-building, atmospheric end of the genre. Frankey &amp; Sandrino play as a duo and sit in the same melodic territory, trading between house and techno across a set. Between the two of them the main stretch of the night leans into long, patient sets rather than quick peaks. Vitto Brion and Luciano Lozz round out the lineup, bringing their own takes on electronic and house music. The four acts give the evening a range of sounds without ever leaving the melodic and organic thread that runs through it. It is one room, one night, with the music handed between these names as the hours pass.</p>\n<h3>ODEA on the Tulum Coast</h3>\n<p>The night takes place at ODEA, the house of music at UMusic Hotel Tulum, set on the beach. This is the Zamna on the Beach site, right on the Caribbean coastline. Having the sea as the backdrop shapes the night, from the early daylight hours through to the midnight countdown. The setting suits the organic and melodic sound the lineup is built on. It is a venue made for electronic music by the water, and New Year's Eve is one of its biggest nights of the year.</p>\n<h3>What to Know Before You Go</h3>\n<p>Doors open at 6:00 pm on December 31st and the night carries through the midnight countdown into 2027. Admission is for ages 18 and older. Tickets start at USD $87 and are non-refundable, so plan your night before you commit. This event is not valid with a Multipass or 10-Year Pass. Secure your spot through the buy button on this page.</p>",
+          "description": "Armen Miran, Frankey & Sandrino, Vitto Brion and Luciano Lozz play melodic and organic house through the turn into 2027 on the Tulum coast.",
+          "hubBlurb": "<p><strong>ODEA welcomes 2027 with four acts on the Tulum beach on December 31.</strong> Armen Miran, Frankey &amp; Sandrino, Vitto Brion and Luciano Lozz play melodic techno and organic house at ODEA on New Year's Eve. Doors open at 6:00 pm and the night runs through the midnight countdown into 2027, on the Caribbean coast. Ages 18 and over.</p><p><strong>Date:</strong> Thursday, December 31, 2026, from 6:00 PM<br><strong>Lineup:</strong> ARMEN MIRAN, FRANKEY &amp; SANDRINO, VITTO BRION, LUCIANO LOZZ<br><strong>Tickets:</strong> GA - Early Bird USD $70<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "December 31st - New Years Eve",
+          "slug": "december-31st-new-years-eve",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Cuatro actuaciones para dar la bienvenida al 2027</h2>\n<p>ODEA da la bienvenida al nuevo año con una noche única articulada en torno a cuatro actuaciones. Armen Miran encabeza el cartel, seguido del dúo Frankey &amp; Sandrino, con Vitto Brion y Luciano Lozz completando el cartel. La música abarca desde el techno melódico hasta el house orgánico y los sonidos electrónicos más profundos, el tipo de sesiones que se van construyendo poco a poco y cautivan a todo el público. La cuenta atrás para el 2027 tendrá lugar en pleno evento, junto a la costa caribeña. Las puertas se abren a las 18:00 h, por lo que la noche comienza a la luz del día y se prolonga hasta medianoche y más allá. Las entradas cuestan a partir de 87 dólares estadounidenses.</p>\n<h3>Armen Miran y Frankey &amp; Sandrino encabezan el cartel</h3>\n<p>Armen Miran se mueve en el house orgánico y melódico, la vertiente atmosférica y de desarrollo lento del género. Frankey &amp; Sandrino actúan como dúo y se sitúan en el mismo territorio melódico, alternando entre el house y el techno a lo largo de su set. Entre los dos, la parte principal de la noche se inclina hacia sets largos y pacientes, en lugar de picos rápidos. Vitto Brion y Luciano Lozz completan el cartel, aportando sus propias visiones de la música electrónica y el house. Los cuatro artistas dotan a la velada de una amplia gama de sonidos sin alejarse en ningún momento del hilo conductor melódico y orgánico que la recorre. Es una sala, una noche, en la que la música pasa de mano en mano entre estos artistas a medida que transcurren las horas.</p>\n<h3>ODEA en la costa de Tulum</h3>\n<p>La noche tiene lugar en ODEA, el espacio dedicado a la música del UMusic Hotel Tulum, situado en la playa. Se trata del recinto de Zamna on the Beach, justo en la costa caribeña. Tener el mar como telón de fondo marca el carácter de la noche, desde las primeras horas del día hasta la cuenta atrás de medianoche. El entorno encaja a la perfección con el sonido orgánico y melódico en el que se basa el cartel. Es un recinto creado para la música electrónica junto al mar, y la Nochevieja es una de sus noches más importantes del año.</p>\n<h3>Lo que debes saber antes de ir</h3>\n<p>Las puertas se abren a las 18:00 h del 31 de diciembre y la noche se prolonga hasta la cuenta atrás de medianoche que da la bienvenida al 2027. La entrada es para mayores de 18 años. Las entradas cuestan a partir de 87 dólares estadounidenses y no son reembolsables, así que planifica tu noche antes de comprometerte. Este evento no es válido con un Multipass ni con un 10-Year Pass. Asegúrate tu plaza a través del botón de compra de esta página.</p>",
+          "description": "Armen Miran, Frankey &amp; Sandrino, Vitto Brion y Luciano Lozz pinchan house melódico y orgánico durante la bienvenida al 2027 en la costa de Tulum.",
+          "hubBlurb": "<p><strong>ODEA da la bienvenida al 2027 con cuatro actuaciones en la playa de Tulum el 31 de diciembre.</strong> Armen Miran, Frankey &amp; Sandrino, Vitto Brion y Luciano Lozz pincharán techno melódico y house orgánico en ODEA la Nochevieja. Las puertas se abren a las 18:00 y la noche se prolongará hasta la cuenta atrás de medianoche que dará la bienvenida al 2027, en la costa caribeña. Mayores de 18 años.</p><p><strong>Fecha:</strong> jueves, 31 de diciembre de 2026, a partir de las 18:00 h<br><strong>Cartel:</strong> ARMEN MIRAN, FRANKEY &amp; SANDRINO, VITTO BRION, LUCIANO LOZZ<br><strong>Entradas:</strong> Entrada general - Venta anticipada: 70 USD<br><strong>Reservas:</strong> a través de Tulum Bible</p>",
+          "name": "December 31st - New Years Eve",
+          "slug": "december-31st-new-years-eve",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
