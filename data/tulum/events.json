@@ -1,7 +1,153 @@
 {
-  "syncedAt": "2026-12-21T16:00:55.366Z",
+  "syncedAt": "2026-12-21T19:23:58.821Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/4bzmnds9",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $390",
+        "endDate": "2026-12-24T23:59",
+        "eventType": "Cenote",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/200665df-d098-481f-3aec-dcddacd47900/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "Aa_ron",
+          "Aitana",
+          "Al-Saad",
+          "Demerry",
+          "Dru",
+          "Johnny Leal",
+          "Julioo",
+          "Kapi",
+          "Maubo",
+          "Monoe",
+          "Ru.i",
+          "San-D"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": "2026-12-21T19:23:40.470Z",
+        "qrCode": "M0 0.5h7m3 0h1m1 0h2m2 0h6m1 0h1m2 0h1m1 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m1 0h1m4 0h1m5 0h2m2 0h1m1 0h2m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m5 0h1m1 0h1m5 0h2m5 0h2m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h4m4 0h1m1 0h1m1 0h5m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m6 0h2m1 0h2m2 0h1m4 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h2m1 0h3m1 0h3m2 0h2m3 0h1m1 0h2m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h3m4 0h1m3 0h3m3 0h1m1 0h1M0 8.5h5m1 0h4m1 0h1m1 0h2m1 0h2m2 0h1m1 0h5m2 0h1m1 0h1m1 0h1m1 0h1M0 9.5h1m2 0h3m2 0h1m1 0h1m1 0h2m1 0h2m1 0h6m4 0h2m1 0h1m1 0h3M0 10.5h2m4 0h2m1 0h2m3 0h5m2 0h2m3 0h3m3 0h3m1 0h1M1 11.5h3m1 0h1m1 0h1m4 0h1m2 0h2m2 0h5m2 0h1m6 0h1m1 0h1M0 12.5h1m2 0h1m2 0h2m1 0h1m2 0h3m2 0h1m4 0h2m1 0h1m1 0h4m1 0h3m1 0h1M0 13.5h2m1 0h3m4 0h1m5 0h1m1 0h2m5 0h2m1 0h1m2 0h1m2 0h2M0 14.5h2m1 0h1m2 0h2m1 0h4m1 0h3m1 0h1m1 0h3m3 0h4m4 0h3M5 15.5h1m1 0h5m2 0h3m3 0h3m3 0h1m1 0h4m1 0h1m2 0h1M0 16.5h2m1 0h1m2 0h4m1 0h1m3 0h3m5 0h4m1 0h7m1 0h1M0 17.5h1m1 0h3m2 0h1m2 0h1m1 0h2m2 0h5m1 0h2m2 0h3m5 0h2M0 18.5h2m1 0h4m2 0h1m3 0h3m4 0h3m1 0h1m2 0h3m1 0h2m1 0h3M0 19.5h3m1 0h1m3 0h1m1 0h1m1 0h2m1 0h2m2 0h4m3 0h3m2 0h2m3 0h1M1 20.5h1m1 0h4m1 0h3m1 0h1m1 0h1m2 0h1m4 0h1m2 0h2m2 0h2m1 0h1m1 0h3M0 21.5h1m4 0h1m2 0h1m1 0h1m5 0h1m2 0h3m1 0h1m2 0h1m1 0h1m6 0h1M0 22.5h1m1 0h1m3 0h1m2 0h1m1 0h2m2 0h2m1 0h1m1 0h3m2 0h1m1 0h1m1 0h5m1 0h2M0 23.5h2m2 0h1m2 0h2m2 0h1m2 0h3m1 0h1m2 0h2m4 0h2m1 0h1m1 0h1m3 0h1M0 24.5h1m1 0h5m4 0h1m3 0h3m4 0h1m3 0h5m1 0h5M0 25.5h4m3 0h1m1 0h1m2 0h3m1 0h1m1 0h6m1 0h2m1 0h2m1 0h1m3 0h1M0 26.5h1m2 0h1m1 0h4m1 0h1m2 0h3m2 0h1m3 0h1m1 0h5m1 0h1m1 0h5M0 27.5h1m3 0h1m7 0h2m1 0h2m4 0h1m1 0h1m2 0h4m1 0h3m2 0h1M0 28.5h1m2 0h4m2 0h1m2 0h1m1 0h4m2 0h1m1 0h1m1 0h11M8 29.5h3m5 0h6m1 0h2m3 0h1m3 0h1m1 0h1M0 30.5h7m1 0h5m2 0h2m1 0h1m1 0h3m2 0h1m2 0h1m1 0h1m1 0h5M0 31.5h1m5 0h1m2 0h3m2 0h3m2 0h4m3 0h1m1 0h1m3 0h1M0 32.5h1m1 0h3m1 0h1m1 0h2m1 0h1m4 0h2m1 0h2m1 0h1m1 0h11M0 33.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m3 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3M0 34.5h1m1 0h3m1 0h1m1 0h1m4 0h3m1 0h1m4 0h1m1 0h3m1 0h2m1 0h1m1 0h1m1 0h2M0 35.5h1m5 0h1m1 0h1m3 0h2m2 0h1m3 0h2m4 0h1m1 0h1m2 0h1m4 0h1M0 36.5h7m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h4m1 0h2m1 0h5<!--vb:37-->",
+        "seriesSlug": null,
+        "startDate": "2026-12-24",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_BHDHZB",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "rK0ZKEK+Yh5dI+rGnAp5n0ZqEW3XEuqjQ5LpgU5bJkwynH7fwefxe1FTDPCDy6YtvSeqebAe3WjowdzQ/z6GQA==",
+            "isTable": false,
+            "name": "PRESALE GENERAL",
+            "price": 550,
+            "priceWithFees": 550,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "ynASYj28Jg9/hWIWCIy0dnvNXJocEhOtbatktHCxMqAMWlaRU8CLTU2J6X5zHKaRij773t0ar+SakY9PHqF8KA==",
+            "isTable": true,
+            "maxGuests": 4,
+            "minGuests": 4,
+            "name": "TABLE GENERAL",
+            "price": 6600,
+            "priceWithFees": 6600,
+            "sortOrder": 2,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "Q3m9vpGXetfwXvMTQ20XLxuSuBEDxq6nLsopX9WXhZsRWtZdIJfpiJXDD0jmwUFH1GVSUii79GBlNi2QrRs5qg==",
+            "isTable": false,
+            "name": "PRESALE LOCAL",
+            "price": 390,
+            "priceWithFees": 390,
+            "sortOrder": 3,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "f0PAlqFVTUdC4AYFUNXxiPmjY+OZ0yhuI6giZAtITSsNUe4GdCeQbWbkvqFBwmN8YXicZP8SpeYXVGrvYh3ouQ==",
+            "isTable": true,
+            "maxGuests": 6,
+            "minGuests": 6,
+            "name": "TABLE CENOTE VIEW",
+            "price": 8800,
+            "priceWithFees": 8800,
+            "sortOrder": 4,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "cVvq6a2ZU3T/V9iljK6booEKYhrT27Q+jfuAMBpdWChxqraygMEVE2GeLPf1TSwvcadqju0udVvaQKFMwEPeFg==",
+            "isTable": true,
+            "maxGuests": 8,
+            "minGuests": 8,
+            "name": "TABLE CENOTE DECK",
+            "price": 12960,
+            "priceWithFees": 12960,
+            "sortOrder": 5,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "fwfgkOSytvQQHbVOld23HD7g7gCx9cY4RKUsPILRZOEx5n9pktqxqCxrIL41JTKs+VfKNl4rzrLvWT5CPI8vbg==",
+            "isTable": true,
+            "maxGuests": 8,
+            "minGuests": 8,
+            "name": "BACKSTAGE",
+            "price": 15120,
+            "priceWithFees": 15120,
+            "sortOrder": 6,
+            "status": "upcoming",
+            "symbol": "Mex$"
+          }
+        ],
+        "time": "22:00 - Late",
+        "url": "https://tf.link/4bzmnds9",
+        "venueName": "Aguasol Tulum | Cenote Club & Retreat",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j573nan5mgmt27njd5c07db9q58mhpms",
+      "lastUpdated": "2026-12-21T19:23:49.729Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Christmas Eve at a Cenote Near Town</h2>\n<p>Ephimera and Proper Collective bring their X-Mas Party to Aguasol, a cenote club just outside Tulum town. The night runs on two stages powered by a Funktion-One sound system, with sixteen DJs sharing the decks from 10PM onwards. The lineup brings together Aa_ron, Aitana, Al-Saad, Demerry, Dru, Johnny Leal, Julioo, Kapi, Maubo, Monoe, Ru.i, San-D, Self, Toro, Victor Castorena and Vite. Beyond the music there is a market, plus drinks and food on site, so you can settle in for the full stretch. It is a close drive from town, which makes it an easy place to spend Christmas Eve.</p>\n<h3>Sixteen DJs on Two Stages</h3>\n<p>The bill is deep for a single night. Across the two stages you get Aa_ron, Aitana, Al-Saad, Demerry, Dru, Johnny Leal, Julioo, Kapi, Maubo, Monoe, Ru.i, San-D, Self, Toro, Victor Castorena and Vite. With two rooms running, you can move between sounds rather than stand through sets you did not come for. Music starts at 10PM and keeps going from there. The Funktion-One rig carries the weight on both stages, so the sound holds up wherever you stand.</p>\n<h3>Market, Food and Drinks On Site</h3>\n<p>This is set up as more than a dancefloor. A market runs alongside the two stages, and there is food and drink available through the night so you do not need to leave for either. The cenote setting gives the party its own backdrop, a short distance from the centre of Tulum. It is built to hold you for the full night rather than a quick appearance.</p>\n<h3>A Safe Space for Everyone</h3>\n<p>The organisers are clear that this is a safe space for every attendee. They aim to keep an environment where everyone can enjoy themselves, the event and the music. Anyone caught harassing or disturbing others, or breaking the party's policies, will be removed immediately. The intent is simple: come, dance, and be left in peace to do it.</p>\n<h3>Doors at 10PM, Table RSVP</h3>\n<p>The party starts at 10PM on Christmas Eve. General entry tickets start at MXN $390, and you can secure yours through the buy button on this page. Tables are available by RSVP, arranged directly with the organisers. Get your ticket early, since a sixteen-DJ Christmas Eve at a cenote tends to fill up.</p>",
+          "description": "Sixteen DJs across two stages, a Funktion-One sound system and a cenote setting mark this Christmas Eve party from Ephimera and Proper Collective.",
+          "hubBlurb": "<p><strong>Ephimera and Proper Collective throw a cenote Christmas Eve party at Aguasol Tulum on December 24.</strong> Sixteen DJs play across two stages on a Funktion-One system at Aguasol's cenote club, just outside Tulum town. There is a market plus food and drinks, and the night runs from 10PM as a safe space for everyone. Tables are available by RSVP.</p><p><strong>Date:</strong> Thursday, December 24, 2026, from 10:00 PM<br><strong>Lineup:</strong> Aa_ron, Aitana, Al-Saad, Demerry, Dru, Johnny Leal, Julioo, Kapi, Maubo, Monoe, Ru.i, San-D<br><strong>Tickets:</strong> From MXN $390 · PRESALE GENERAL MXN $550<br><strong>Tables:</strong> From MXN $6,600<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "X-MAS Party Ephimera x Proper Collective",
+          "slug": "xmastulum",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Nochebuena en un cenote cerca de la ciudad</h2>\n<p>Ephimera y Proper Collective llevan su fiesta de Navidad a Aguasol, un club situado en un cenote a las afueras de la ciudad de Tulum. La noche se desarrollará en dos escenarios equipados con un sistema de sonido Funktion-One, en los que dieciséis DJ se turnarán a los platos a partir de las 22:00 h. El cartel reúne a Aa_ron, Aitana, Al-Saad, Demerry, Dru, Johnny Leal, Julioo, Kapi, Maubo, Monoe, Ru.i, San-D, Self, Toro, Víctor Castorena y Vite. Además de la música, hay un mercadillo, así como bebidas y comida en el recinto, para que puedas quedarte hasta el final. Se encuentra a poca distancia en coche de la ciudad, lo que lo convierte en un lugar ideal para pasar la Nochebuena.</p>\n<h3>Dieciséis DJ en dos escenarios</h3>\n<p>El cartel es muy completo para una sola noche. En los dos escenarios actuarán Aa_ron, Aitana, Al-Saad, Demerry, Dru, Johnny Leal, Julioo, Kapi, Maubo, Monoe, Ru.i, San-D, Self, Toro, Víctor Castorena y Vite. Al haber dos salas en funcionamiento, puedes ir cambiando de música en lugar de quedarte a escuchar sesiones que no te interesan. La música empieza a las 22:00 y no para a partir de ahí. El equipo Funktion-One se encarga de la sonorización en ambos escenarios, por lo que el sonido se oye bien estés donde estés.</p>\n<h3>Mercado, comida y bebida en el recinto</h3>\n<p>Este evento es mucho más que una simple pista de baile. Junto a los dos escenarios hay un mercado, y durante toda la noche hay comida y bebida disponibles, así que no hace falta salir del recinto para conseguir nada de eso. El entorno del cenote aporta a la fiesta un telón de fondo único, a poca distancia del centro de Tulum. Está pensado para que te quedes toda la noche, en lugar de una visita rápida.</p>\n<h3>Un espacio seguro para todos</h3>\n<p>Los organizadores dejan claro que este es un espacio seguro para todos los asistentes. Su objetivo es mantener un ambiente en el que todos puedan disfrutar, tanto del evento como de la música. Cualquier persona que sea sorprendida acosando o molestando a otros, o infringiendo las normas de la fiesta, será expulsada de inmediato. La intención es sencilla: ven, baila y que te dejen en paz para hacerlo.</p>\n<h3>Apertura de puertas a las 22:00 h, reserva de mesas</h3>\n<p>La fiesta comienza a las 22:00 h de Nochebuena. Las entradas generales cuestan a partir de 390 MXN, y puedes conseguir la tuya a través del botón de compra de esta página. Las mesas están disponibles previa reserva, que se gestiona directamente con los organizadores. Consigue tu entrada con antelación, ya que una Nochebuena con dieciséis DJ en un cenote suele llenarse rápidamente.</p>",
+          "description": "Dieciséis DJ repartidos en dos escenarios, un sistema de sonido Funktion-One y un entorno de cenote caracterizan esta fiesta de Nochebuena organizada por Ephimera y Proper Collective.",
+          "hubBlurb": "<p><strong>Ephimera y Proper Collective organizan una fiesta de Nochebuena en el cenote de Aguasol Tulum el 24 de diciembre.</strong> Dieciséis DJ pincharán en dos escenarios con un sistema Funktion-One en el club del cenote de Aguasol, a las afueras de la localidad de Tulum. Habrá un mercadillo, además de comida y bebida, y la velada comenzará a las 22:00 h, en un espacio seguro para todos. Se pueden reservar mesas previa confirmación de asistencia.</p><p><strong>Fecha:</strong> jueves, 24 de diciembre de 2026, a partir de las 22:00 h<br><strong>Cartel:</strong> Aa_ron, Aitana, Al-Saad, Demerry, Dru, Johnny Leal, Julioo, Kapi, Maubo, Monoe, Ru.i, San-D<br><strong>Entradas:</strong> desde 390 MXN · VENTA ANTICIPADA GENERAL: 550 MXN<br><strong>Mesas:</strong> desde 6.600 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "X-MAS Party Ephimera x Proper Collective",
+          "slug": "xmastulum",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
