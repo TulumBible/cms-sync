@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-10-22T02:51:02.303Z",
+  "syncedAt": "2026-12-22T19:16:45.611Z",
   "citySlug": "tulum",
   "transport-routes": [
     {
@@ -1370,6 +1370,239 @@
           "name": "Hourly Service",
           "slug": "servicio-por-hora",
           "summary": "Chofer privado por hora en Tulum — cenotes, cenas y días de varias paradas con tarifa fija por hora (máx. 25 km redondos por hora)."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "33 km",
+        "duration": "~40 min",
+        "fromLocation": "Tulum Hotel Zone",
+        "images": [],
+        "toLocation": "Akumal",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "2300"
+              },
+              {
+                "kind": "one-way",
+                "price": "1200"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,200 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "2600"
+              },
+              {
+                "kind": "one-way",
+                "price": "1400"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,400 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3400"
+              },
+              {
+                "kind": "one-way",
+                "price": "1800"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,800 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3700"
+              },
+              {
+                "kind": "one-way",
+                "price": "2000"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,000 MXN",
+            "vehicleId": "mh70jq1nc6vxh3rcv1jzyhzvv98artr1"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3500"
+              },
+              {
+                "kind": "one-way",
+                "price": "1900"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,900 MXN",
+            "vehicleId": "mh74686mztvpnyfst2vyj78a958ar5nr"
+          }
+        ]
+      },
+      "convexId": "md7c5shvgpa9cm7ncvrs9mex4s8gss20",
+      "lastUpdated": "2026-10-22T16:49:44.924Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>From the Tulum Hotel Zone north to Akumal is about 33 km, around 40 min. Common for snorkeling with the sea turtles in Akumal Bay, Half Moon Bay and Jade Bay, and for stays at the resorts around them.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Door-to-door service with a fixed, all-in rate</li><li>Child seats and extra stops available on request</li></ul><h2>Pricing</h2><p>Rates below are per vehicle, not per person. Pick the size that fits your group. Round-trip bookings lock in the return at a combined rate, and every price is final: no fuel surcharges, tolls or waiting fees.</p><h2>Good to know</h2><p>Akumal has several separate areas off Highway 307; tell us your hotel or which bay so your driver goes straight to your door.</p>",
+          "name": "Tulum Hotel Zone → Akumal",
+          "slug": "tulum-hotel-zone-to-akumal",
+          "summary": "Private transfer from the Tulum Hotel Zone to Akumal: fixed rates to the bay, Half Moon Bay or your resort, door-to-door."
+        },
+        "es": {
+          "body": "<h2>Sobre este traslado</h2><p>De la Zona Hotelera de Tulum al norte hasta Akumal son unos 33 km, alrededor de 40 min. Común para nadar con tortugas marinas en la bahía de Akumal, Media Luna y Jade Bay, y para hospedarse en los resorts de alrededor.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Servicio puerta a puerta con tarifa fija, todo incluido</li><li>Sillas para niños y paradas adicionales disponibles a solicitud</li></ul><h2>Tarifas</h2><p>Las tarifas son por vehículo, no por persona. Elige el tamaño según tu grupo. Reservar viaje redondo asegura el regreso con tarifa combinada, y cada precio es final: sin cargos de gasolina, casetas ni tiempos de espera.</p><h2>Bueno saber</h2><p>Akumal tiene varias zonas separadas sobre la carretera 307; dinos tu hotel o qué bahía para que tu chofer llegue directo a tu puerta.</p>",
+          "name": "Tulum Hotel Zone → Akumal",
+          "slug": "zona-hotelera-tulum-a-akumal",
+          "summary": "Traslado privado de la Zona Hotelera de Tulum a Akumal: tarifa fija a la bahía, Media Luna o tu resort, puerta a puerta."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "7–10 km",
+        "duration": "~15 min",
+        "fromLocation": "Tulum Centro / Aldea Zama",
+        "images": [],
+        "toLocation": "Zamna",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "1200"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,200 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "1600"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,600 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "2300"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,300 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          }
+        ]
+      },
+      "convexId": "md79e1k7d9p8t7sg5aew0sj31x8m6yne",
+      "lastUpdated": "2026-12-16T00:37:29.590Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>A private ride from Tulum Centro or Aldea Zama to Zamna, the jungle venue south of town on Highway 307. It's about 7 km from the centre and 10 km from Aldea Zama, around 15 minutes in normal traffic.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Pickup at your door and drop-off at Zamna</li><li>The ride back after the event</li></ul><h2>Pricing</h2><p>Rates are per vehicle, not per person, and cover the round trip. Pick the size that fits your group.</p><h2>Good to know</h2><p>Agree your return time and meeting point when you book. Traffic builds on Highway 307 on event nights, so allow extra time on the way in.</p>",
+          "name": "Tulum Centro / Aldea Zama → Zamna",
+          "slug": "tulum-centro-aldea-zama-to-zamna",
+          "summary": "Private round-trip transfer from Tulum Centro or Aldea Zama to Zamna. One fixed rate per vehicle, with the ride home included."
+        },
+        "es": {
+          "body": "<h2>Sobre este traslado</h2><p>Un traslado privado de Tulum Centro o Aldea Zama a Zamna, el recinto en la selva al sur del pueblo sobre la carretera 307. Son unos 7 km desde el centro y 10 km desde Aldea Zama, alrededor de 15 minutos con tráfico normal.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Recogida en tu puerta y llegada a Zamna</li><li>El regreso después del evento</li></ul><h2>Tarifas</h2><p>Las tarifas son por vehículo, no por persona, e incluyen ida y vuelta. Elige el tamaño según tu grupo.</p><h2>Bueno saber</h2><p>Acuerda la hora y el punto de regreso al reservar. En noches de evento hay más tráfico en la carretera 307, así que sal con tiempo.</p>",
+          "name": "Tulum Centro / Aldea Zama → Zamna",
+          "slug": "tulum-centro-aldea-zama-a-zamna",
+          "summary": "Traslado privado de ida y vuelta de Tulum Centro o Aldea Zama a Zamna. Una tarifa fija por vehículo, con el regreso incluido."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "13–18 km",
+        "duration": "~25 min",
+        "fromLocation": "Tulum Hotel Zone",
+        "images": [],
+        "toLocation": "Zamna",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "1600"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,600 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "1900"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,900 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "2800"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,800 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          }
+        ]
+      },
+      "convexId": "md76ebt62p3hazkaqeb0cws0fd8m6qy6",
+      "lastUpdated": "2026-12-22T19:16:24.542Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>A private ride from your beach-road hotel to Zamna, the jungle venue south of town on Highway 307. It's 13 to 18 km depending on where you're staying, around 25 minutes in normal traffic.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Pickup at your door and drop-off at Zamna</li><li>The ride back after the event</li></ul><h2>Pricing</h2><p>Rates are per vehicle, not per person, and cover the round trip. Pick the size that fits your group.</p><h2>Good to know</h2><p>Agree your return time and meeting point when you book. Traffic builds on Highway 307 on event nights, so allow extra time on the way in.</p>",
+          "name": "Tulum Hotel Zone → Zamna",
+          "slug": "tulum-hotel-zone-to-zamna",
+          "summary": "Private round-trip transfer from the Tulum Hotel Zone to Zamna. Beach-road pickup, one fixed rate per vehicle, with the ride home included."
+        },
+        "es": {
+          "body": "<h2>Acerca de este traslado</h2><p>Un traslado privado desde tu hotel en la carretera de la playa hasta Zamna, el recinto en la selva situado al sur de la ciudad, en la carretera 307. Son entre 13 y 18 km, dependiendo de dónde te alojes, unos 25 minutos con tráfico normal.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Recogida en la puerta de tu hotel y traslado hasta Zamna</li><li>El viaje de vuelta tras el evento</li></ul><h2>Precios</h2><p>Las tarifas son por vehículo, no por persona, y cubren el trayecto de ida y vuelta. Elige el tamaño que mejor se adapte a tu grupo.</p><h2>Información útil</h2><p>Acuerda la hora de regreso y el punto de encuentro al hacer la reserva. El tráfico se intensifica en la autopista 307 las noches de evento, así que calcula tiempo extra para el trayecto de ida.</p>",
+          "name": "Zona hotelera de Tulum → Zamna",
+          "slug": "zona-hotelera-tulum-a-zamna",
+          "summary": "Traslado privado de ida y vuelta desde la zona hotelera de Tulum hasta Zamna. Recogida en la carretera de la playa, tarifa fija por vehículo, con el viaje de vuelta incluido."
         }
       }
     }
