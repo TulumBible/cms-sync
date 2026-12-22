@@ -1,7 +1,131 @@
 {
-  "syncedAt": "2026-12-22T04:16:17.605Z",
+  "syncedAt": "2026-12-22T04:18:55.978Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://xceed.me/en/tulum/event/claptone-kookay/256805/channel/tulum-bible",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $850",
+        "endDate": "2027-01-03T23:59",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/cda886bf-7baa-4bdc-2162-dec23df11900/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "CLAPTONE",
+          "STEFANO NOFERINI",
+          "BEBBO",
+          "MAKIATO",
+          "SANDRO BIANCHI"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h2m4 0h6m4 0h3m1 0h1m1 0h1m1 0h2m2 0h1m1 0h7M0 1.5h1m5 0h1m2 0h1m1 0h2m1 0h2m1 0h2m1 0h2m2 0h2m1 0h1m4 0h2m1 0h1m2 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m8 0h4m1 0h2m2 0h2m2 0h1m6 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m3 0h1m1 0h1m2 0h1m4 0h2m2 0h4m1 0h3m3 0h2m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m4 0h3m3 0h5m4 0h1m1 0h2m1 0h3m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m2 0h1m1 0h4m1 0h2m1 0h2m3 0h5m1 0h2m1 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h2m1 0h1m1 0h1m1 0h2m1 0h1m3 0h1m3 0h2m1 0h1m1 0h2m1 0h1M0 8.5h2m1 0h2m1 0h1m3 0h1m3 0h3m2 0h6m3 0h1m4 0h1m4 0h1m5 0h1M0 9.5h1m1 0h1m1 0h1m2 0h3m1 0h1m2 0h2m4 0h1m2 0h4m2 0h2m3 0h8m1 0h1M0 10.5h1m4 0h4m2 0h1m3 0h3m1 0h1m3 0h1m4 0h1m2 0h4m1 0h1m5 0h3M2 11.5h1m1 0h2m4 0h2m1 0h1m1 0h1m2 0h2m2 0h1m1 0h2m1 0h2m1 0h2m1 0h2m1 0h4M2 12.5h1m1 0h1m1 0h3m4 0h1m3 0h1m2 0h3m1 0h1m1 0h1m3 0h2m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1M4 13.5h1m3 0h1m1 0h1m1 0h2m2 0h2m2 0h1m1 0h3m1 0h2m4 0h2m1 0h1m1 0h1m1 0h1m2 0h1M0 14.5h3m3 0h1m1 0h2m2 0h2m2 0h7m1 0h1m1 0h2m1 0h1m5 0h3m1 0h1m2 0h3M1 15.5h2m1 0h2m1 0h2m1 0h2m1 0h6m2 0h1m1 0h1m5 0h3m1 0h1m1 0h4m2 0h4M3 16.5h2m1 0h1m2 0h1m1 0h2m1 0h1m2 0h1m1 0h2m1 0h1m2 0h1m3 0h4m1 0h2m1 0h2m4 0h1M1 17.5h1m3 0h1m1 0h1m1 0h1m3 0h1m2 0h5m1 0h2m1 0h1m1 0h1m1 0h3m1 0h2m1 0h2m1 0h1m2 0h3M2 18.5h1m2 0h7m2 0h1m1 0h2m3 0h3m1 0h1m3 0h1m2 0h1m4 0h1m1 0h2m1 0h1m1 0h1M0 19.5h1m2 0h1m3 0h2m2 0h2m1 0h1m2 0h3m1 0h4m2 0h1m5 0h3m5 0h1m1 0h2M0 20.5h1m1 0h1m1 0h7m2 0h2m1 0h1m3 0h5m2 0h1m1 0h2m1 0h1m1 0h7m1 0h1M2 21.5h1m1 0h1m3 0h2m1 0h1m2 0h2m1 0h2m1 0h1m3 0h1m3 0h2m2 0h1m3 0h1m3 0h1m1 0h1m1 0h1M1 22.5h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m3 0h1m1 0h2m1 0h1m1 0h1m1 0h1m3 0h3m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1M0 23.5h1m3 0h1m3 0h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m3 0h3m5 0h3m1 0h1m3 0h4M0 24.5h3m1 0h5m1 0h1m1 0h1m2 0h3m1 0h6m3 0h1m3 0h3m1 0h5M2 25.5h1m2 0h1m2 0h2m2 0h6m1 0h2m2 0h2m1 0h1m2 0h2m2 0h1m2 0h1m1 0h3M0 26.5h2m2 0h1m1 0h1m1 0h1m1 0h6m1 0h2m1 0h1m1 0h1m2 0h2m1 0h1m3 0h1m2 0h4m1 0h3M1 27.5h2m4 0h2m3 0h4m1 0h2m2 0h2m1 0h2m1 0h2m1 0h2m1 0h5m1 0h2m3 0h1M1 28.5h1m3 0h2m5 0h1m3 0h2m1 0h1m2 0h1m1 0h5m1 0h1m4 0h1m1 0h6M1 29.5h1m3 0h1m7 0h2m5 0h4m2 0h3m1 0h2m3 0h1m3 0h3m1 0h2M0 30.5h3m1 0h3m3 0h1m1 0h3m1 0h3m2 0h1m1 0h4m5 0h1m1 0h2m1 0h5m2 0h1M3 31.5h3m1 0h1m3 0h2m1 0h2m1 0h5m5 0h2m1 0h2m1 0h1m2 0h2m2 0h1m1 0h1m1 0h1M1 32.5h1m1 0h2m1 0h5m1 0h2m2 0h1m2 0h2m1 0h3m1 0h1m1 0h2m1 0h1m2 0h3m1 0h3M0 33.5h3m2 0h1m1 0h1m2 0h2m1 0h2m1 0h7m1 0h3m1 0h7m2 0h3m1 0h1M4 34.5h1m1 0h1m3 0h2m2 0h1m2 0h5m5 0h1m1 0h1m1 0h1m1 0h4m5 0h3M1 35.5h4m3 0h3m2 0h1m2 0h3m2 0h2m1 0h2m1 0h2m2 0h1m1 0h2m2 0h1m1 0h3M0 36.5h1m2 0h2m1 0h2m4 0h2m2 0h2m2 0h5m1 0h2m2 0h1m3 0h7m1 0h3M8 37.5h1m2 0h1m2 0h4m2 0h1m3 0h2m1 0h1m1 0h1m2 0h1m1 0h3m3 0h2M0 38.5h7m2 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h2m1 0h2M0 39.5h1m5 0h1m4 0h1m4 0h1m1 0h1m1 0h1m3 0h1m2 0h1m1 0h1m3 0h1m1 0h2m3 0h1m1 0h3M0 40.5h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m1 0h9m3 0h5m2 0h6m2 0h1M0 41.5h1m1 0h3m1 0h1m1 0h5m2 0h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h2m1 0h2m1 0h4m2 0h3M0 42.5h1m1 0h3m1 0h1m2 0h2m1 0h1m1 0h2m4 0h1m1 0h4m1 0h3m2 0h1m2 0h1m1 0h1m2 0h5M0 43.5h1m5 0h1m1 0h1m1 0h1m1 0h7m1 0h1m3 0h1m1 0h1m3 0h2m3 0h2m1 0h4m1 0h2M0 44.5h7m1 0h4m2 0h1m1 0h2m4 0h2m3 0h1m1 0h4m1 0h1m1 0h3m2 0h1<!--vb:45-->",
+        "seriesSlug": null,
+        "startDate": "2027-01-03",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_5FUTXW",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-kookay-claptone-0",
+            "isTable": false,
+            "name": "Early Bird",
+            "price": 850,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-kookay-claptone-table-d",
+            "isTable": true,
+            "maxGuests": 6,
+            "name": "D Table",
+            "price": 40000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-kookay-claptone-table-c",
+            "isTable": true,
+            "maxGuests": 6,
+            "name": "C Table",
+            "price": 60000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-kookay-claptone-table-b",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "B Table",
+            "price": 80000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-kookay-claptone-table-a",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "A Table",
+            "price": 120000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-kookay-claptone-table-bs",
+            "isTable": true,
+            "maxGuests": 10,
+            "name": "BS Table",
+            "price": 160000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          }
+        ],
+        "time": "17:00 - 01:00",
+        "url": "https://xceed.me/en/tulum/event/claptone-kookay/256805/channel/tulum-bible",
+        "venueName": "Kōokay Tulum",
+        "venueSlug": "kookay-tulum",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57c5276d53kyspzkm0md7rvcd8mkqkb",
+      "lastUpdated": "2026-12-22T04:18:34.522Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Claptone Behind the Mask at Kōokay</h2>\n<p>Claptone headlines Kōokay Tulum on Sunday, January 3, at the beach club at km 7.5 on the Tulum–Boca Paila road. The night runs from 5 pm to 1 am, so it starts in daylight and carries through to the early hours. The masked house figure is known for a deep, melodic groove and a long run of Clapcast mixes. On a beach floor between the jungle and the sea, that sound fits a room that opens while there is still light over the water. Early bird tickets start at MXN $850.</p>\n<h3>The Full Billing</h3>\n<p>Taking the top of the bill is Claptone, with Stefano Noferini, BEBBO, MAKIATO and Sandro Bianchi named alongside. That spread gives the night a long warm-up through the afternoon and into the evening before the headline set. The lineup leans house and electronic, matched to a room that opens at 5 pm. By the time the close comes at 1 am, the floor has moved through several hands. It is a full-day programme rather than a single headline hour, so there is no wrong time to arrive once the doors open.</p>\n<h3>A New Beach Club at Km 7.5</h3>\n<p>Kōokay Tulum sits between the jungle and the sea at km 7.5 on the Tulum–Boca Paila road, in the Hotel Zone. It is a new room for the 2026–27 season, running electronic music nights through the winter. The full address is Carretera Tulum - Boca Paila Km 7.5, Col. Zona Costera. Over the same stretch of weeks the venue hosts Cocoon's season opener with Magda and a New Year's Eve set from Dixon, so this one lands in strong company. Starting at 5 pm means you catch the room in daylight and watch it shift as the evening sets in.</p>\n<h3>How to Attend</h3>\n<p>The night runs Sunday, January 3, from 5 pm to 1 am at km 7.5 on the Tulum–Boca Paila road. Early bird tickets start at MXN $850 and prices rise as those release, so the earlier tier is the one to take. Arrive near the 5 pm open if you want the daylight stretch and the full run through the lineup across the evening. Book ahead rather than counting on the door, since beach-floor capacity is limited. Secure your spot through the buy button on this page.</p>",
+          "description": "Masked house producer Claptone headlines Kōokay Tulum's beach floor, with Stefano Noferini, BEBBO, MAKIATO and Sandro Bianchi across an eight-hour bill.",
+          "hubBlurb": "<p><strong>Claptone plays Kōokay Tulum on January 3.</strong> The masked house producer behind the long-running Clapcast mixes headlines Kōokay's beach floor at km 7.5, with Stefano Noferini, BEBBO, MAKIATO and Sandro Bianchi filling the bill across an eight-hour run that opens in daylight.</p><p><strong>Date:</strong> Sunday, January 3, 2027, from 5:00 PM<br><strong>Lineup:</strong> CLAPTONE, STEFANO NOFERINI, BEBBO, MAKIATO, SANDRO BIANCHI<br><strong>Tickets:</strong> Early Bird MXN $850<br><strong>Tables:</strong> From MXN $40,000<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Claptone",
+          "slug": "claptone-kookay-tulum-2027",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Claptone, Behind the Mask, en Kōokay</h2>\n<p>Claptone encabeza el cartel de Kōokay Tulum el domingo 3 de enero, en el beach club, situado en el km 7,5 de la carretera Tulum–Boca Paila. La noche se prolongará desde las 17:00 hasta la 01:00, por lo que comenzará a la luz del día y se prolongará hasta la madrugada. Esta figura enmascarada del house es conocida por su groove profundo y melódico y por su larga serie de mezclas Clapcast. En una pista de baile junto a la playa, entre la selva y el mar, ese sonido encaja a la perfección en un espacio que se abre mientras aún hay luz sobre el agua. Las entradas anticipadas cuestan a partir de 850 MXN.</p>\n<h3>El cartel completo</h3>\n<p>Encabezando el cartel está Claptone, junto a Stefano Noferini, BEBBO, MAKIATO y Sandro Bianchi. Este elenco garantiza una larga sesión de calentamiento durante toda la tarde y hasta bien entrada la noche, antes de la sesión estelar. El cartel se inclina hacia el house y la música electrónica, en consonancia con una sala que abre a las 17:00. Para cuando llega el cierre, a la 01:00, la pista ya ha pasado por varias manos. Se trata de un programa de día completo, más que de una sola hora de actuación estelar, por lo que no hay un mal momento para llegar una vez que se abran las puertas.</p>\n<h3>Un nuevo Beach Club en el km 7,5</h3>\n<p>Kōokay Tulum se encuentra entre la selva y el mar, en el km 7,5 de la carretera Tulum–Boca Paila, en la Zona Hotelera. Se trata de un nuevo local para la temporada 2026–27, que ofrecerá noches de música electrónica durante todo el invierno. La dirección completa es Carretera Tulum - Boca Paila, km 7,5, Col. Zona Costera. Durante esas mismas semanas, el local acoge la inauguración de la temporada de Cocoon con Magda y una sesión de Nochevieja a cargo de Dixon, así que este evento se presenta en buena compañía. Al empezar a las 17:00 h, podrás disfrutar del local a la luz del día y ver cómo va cambiando a medida que cae la noche.</p>\n<h3>Cómo asistir</h3>\n<p>La noche tendrá lugar el domingo 3 de enero, de las 17:00 a la 01:00, en el km 7,5 de la carretera Tulum–Boca Paila. Las entradas anticipadas cuestan a partir de 850 MXN y los precios suben a medida que se van poniendo a la venta, así que lo mejor es hacerse con las de la primera tanda. Llega cerca de las 17:00 h, cuando abre, si quieres disfrutar de la luz del día y de todo el cartel a lo largo de la noche. Reserva con antelación en lugar de esperar a comprar en taquilla, ya que el aforo de la zona de la playa es limitado. Asegúrate tu plaza a través del botón de compra de esta página.</p>",
+          "description": "El productor de house Claptone, que actúa enmascarado, encabeza el cartel de la pista de playa de Kōokay Tulum, junto a Stefano Noferini, BEBBO, MAKIATO y Sandro Bianchi, en una sesión de ocho horas.",
+          "hubBlurb": "<p><strong>Claptone actuará en Kōokay Tulum el 3 de enero.</strong> El productor de house enmascarado, responsable de las mezclas de Clapcast, que llevan ya mucho tiempo en antena, encabeza el cartel de la pista de playa de Kōokay, en el km 7,5, junto a Stefano Noferini, BEBBO, MAKIATO y Sandro Bianchi, que completan el cartel en una sesión de ocho horas que comenzará a la luz del día.</p><p><strong>Fecha:</strong> domingo, 3 de enero de 2027, a partir de las 17:00<br><strong>Cartel:</strong> CLAPTONE, STEFANO NOFERINI, BEBBO, MAKIATO, SANDRO BIANCHI<br><strong>Entradas:</strong> Venta anticipada: 850 MXN<br><strong>Mesas:</strong> a partir de 40 000 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Claptone",
+          "slug": "claptone-kookay-tulum-2027",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
