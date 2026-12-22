@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T19:16:45.611Z",
+  "syncedAt": "2026-12-22T19:17:09.891Z",
   "citySlug": "tulum",
   "transport-routes": [
     {
@@ -1370,6 +1370,648 @@
           "name": "Hourly Service",
           "slug": "servicio-por-hora",
           "summary": "Chofer privado por hora en Tulum — cenotes, cenas y días de varias paradas con tarifa fija por hora (máx. 25 km redondos por hora)."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "165 km",
+        "duration": "~2 h 15 min",
+        "fromLocation": "Tulum Airport",
+        "images": [],
+        "toLocation": "Cancún Hotel Zone",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "5800"
+              },
+              {
+                "kind": "arrival",
+                "price": "3000"
+              },
+              {
+                "kind": "departure",
+                "price": "2800"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$3,000 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "6000"
+              },
+              {
+                "kind": "arrival",
+                "price": "3100"
+              },
+              {
+                "kind": "departure",
+                "price": "2900"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$3,100 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "7400"
+              },
+              {
+                "kind": "arrival",
+                "price": "3800"
+              },
+              {
+                "kind": "departure",
+                "price": "3600"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$3,800 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "8400"
+              },
+              {
+                "kind": "arrival",
+                "price": "4300"
+              },
+              {
+                "kind": "departure",
+                "price": "4100"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$4,300 MXN",
+            "vehicleId": "mh74686mztvpnyfst2vyj78a958ar5nr"
+          }
+        ]
+      },
+      "convexId": "md7dtwyhdd7j5pgzt4ncpb5z9x8grh5p",
+      "lastUpdated": "2026-10-22T02:43:48.404Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>From Tulum International Airport (TQO) to the Cancún Hotel Zone is about 165 km, around 2 h 15 min. Your driver meets you at arrivals and drops you at your hotel, villa or condo door.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Door-to-door service with a fixed, all-in rate</li><li>Flight tracking: your driver adjusts to delays at no extra cost</li><li>Meet &amp; greet at arrivals with your name sign</li><li>Child seats and extra stops available on request</li></ul><h2>Pricing</h2><p>Rates below are per vehicle, not per person. Pick the size that fits your group. Round-trip bookings lock in the return at a combined rate, and every price is final: no fuel surcharges, tolls or waiting fees.</p><h2>Good to know</h2><p>This is a long run up Highway 307; for departures from Cancún, allow the full drive time plus extra in high season.</p>",
+          "name": "Tulum Airport → Cancún Hotel Zone",
+          "slug": "tulum-airport-to-cancun-hotel-zone",
+          "summary": "Private transfer from Tulum Airport (TQO) to Cancún Hotel Zone: fixed rates the length of Kukulcán Boulevard, door-to-door. Flight tracking included."
+        },
+        "es": {
+          "body": "<h2>Sobre este traslado</h2><p>Del Aeropuerto Internacional de Tulum (TQO) a la Zona Hotelera de Cancún son unos 165 km, alrededor de 2 h 15 min. Tu chofer te recibe en llegadas y te deja en la puerta de tu hotel, villa o condominio.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Servicio puerta a puerta con tarifa fija, todo incluido</li><li>Monitoreo de vuelo: tu chofer se ajusta a retrasos sin costo extra</li><li>Recibimiento en llegadas con letrero con tu nombre</li><li>Sillas para niños y paradas adicionales disponibles a solicitud</li></ul><h2>Tarifas</h2><p>Las tarifas son por vehículo, no por persona. Elige el tamaño según tu grupo. Reservar viaje redondo asegura el regreso con tarifa combinada, y cada precio es final: sin cargos de gasolina, casetas ni tiempos de espera.</p><h2>Bueno saber</h2><p>Es un trayecto largo por la carretera 307; para salidas desde Cancún, considera el tiempo completo de manejo y algo extra en temporada alta.</p>",
+          "name": "Tulum Airport → Cancún Hotel Zone",
+          "slug": "aeropuerto-tulum-a-zona-hotelera-cancun",
+          "summary": "Traslado privado del Aeropuerto de Tulum (TQO) a Cancún Hotel Zone: tarifa fija a lo largo del Boulevard Kukulcán, puerta a puerta. Incluye monitoreo de vuelo."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "55 km",
+        "duration": "~45 min",
+        "fromLocation": "Cancún Airport",
+        "images": [],
+        "toLocation": "Playa del Carmen",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3100"
+              },
+              {
+                "kind": "arrival",
+                "price": "1700"
+              },
+              {
+                "kind": "departure",
+                "price": "1400"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,700 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3400"
+              },
+              {
+                "kind": "arrival",
+                "price": "1800"
+              },
+              {
+                "kind": "departure",
+                "price": "1600"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,800 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "4800"
+              },
+              {
+                "kind": "arrival",
+                "price": "2500"
+              },
+              {
+                "kind": "departure",
+                "price": "2300"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,500 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "5500"
+              },
+              {
+                "kind": "arrival",
+                "price": "2900"
+              },
+              {
+                "kind": "departure",
+                "price": "2600"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,900 MXN",
+            "vehicleId": "mh74686mztvpnyfst2vyj78a958ar5nr"
+          }
+        ]
+      },
+      "convexId": "md75k1fhhm5p325204a0qcn6rn8grzfc",
+      "lastUpdated": "2026-10-22T02:43:48.404Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>From Cancún International Airport (CUN) to Playa del Carmen, from Quinta Avenida to Playacar is about 55 km, around 45 min. Your driver meets you at arrivals and drops you at your hotel, villa or condo door.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Door-to-door service with a fixed, all-in rate</li><li>Flight tracking: your driver adjusts to delays at no extra cost</li><li>Meet &amp; greet at arrivals with your name sign</li><li>Child seats and extra stops available on request</li></ul><h2>Pricing</h2><p>Rates below are per vehicle, not per person. Pick the size that fits your group. Round-trip bookings lock in the return at a combined rate, and every price is final: no fuel surcharges, tolls or waiting fees.</p><h2>Good to know</h2><p>Quinta Avenida is pedestrian-only, so hotels on it are dropped at the nearest cross street; your driver will walk you to the corner.</p>",
+          "name": "Cancún Airport → Playa del Carmen",
+          "slug": "cancun-airport-to-playa-del-carmen",
+          "summary": "Private transfer from Cancún Airport (CUN) to Playa del Carmen: fixed rates to your hotel, condo or Playacar resort, door-to-door. Flight tracking included."
+        },
+        "es": {
+          "body": "<h2>Sobre este traslado</h2><p>Del Aeropuerto Internacional de Cancún (CUN) a Playa del Carmen, desde la Quinta Avenida hasta Playacar son unos 55 km, alrededor de 45 min. Tu chofer te recibe en llegadas y te deja en la puerta de tu hotel, villa o condominio.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Servicio puerta a puerta con tarifa fija, todo incluido</li><li>Monitoreo de vuelo: tu chofer se ajusta a retrasos sin costo extra</li><li>Recibimiento en llegadas con letrero con tu nombre</li><li>Sillas para niños y paradas adicionales disponibles a solicitud</li></ul><h2>Tarifas</h2><p>Las tarifas son por vehículo, no por persona. Elige el tamaño según tu grupo. Reservar viaje redondo asegura el regreso con tarifa combinada, y cada precio es final: sin cargos de gasolina, casetas ni tiempos de espera.</p><h2>Bueno saber</h2><p>La Quinta Avenida es peatonal, así que los hoteles sobre ella se atienden en la calle más cercana; tu chofer te acompaña a la esquina.</p>",
+          "name": "Cancún Airport → Playa del Carmen",
+          "slug": "aeropuerto-cancun-a-playa-del-carmen",
+          "summary": "Traslado privado del Aeropuerto de Cancún (CUN) a Playa del Carmen: tarifa fija a tu hotel, condominio o resort en Playacar, puerta a puerta. Incluye monitoreo de vuelo."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "80 km",
+        "duration": "~1 h",
+        "fromLocation": "Cancún Airport",
+        "images": [],
+        "toLocation": "Puerto Aventuras",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3600"
+              },
+              {
+                "kind": "arrival",
+                "price": "1900"
+              },
+              {
+                "kind": "departure",
+                "price": "1700"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,900 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3800"
+              },
+              {
+                "kind": "arrival",
+                "price": "2000"
+              },
+              {
+                "kind": "departure",
+                "price": "1800"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,000 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "5300"
+              },
+              {
+                "kind": "arrival",
+                "price": "2800"
+              },
+              {
+                "kind": "departure",
+                "price": "2500"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,800 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "6000"
+              },
+              {
+                "kind": "arrival",
+                "price": "3100"
+              },
+              {
+                "kind": "departure",
+                "price": "2900"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$3,100 MXN",
+            "vehicleId": "mh74686mztvpnyfst2vyj78a958ar5nr"
+          }
+        ]
+      },
+      "convexId": "md7e12n1hh2xn4jx3krmgmy7bn8gsfyy",
+      "lastUpdated": "2026-10-22T02:43:48.404Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>From Cancún International Airport (CUN) to Puerto Aventuras' gated marina community is about 80 km, around 1 h. Your driver meets you at arrivals and drops you at your hotel, villa or condo door.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Door-to-door service with a fixed, all-in rate</li><li>Flight tracking: your driver adjusts to delays at no extra cost</li><li>Meet &amp; greet at arrivals with your name sign</li><li>Child seats and extra stops available on request</li></ul><h2>Pricing</h2><p>Rates below are per vehicle, not per person. Pick the size that fits your group. Round-trip bookings lock in the return at a combined rate, and every price is final: no fuel surcharges, tolls or waiting fees.</p><h2>Good to know</h2><p>Puerto Aventuras is gated: have your hotel, condo or marina name handy for the guard at the entrance. Your driver will handle the rest.</p>",
+          "name": "Cancún Airport → Puerto Aventuras",
+          "slug": "cancun-airport-to-puerto-aventuras",
+          "summary": "Private transfer from Cancún Airport (CUN) to Puerto Aventuras: fixed rates to the marina, resorts or condos, door-to-door. Flight tracking included."
+        },
+        "es": {
+          "body": "<h2>Sobre este traslado</h2><p>Del Aeropuerto Internacional de Cancún (CUN) a la comunidad cerrada con marina de Puerto Aventuras son unos 80 km, alrededor de 1 h. Tu chofer te recibe en llegadas y te deja en la puerta de tu hotel, villa o condominio.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Servicio puerta a puerta con tarifa fija, todo incluido</li><li>Monitoreo de vuelo: tu chofer se ajusta a retrasos sin costo extra</li><li>Recibimiento en llegadas con letrero con tu nombre</li><li>Sillas para niños y paradas adicionales disponibles a solicitud</li></ul><h2>Tarifas</h2><p>Las tarifas son por vehículo, no por persona. Elige el tamaño según tu grupo. Reservar viaje redondo asegura el regreso con tarifa combinada, y cada precio es final: sin cargos de gasolina, casetas ni tiempos de espera.</p><h2>Bueno saber</h2><p>Puerto Aventuras es privado: ten a la mano el nombre de tu hotel, condominio o marina para el guardia de la entrada. Tu chofer se encarga del resto.</p>",
+          "name": "Cancún Airport → Puerto Aventuras",
+          "slug": "aeropuerto-cancun-a-puerto-aventuras",
+          "summary": "Traslado privado del Aeropuerto de Cancún (CUN) a Puerto Aventuras: tarifa fija a la marina, los resorts o condominios, puerta a puerta. Incluye monitoreo de vuelo."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "88 km",
+        "duration": "~1 h 5 min",
+        "fromLocation": "Cancún Airport",
+        "images": [],
+        "toLocation": "Xpu-Ha",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3800"
+              },
+              {
+                "kind": "arrival",
+                "price": "2000"
+              },
+              {
+                "kind": "departure",
+                "price": "1800"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,000 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "4100"
+              },
+              {
+                "kind": "arrival",
+                "price": "2200"
+              },
+              {
+                "kind": "departure",
+                "price": "1900"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,200 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "5500"
+              },
+              {
+                "kind": "arrival",
+                "price": "2900"
+              },
+              {
+                "kind": "departure",
+                "price": "2600"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,900 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "6200"
+              },
+              {
+                "kind": "arrival",
+                "price": "3200"
+              },
+              {
+                "kind": "departure",
+                "price": "3000"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$3,200 MXN",
+            "vehicleId": "mh74686mztvpnyfst2vyj78a958ar5nr"
+          }
+        ]
+      },
+      "convexId": "md73kjp52kctayhwghyn20q21s8gs8pj",
+      "lastUpdated": "2026-10-22T02:43:48.404Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>From Cancún International Airport (CUN) to Xpu-Ha, the long white-sand beach between Akumal and Puerto Aventuras is about 88 km, around 1 h 5 min. Your driver meets you at arrivals and drops you at your hotel, villa or condo door.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Door-to-door service with a fixed, all-in rate</li><li>Flight tracking: your driver adjusts to delays at no extra cost</li><li>Meet &amp; greet at arrivals with your name sign</li><li>Child seats and extra stops available on request</li></ul><h2>Pricing</h2><p>Rates below are per vehicle, not per person. Pick the size that fits your group. Round-trip bookings lock in the return at a combined rate, and every price is final: no fuel surcharges, tolls or waiting fees.</p><h2>Good to know</h2><p>Most Xpu-Ha resorts and beach clubs sit on their own access roads off Highway 307; have your hotel name ready.</p>",
+          "name": "Cancún Airport → Xpu-Ha",
+          "slug": "cancun-airport-to-xpu-ha",
+          "summary": "Private transfer from Cancún Airport (CUN) to Xpu-Ha: fixed rates to your resort or beach club, door-to-door. Flight tracking included."
+        },
+        "es": {
+          "body": "<h2>Sobre este traslado</h2><p>Del Aeropuerto Internacional de Cancún (CUN) a Xpu-Ha, la larga playa de arena blanca entre Akumal y Puerto Aventuras son unos 88 km, alrededor de 1 h 5 min. Tu chofer te recibe en llegadas y te deja en la puerta de tu hotel, villa o condominio.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Servicio puerta a puerta con tarifa fija, todo incluido</li><li>Monitoreo de vuelo: tu chofer se ajusta a retrasos sin costo extra</li><li>Recibimiento en llegadas con letrero con tu nombre</li><li>Sillas para niños y paradas adicionales disponibles a solicitud</li></ul><h2>Tarifas</h2><p>Las tarifas son por vehículo, no por persona. Elige el tamaño según tu grupo. Reservar viaje redondo asegura el regreso con tarifa combinada, y cada precio es final: sin cargos de gasolina, casetas ni tiempos de espera.</p><h2>Bueno saber</h2><p>La mayoría de los resorts y clubes de playa de Xpu-Ha tienen su propio acceso desde la carretera 307; ten a la mano el nombre de tu hotel.</p>",
+          "name": "Cancún Airport → Xpu-Ha",
+          "slug": "aeropuerto-cancun-a-xpu-ha",
+          "summary": "Traslado privado del Aeropuerto de Cancún (CUN) a Xpu-Ha: tarifa fija a tu resort o club de playa, puerta a puerta. Incluye monitoreo de vuelo."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "100 km",
+        "duration": "~1 h 15 min",
+        "fromLocation": "Cancún Airport",
+        "images": [],
+        "toLocation": "Akumal",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "4100"
+              },
+              {
+                "kind": "arrival",
+                "price": "2200"
+              },
+              {
+                "kind": "departure",
+                "price": "1900"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,200 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "4300"
+              },
+              {
+                "kind": "arrival",
+                "price": "2300"
+              },
+              {
+                "kind": "departure",
+                "price": "2000"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,300 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "5800"
+              },
+              {
+                "kind": "arrival",
+                "price": "3000"
+              },
+              {
+                "kind": "departure",
+                "price": "2800"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$3,000 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "6500"
+              },
+              {
+                "kind": "arrival",
+                "price": "3400"
+              },
+              {
+                "kind": "departure",
+                "price": "3100"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$3,400 MXN",
+            "vehicleId": "mh74686mztvpnyfst2vyj78a958ar5nr"
+          }
+        ]
+      },
+      "convexId": "md72yt552xcdb3fe2nc9fm5gqs8gs2tp",
+      "lastUpdated": "2026-10-22T02:43:48.404Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>From Cancún International Airport (CUN) to Akumal, the bay known for snorkeling with sea turtles is about 100 km, around 1 h 15 min. Your driver meets you at arrivals and drops you at your hotel, villa or condo door.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Door-to-door service with a fixed, all-in rate</li><li>Flight tracking: your driver adjusts to delays at no extra cost</li><li>Meet &amp; greet at arrivals with your name sign</li><li>Child seats and extra stops available on request</li></ul><h2>Pricing</h2><p>Rates below are per vehicle, not per person. Pick the size that fits your group. Round-trip bookings lock in the return at a combined rate, and every price is final: no fuel surcharges, tolls or waiting fees.</p><h2>Good to know</h2><p>Akumal has several separate areas (the main bay, Half Moon Bay and Jade Bay); tell us which one so your driver goes straight to your door.</p>",
+          "name": "Cancún Airport → Akumal",
+          "slug": "cancun-airport-to-akumal",
+          "summary": "Private transfer from Cancún Airport (CUN) to Akumal: fixed rates to the bay, Half Moon Bay or your resort, door-to-door. Flight tracking included."
+        },
+        "es": {
+          "body": "<h2>Sobre este traslado</h2><p>Del Aeropuerto Internacional de Cancún (CUN) a Akumal, la bahía conocida por nadar con tortugas marinas son unos 100 km, alrededor de 1 h 15 min. Tu chofer te recibe en llegadas y te deja en la puerta de tu hotel, villa o condominio.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Servicio puerta a puerta con tarifa fija, todo incluido</li><li>Monitoreo de vuelo: tu chofer se ajusta a retrasos sin costo extra</li><li>Recibimiento en llegadas con letrero con tu nombre</li><li>Sillas para niños y paradas adicionales disponibles a solicitud</li></ul><h2>Tarifas</h2><p>Las tarifas son por vehículo, no por persona. Elige el tamaño según tu grupo. Reservar viaje redondo asegura el regreso con tarifa combinada, y cada precio es final: sin cargos de gasolina, casetas ni tiempos de espera.</p><h2>Bueno saber</h2><p>Akumal tiene varias zonas (la bahía principal, Media Luna y Jade Bay); dinos cuál para que tu chofer llegue directo a tu puerta.</p>",
+          "name": "Cancún Airport → Akumal",
+          "slug": "aeropuerto-cancun-a-akumal",
+          "summary": "Traslado privado del Aeropuerto de Cancún (CUN) a Akumal: tarifa fija a la bahía, Media Luna o tu resort, puerta a puerta. Incluye monitoreo de vuelo."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "25 km",
+        "duration": "~25 min",
+        "fromLocation": "Tulum Centro",
+        "images": [],
+        "toLocation": "Akumal",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "1800"
+              },
+              {
+                "kind": "one-way",
+                "price": "1000"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,000 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "2100"
+              },
+              {
+                "kind": "one-way",
+                "price": "1100"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,100 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "2900"
+              },
+              {
+                "kind": "one-way",
+                "price": "1600"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,600 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3200"
+              },
+              {
+                "kind": "one-way",
+                "price": "1700"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,700 MXN",
+            "vehicleId": "mh70jq1nc6vxh3rcv1jzyhzvv98artr1"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3200"
+              },
+              {
+                "kind": "one-way",
+                "price": "1700"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,700 MXN",
+            "vehicleId": "mh74686mztvpnyfst2vyj78a958ar5nr"
+          }
+        ]
+      },
+      "convexId": "md738jmkyf11vk9c7w4s3akqfh8gs83d",
+      "lastUpdated": "2026-10-22T16:49:42.948Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>From Tulum Centro north to Akumal is about 25 km, around 25 min. Common for snorkeling with the sea turtles in Akumal Bay, Half Moon Bay and Jade Bay, and for stays at the resorts around them.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Door-to-door service with a fixed, all-in rate</li><li>Child seats and extra stops available on request</li></ul><h2>Pricing</h2><p>Rates below are per vehicle, not per person. Pick the size that fits your group. Round-trip bookings lock in the return at a combined rate, and every price is final: no fuel surcharges, tolls or waiting fees.</p><h2>Good to know</h2><p>Akumal has several separate areas off Highway 307; tell us your hotel or which bay so your driver goes straight to your door.</p>",
+          "name": "Tulum Centro → Akumal",
+          "slug": "tulum-centro-to-akumal",
+          "summary": "Private transfer from Tulum Centro to Akumal: fixed rates to the bay, Half Moon Bay or your resort, door-to-door."
+        },
+        "es": {
+          "body": "<h2>Sobre este traslado</h2><p>De Tulum Centro al norte hasta Akumal son unos 25 km, alrededor de 25 min. Común para nadar con tortugas marinas en la bahía de Akumal, Media Luna y Jade Bay, y para hospedarse en los resorts de alrededor.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Servicio puerta a puerta con tarifa fija, todo incluido</li><li>Sillas para niños y paradas adicionales disponibles a solicitud</li></ul><h2>Tarifas</h2><p>Las tarifas son por vehículo, no por persona. Elige el tamaño según tu grupo. Reservar viaje redondo asegura el regreso con tarifa combinada, y cada precio es final: sin cargos de gasolina, casetas ni tiempos de espera.</p><h2>Bueno saber</h2><p>Akumal tiene varias zonas separadas sobre la carretera 307; dinos tu hotel o qué bahía para que tu chofer llegue directo a tu puerta.</p>",
+          "name": "Tulum Centro → Akumal",
+          "slug": "tulum-centro-a-akumal",
+          "summary": "Traslado privado de Tulum Centro a Akumal: tarifa fija a la bahía, Media Luna o tu resort, puerta a puerta."
         }
       }
     },
