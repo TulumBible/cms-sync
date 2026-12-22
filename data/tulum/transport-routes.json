@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T19:17:09.891Z",
+  "syncedAt": "2026-12-22T19:18:23.067Z",
   "citySlug": "tulum",
   "transport-routes": [
     {
@@ -1370,6 +1370,113 @@
           "name": "Hourly Service",
           "slug": "servicio-por-hora",
           "summary": "Chofer privado por hora en Tulum — cenotes, cenas y días de varias paradas con tarifa fija por hora (máx. 25 km redondos por hora)."
+        }
+      }
+    },
+    {
+      "base": {
+        "distance": "60 km",
+        "duration": "~50 min",
+        "fromLocation": "Tulum Airport",
+        "images": [],
+        "toLocation": "Akumal",
+        "vehicleOptions": [
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3600"
+              },
+              {
+                "kind": "arrival",
+                "price": "1900"
+              },
+              {
+                "kind": "departure",
+                "price": "1700"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$1,900 MXN",
+            "vehicleId": "mh7dq9s851gqkgc40ctbfvas6s8arj8n"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "3800"
+              },
+              {
+                "kind": "arrival",
+                "price": "2000"
+              },
+              {
+                "kind": "departure",
+                "price": "1800"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,000 MXN",
+            "vehicleId": "mh70ng1qnn1k4x2c8xgeewxebh8asq3r"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "4800"
+              },
+              {
+                "kind": "arrival",
+                "price": "2500"
+              },
+              {
+                "kind": "departure",
+                "price": "2300"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$2,500 MXN",
+            "vehicleId": "mh72ab4495ym9hrccgkxtq86jx8ar0pt"
+          },
+          {
+            "fares": [
+              {
+                "kind": "round-trip",
+                "price": "5800"
+              },
+              {
+                "kind": "arrival",
+                "price": "3000"
+              },
+              {
+                "kind": "departure",
+                "price": "2800"
+              }
+            ],
+            "note": null,
+            "noteEs": null,
+            "price": "$3,000 MXN",
+            "vehicleId": "mh74686mztvpnyfst2vyj78a958ar5nr"
+          }
+        ]
+      },
+      "convexId": "md7eprvfcsxs017bc6ar9qjpmn8gsfhy",
+      "lastUpdated": "2026-10-22T02:43:48.404Z",
+      "locales": {
+        "en": {
+          "body": "<h2>About this transfer</h2><p>From Tulum International Airport (TQO) to Akumal, the bay known for snorkeling with sea turtles is about 60 km, around 50 min. Your driver meets you at arrivals and drops you at your hotel, villa or condo door.</p><h2>What's included</h2><ul><li>Private, air-conditioned vehicle, never shared</li><li>Door-to-door service with a fixed, all-in rate</li><li>Flight tracking: your driver adjusts to delays at no extra cost</li><li>Meet &amp; greet at arrivals with your name sign</li><li>Child seats and extra stops available on request</li></ul><h2>Pricing</h2><p>Rates below are per vehicle, not per person. Pick the size that fits your group. Round-trip bookings lock in the return at a combined rate, and every price is final: no fuel surcharges, tolls or waiting fees.</p><h2>Good to know</h2><p>Akumal has several separate areas (the main bay, Half Moon Bay and Jade Bay); tell us which one so your driver goes straight to your door.</p>",
+          "name": "Tulum Airport → Akumal",
+          "slug": "tulum-airport-to-akumal",
+          "summary": "Private transfer from Tulum Airport (TQO) to Akumal: fixed rates to the bay, Half Moon Bay or your resort, door-to-door. Flight tracking included."
+        },
+        "es": {
+          "body": "<h2>Sobre este traslado</h2><p>Del Aeropuerto Internacional de Tulum (TQO) a Akumal, la bahía conocida por nadar con tortugas marinas son unos 60 km, alrededor de 50 min. Tu chofer te recibe en llegadas y te deja en la puerta de tu hotel, villa o condominio.</p><h2>Qué incluye</h2><ul><li>Vehículo privado con aire acondicionado, nunca compartido</li><li>Servicio puerta a puerta con tarifa fija, todo incluido</li><li>Monitoreo de vuelo: tu chofer se ajusta a retrasos sin costo extra</li><li>Recibimiento en llegadas con letrero con tu nombre</li><li>Sillas para niños y paradas adicionales disponibles a solicitud</li></ul><h2>Tarifas</h2><p>Las tarifas son por vehículo, no por persona. Elige el tamaño según tu grupo. Reservar viaje redondo asegura el regreso con tarifa combinada, y cada precio es final: sin cargos de gasolina, casetas ni tiempos de espera.</p><h2>Bueno saber</h2><p>Akumal tiene varias zonas (la bahía principal, Media Luna y Jade Bay); dinos cuál para que tu chofer llegue directo a tu puerta.</p>",
+          "name": "Tulum Airport → Akumal",
+          "slug": "aeropuerto-tulum-a-akumal",
+          "summary": "Traslado privado del Aeropuerto de Tulum (TQO) a Akumal: tarifa fija a la bahía, Media Luna o tu resort, puerta a puerta. Incluye monitoreo de vuelo."
         }
       }
     },
