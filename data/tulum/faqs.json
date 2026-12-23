@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T04:28:02.137Z",
+  "syncedAt": "2026-12-23T05:16:45.154Z",
   "citySlug": "tulum",
   "faqs": [
     {
@@ -11439,6 +11439,94 @@
         "es": {
           "answer": "Sí. ODEA comparte su playa privada con el UMusic Hotel Tulum, un establecimiento de 52 habitaciones que cuenta con cinco villas privadas. Las habitaciones, las suites y las estancias se reservan por separado en la propia página web del hotel.",
           "name": "¿Forma parte ODEA de un hotel?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "eventType"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "zamna-on-the-beach-dates"
+      },
+      "convexId": "k575gmh44k31c4arhs95bpmmxx8mmjzx",
+      "lastUpdated": "2026-12-23T05:10:35.662Z",
+      "locales": {
+        "en": {
+          "answer": "<p>The 2026–2027 season runs from December 27, 2026 to January 15, 2027 at Odea, on Tulum Beach. There is a party on most nights, usually from 6 PM to 1 AM. A few dates are still to be announced.</p>",
+          "name": "When is Zamna On The Beach in Tulum?"
+        },
+        "es": {
+          "answer": "<p>La temporada 2026–2027 va del 27 de diciembre de 2026 al 15 de enero de 2027 en Odea, en la playa de Tulum. Hay fiesta casi todas las noches, normalmente de 18:00 a 01:00. Algunas fechas siguen por anunciarse.</p>",
+          "name": "¿Cuándo es Zamna On The Beach en Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "eventType"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "zamna-on-the-beach-tickets"
+      },
+      "convexId": "k571ysqenpr3rnqrcyf99cyn2d8mm449",
+      "lastUpdated": "2026-12-23T05:13:56.984Z",
+      "locales": {
+        "en": {
+          "answer": "<p>General admission has started from USD $52 with fees on recent dates, and USD $75 to $87 on most nights. Prices rise as each release sells out, so check the date you want. Tickets are sold online through the button on each event page.</p>",
+          "name": "How much are Zamna On The Beach tickets?"
+        },
+        "es": {
+          "answer": "<p>El acceso general ha empezado desde 52 USD con cargos en fechas recientes, y entre 75 y 87 USD la mayoría de las noches. Los precios suben conforme se agota cada etapa, así que revisa la fecha que te interesa. Los boletos se compran en línea con el botón de cada evento.</p>",
+          "name": "¿Cuánto cuestan los boletos de Zamna On The Beach?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "eventType"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "zamna-on-the-beach-tables"
+      },
+      "convexId": "k5732kthcdr1pbqpxsfcrvcas18mmf28",
+      "lastUpdated": "2026-12-23T05:11:00.028Z",
+      "locales": {
+        "en": {
+          "answer": "<p>There are three areas, the same every night: Backstage beside the DJ booth, Deck by the dance floor and Beach on the sand. The price depends on the night. Backstage goes from USD $6,000 to $13,000, Deck from USD $3,500 to $10,000 and Beach from USD $1,500 to $7,000. Prices include VAT, and a 15% gratuity is added. You pay 50% to confirm the table and the rest at the club on the night. Tables are booked through Tulum Bible and are subject to availability.</p>",
+          "name": "How much is a table at Zamna On The Beach?"
+        },
+        "es": {
+          "answer": "<p>Hay tres zonas, iguales todas las noches: Backstage junto a la cabina del DJ, Deck junto a la pista y Beach en la arena. El precio depende de la noche. Backstage va de 6,000 a 13,000 USD, Deck de 3,500 a 10,000 USD y Beach de 1,500 a 7,000 USD. Los precios incluyen IVA y se suma un 15% de propina. Pagas el 50% para confirmar la mesa y el resto en el club la noche del evento. Las mesas se reservan con Tulum Bible y están sujetas a disponibilidad.</p>",
+          "name": "¿Cuánto cuesta una mesa en Zamna On The Beach?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "eventType"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "zamna-on-the-beach-vs-zamna-cenote"
+      },
+      "convexId": "k5747fx9c592jzy2b366ekra298mmg3j",
+      "lastUpdated": "2026-12-23T05:11:01.397Z",
+      "locales": {
+        "en": {
+          "answer": "<p>No. Zamna On The Beach is held at Odea, on Tulum Beach. The Zamna festival nights at Zamna Cenote, in the jungle, are separate events with their own tickets and tables.</p>",
+          "name": "Is Zamna On The Beach the same as Zamna at the cenote?"
+        },
+        "es": {
+          "answer": "<p>No. Zamna On The Beach es en Odea, en la playa de Tulum. Las noches del festival Zamna en Zamna Cenote, en la selva, son eventos aparte, con sus propios boletos y mesas.</p>",
+          "name": "¿Zamna On The Beach es lo mismo que Zamna en el cenote?"
         }
       }
     }
