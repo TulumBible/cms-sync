@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T02:27:24.267Z",
+  "syncedAt": "2026-12-23T04:28:02.137Z",
   "citySlug": "tulum",
   "faqs": [
     {
@@ -11307,6 +11307,138 @@
         "es": {
           "answer": "Jangueo cambia de lugar en Tulum. Ha estado en Veleta Market, en La Veleta; en Santino, sobre la Avenida Tulum; en La Guarida y La Pizzine Tria, en Tulum Centro; en el rooftop de Xnake, en el Hotel Xkeban, y en Gitano Beach, en la zona de playa. Cada fecha dice dónde es.",
           "name": "¿Dónde es Jangueo?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "do-i-need-to-reserve-a-spot-at-odea-tulum"
+      },
+      "convexId": "k572r00zxkx0mkffn506zk5g8n8mm4g6",
+      "lastUpdated": "2026-12-23T04:26:58.807Z",
+      "locales": {
+        "en": {
+          "answer": "Reservations are recommended for beach beds, pool daybeds, cabanas and restaurant tables, and you can book through the venue page on Tulum Bible. For groups of ten or more, the events team plans the day with you.",
+          "name": "Do I need to reserve a spot at ODEA Tulum?"
+        },
+        "es": {
+          "answer": "Se recomienda reservar las tumbonas de playa, las hamacas de la piscina, las cabañas y las mesas del restaurante; puedes hacerlo a través de la página del local en Tulum Bible. Para grupos de diez personas o más, el equipo de eventos planificará la jornada contigo.",
+          "name": "¿Tengo que reservar plaza en ODEA Tulum?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "what-are-odea-s-daytime-hours"
+      },
+      "convexId": "k575x3w2sqemw8ya69wvca9h6n8mnhh3",
+      "lastUpdated": "2026-12-23T04:26:58.807Z",
+      "locales": {
+        "en": {
+          "answer": "The beach club runs 11:00 AM to 6:00 PM daily, with the day building slowly on the sand and by the pool towards sunset. On music nights the club stays open later for the ticketed programme.",
+          "name": "What are ODEA's daytime hours?"
+        },
+        "es": {
+          "answer": "El beach club abre todos los días de 11:00 a 18:00, y el ambiente va animándose poco a poco en la playa y junto a la piscina a medida que se acerca el atardecer. Las noches de música, el club permanece abierto hasta más tarde para el programa de pago.",
+          "name": "¿Cuál es el horario de atención al público de ODEA?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "what-kind-of-music-does-odea-have"
+      },
+      "convexId": "k574wem4zew4fc0jbpgqmpxnas8mma0g",
+      "lastUpdated": "2026-12-23T04:26:58.807Z",
+      "locales": {
+        "en": {
+          "answer": "The club is built around music, with resident DJs, live sessions and guest sets on the sand. It collaborates with Zamna and hosts the Zamna on the Beach series through the high season, with past names including Patrice Baumel, GORDO and DJ Tennis.",
+          "name": "What kind of music does ODEA have?"
+        },
+        "es": {
+          "answer": "El club gira en torno a la música, con DJ residentes, sesiones en directo y actuaciones de artistas invitados en la arena. Colabora con Zamna y acoge la serie Zamna on the Beach durante la temporada alta, en la que han participado, entre otros, Patrice Baumel, GORDO y DJ Tennis.",
+          "name": "¿Qué tipo de música ofrece ODEA?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "how-much-do-odea-event-nights-cost"
+      },
+      "convexId": "k575fe8f8gk5wtme0mmg47nbgn8mnqw1",
+      "lastUpdated": "2026-12-23T04:26:58.807Z",
+      "locales": {
+        "en": {
+          "answer": "Music nights are ticketed separately from the daytime beds and are 18 and over. The Daycare night with GORDO and Calussa, for example, ran at MX$1,295 presale, MX$1,665 general admission and MX$1,850 at the door, per person.",
+          "name": "How much do ODEA event nights cost?"
+        },
+        "es": {
+          "answer": "Las entradas para las noches musicales se venden por separado de las de las camas diurnas y son para mayores de 18 años. La noche Daycare con GORDO y Calussa, por ejemplo, costaba 1.295 MX$ en preventa, 1.665 MX$ en venta general y 1.850 MX$ en taquilla, por persona.",
+          "name": "¿Cuánto cuestan las noches de eventos de la ODEA?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "what-food-does-odea-serve"
+      },
+      "convexId": "k578gmxdtza2t2fm5r7rvx3e318mm8tj",
+      "lastUpdated": "2026-12-23T04:26:58.807Z",
+      "locales": {
+        "en": {
+          "answer": "The kitchen does coastal Mexican cooking over open fire, built around the day's catch, and the bar leans on mezcal, agave and Yucatan fruit. You can eat at the restaurant, by the pool or on your bed.",
+          "name": "What food does ODEA serve?"
+        },
+        "es": {
+          "answer": "La cocina ofrece platos de la costa mexicana preparados a fuego abierto, basados en la pesca del día, y la carta del bar se centra en el mezcal, el agave y la fruta de Yucatán. Puedes comer en el restaurante, junto a la piscina o en tu cama.",
+          "name": "¿Qué comida sirve ODEA?"
+        }
+      }
+    },
+    {
+      "base": {
+        "appliesTo": [
+          "venue"
+        ],
+        "areaSlug": null,
+        "category": null,
+        "slug": "is-odea-part-of-a-hotel"
+      },
+      "convexId": "k574agr5y8309rxhdvtespg3zd8mnh8q",
+      "lastUpdated": "2026-12-23T04:26:58.807Z",
+      "locales": {
+        "en": {
+          "answer": "Yes. ODEA shares its private beach with UMusic Hotel Tulum, a 52-room property with five private villas. Rooms, suites and stays are booked separately on the hotel's own website.",
+          "name": "Is ODEA part of a hotel?"
+        },
+        "es": {
+          "answer": "Sí. ODEA comparte su playa privada con el UMusic Hotel Tulum, un establecimiento de 52 habitaciones que cuenta con cinco villas privadas. Las habitaciones, las suites y las estancias se reservan por separado en la propia página web del hotel.",
+          "name": "¿Forma parte ODEA de un hotel?"
         }
       }
     }
