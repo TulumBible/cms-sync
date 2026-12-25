@@ -1,7 +1,120 @@
 {
-  "syncedAt": "2026-12-25T02:39:19.451Z",
+  "syncedAt": "2026-12-25T03:11:18.235Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/jm1j2uyg",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $500",
+        "endDate": "2027-01-08T23:59",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/232e9c21-0db4-4813-fa7b-2fc55e30e100/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "OVEOUS",
+          "MOM",
+          "ETNA",
+          "ROMO & BADAOUI",
+          "VICE LUNA",
+          "LUCE NATURALE",
+          "PASCALE CARISTO",
+          "MADA.MADA",
+          "GRILLÔ"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m1 0h1m1 0h2m2 0h6m1 0h1m2 0h1m1 0h1m1 0h7M0 1.5h1m5 0h1m2 0h4m1 0h1m2 0h2m1 0h1m1 0h5m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h3m2 0h4m1 0h3m1 0h1m1 0h2m4 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h4m4 0h1m1 0h1m1 0h5m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h3m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h2m5 0h4m1 0h1m1 0h1m5 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m1 0h1m1 0h5m3 0h3m2 0h2M0 8.5h4m2 0h1m1 0h1m1 0h3m1 0h2m1 0h5m1 0h1m2 0h4m2 0h3m1 0h1M0 9.5h1m2 0h1m1 0h1m4 0h1m1 0h2m1 0h2m1 0h6m4 0h2m3 0h3M0 10.5h5m1 0h1m4 0h2m3 0h1m3 0h1m1 0h3m3 0h2m1 0h2m1 0h2M0 11.5h3m1 0h1m2 0h1m2 0h1m2 0h1m4 0h1m1 0h1m2 0h7m2 0h1m1 0h3M1 12.5h1m1 0h7m2 0h3m2 0h1m4 0h2m1 0h1m1 0h4m1 0h3m1 0h1M0 13.5h4m4 0h1m2 0h2m1 0h4m1 0h3m1 0h3m1 0h8m1 0h1M4 14.5h1m1 0h1m4 0h1m1 0h2m4 0h2m3 0h3m3 0h4m1 0h1M2 15.5h2m3 0h1m2 0h2m2 0h3m3 0h3m3 0h1m1 0h1m3 0h2m2 0h1M0 16.5h4m1 0h6m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m3 0h1m1 0h3m4 0h2M4 17.5h2m1 0h2m1 0h1m4 0h1m1 0h1m2 0h2m1 0h4m2 0h2m2 0h1m1 0h2M0 18.5h5m1 0h2m5 0h3m4 0h3m1 0h1m2 0h2m1 0h3m1 0h3M2 19.5h1m2 0h1m2 0h1m1 0h2m1 0h2m1 0h4m2 0h3m3 0h4m1 0h1m1 0h1M1 20.5h2m3 0h1m1 0h1m1 0h1m2 0h7m1 0h1m2 0h1m1 0h4m1 0h3m1 0h1M0 21.5h1m2 0h1m5 0h1m6 0h1m2 0h3m1 0h1m2 0h1m1 0h2m5 0h1M0 22.5h2m2 0h4m2 0h1m3 0h1m1 0h2m4 0h5m4 0h1M2 23.5h2m1 0h1m2 0h1m1 0h5m4 0h1m4 0h2m3 0h1m1 0h4M3 24.5h1m1 0h2m3 0h2m3 0h3m4 0h1m3 0h5m1 0h5M1 25.5h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h2m1 0h4m2 0h1M1 26.5h3m2 0h2m1 0h1m2 0h1m1 0h1m1 0h1m2 0h1m1 0h1m4 0h1m3 0h3m2 0h1M0 27.5h1m3 0h1m2 0h1m2 0h1m1 0h2m1 0h2m4 0h1m1 0h1m2 0h8m2 0h1M5 28.5h2m1 0h2m1 0h1m4 0h1m1 0h1m2 0h3m1 0h1m2 0h5m1 0h3M8 29.5h1m3 0h2m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m3 0h2m2 0h1M0 30.5h7m3 0h3m2 0h2m1 0h1m1 0h3m2 0h1m2 0h1m1 0h1m1 0h5M0 31.5h1m5 0h1m2 0h1m2 0h1m3 0h4m2 0h3m2 0h2m3 0h2m1 0h2M0 32.5h1m1 0h3m1 0h1m2 0h5m1 0h1m1 0h2m1 0h2m4 0h1m1 0h5m3 0h1M0 33.5h1m1 0h3m1 0h1m1 0h1m3 0h3m3 0h1m1 0h1m2 0h1m1 0h1m2 0h3m1 0h1m1 0h3M0 34.5h1m1 0h3m1 0h1m1 0h6m4 0h1m1 0h4m1 0h1m1 0h6M0 35.5h1m5 0h1m1 0h3m4 0h1m2 0h3m1 0h1m1 0h4m1 0h1m3 0h2M0 36.5h7m1 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h4m1 0h1m2 0h5<!--vb:37-->",
+        "seriesSlug": null,
+        "startDate": "2027-01-08",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_FV595Z",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "9vZV3Om8yI19n4b90T4nUeYvhXYqU45RR1OmuSL265sdY5Wsc7+aM63o+S8U45aUbmarEgxMstsNFNma0O77/g==",
+            "isTable": false,
+            "name": "Early Bird",
+            "price": 499.99,
+            "priceWithFees": 499.99,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "bvghhtDyPbLLvqhhn4Y5D+ZV2+acWVMKISPGgk6jawcpkMEMbd7HDmY2cakWY92HZ/Xjjpwar1YlmKS5iiesxw==",
+            "isTable": false,
+            "name": "1st Release",
+            "price": 700,
+            "priceWithFees": 700,
+            "sortOrder": 2,
+            "status": "upcoming",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "1eFrHx0cTPPmCeRtowT13d8n7HqcQf6Bzg4O+i6TX2ED1DBfVHNvRDh9oYZoOQzST+0UYw2DMs8Bty+K9bNH8Q==",
+            "isTable": false,
+            "name": "2nd Release",
+            "price": 900,
+            "priceWithFees": 900,
+            "sortOrder": 3,
+            "status": "upcoming",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "fbxy5VGiNbOSkm0/cGOQ2zbTEsez7QxMLZcH0faaSI4EIqatr9py3uHvq2keSAYbVGJ7A5KBTvopa9I8IkOKKQ==",
+            "isTable": false,
+            "name": "Backstage",
+            "price": 2200,
+            "priceWithFees": 2200,
+            "sortOrder": 4,
+            "status": "upcoming",
+            "symbol": "Mex$"
+          }
+        ],
+        "time": "17:00 - 01:00",
+        "url": "https://tf.link/jm1j2uyg",
+        "venueName": "Kōokay Hotel Tulum",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j57fawqshcgfwttxwdhzn07a598mr895",
+      "lastUpdated": "2026-12-25T03:10:59.453Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Ceremony to Club, Five Until One</h2>\n<p>Visionari comes back to Kōokay on Friday, January 8, running from 5 PM to 1 AM with the sea as the only wall. The night opens with the Ceremony from 5 to 7 PM, with Pascale Caristo, Mada.Mada and Grillô. From 7 PM the Club takes over until close, with OVEOUS, MOM, Etna, Romo &amp; Badaoui, Vice Luna and Luce Naturale on the decks. The theme this time is Dreamland: giant mushrooms, make-up, tarot reading and a market spread through the space. It starts in daylight, carries through sunset and holds until the early hours.</p>\n<h3>What You Pay to Get In</h3>\n<p>Tickets are on sale now with fees included. Early Bird is MXN 499.99, the 1st Release is MXN 700 and the 2nd Release is MXN 900. Backstage access is MXN 2,200. The cheaper tiers sell through first, so the price you pay depends on how early you commit.</p>\n<h3>Kōokay, Km 7.5 Hotel Zone</h3>\n<p>The night runs at Kōokay, at Km 7.5 of the Zona Hotelera in Tulum, where the jungle meets the sea. Doors open at 5 PM for the Ceremony and the music plays through to 1 AM. To go, book with the button on this page.</p>",
+          "description": "Visionari returns to Kōokay in Tulum on Friday, January 8, with OVEOUS, MOM and a Dreamland theme of giant mushrooms, tarot and a market.",
+          "hubBlurb": "<p><strong>Visionari returns to Kōokay Tulum on Friday, January 8.</strong> An eight-hour night that opens with a 5 PM Ceremony and moves into a Club set from 7 PM, with OVEOUS, MOM, Etna and more on the bill. The Dreamland theme brings giant mushrooms, make-up, tarot reading and a market by the sea.</p><p><strong>Date:</strong> Friday, January 8, 2027, from 5:00 PM<br><strong>Lineup:</strong> OVEOUS, MOM, ETNA, ROMO &amp; BADAOUI, VICE LUNA, LUCE NATURALE, PASCALE CARISTO, MADA.MADA, GRILLÔ<br><strong>Tickets:</strong> From MXN $499.99 · 1st Release MXN $700 · 2nd Release MXN $900<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "VISIONARI",
+          "slug": "visionari-kookay-tulum-8jan2027",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Ceremonia en el Club, Five Until One</h2>\n<p>Visionari regresa a Kōokay el viernes 8 de enero, de 5 de la tarde a 1 de la madrugada, con el mar como única pared. La noche comienza con la Ceremony de 5 a 7 de la tarde, con Pascale Caristo, Mada.Mada y Grillô. A partir de las 7 de la tarde, el Club toma el relevo hasta el cierre, con OVEOUS, MOM, Etna, Romo &amp; Badaoui, Vice Luna y Luce Naturale en las consolas. El tema esta vez es Dreamland: hongos gigantes, maquillaje, lectura de tarot y un mercado repartido por todo el espacio. Comienza a la luz del día, continúa durante el atardecer y se extiende hasta la madrugada.</p>\n<h3>Cuánto cuesta la entrada</h3>\n<p>Las entradas ya están a la venta con los cargos incluidos. La preventa es MXN 499.99, la primera tanda es MXN 700 y la segunda tanda es MXN 900. El acceso al backstage es MXN 2,200. Las categorías más económicas se agotan primero, así que el precio que pagues dependerá de cuán pronto compres tu entrada.</p>\n<h3>Kōokay, Km 7,5 de la Zona Hotelera</h3>\n<p>La noche se celebra en Kōokay, en el km 7,5 de la Zona Hotelera de Tulum, donde la selva se encuentra con el mar. Las puertas se abren a las 5:00 p. m. para la ceremonia y la música suena hasta la 1:00 a. m. Para asistir, reserva con el botón de esta página.</p>",
+          "description": "Visionari regresa a Kōokay, en Tulum, el viernes 8 de enero, con OVEOUS, MOM y una temática de Dreamland con hongos gigantes, tarot y un mercado.",
+          "hubBlurb": "<p><strong>Visionari regresa a Kōokay Tulum el viernes 8 de enero.</strong> Una noche de ocho horas que comienza con una ceremonia a las 5 p. m. y continúa con una sesión de club a partir de las 7 p. m., con OVEOUS, MOM, Etna y más en el cartel. El tema Dreamland trae hongos gigantes, maquillaje, lecturas de tarot y un mercado junto al mar.</p><p><strong>Fecha:</strong> viernes 8 de enero de 2027, a partir de las 5:00 p. m.<br><strong>Cartel:</strong> OVEOUS, MOM, ETNA, ROMO &amp; BADAOUI, VICE LUNA, LUCE NATURALE, PASCALE CARISTO, MADA.MADA, GRILLÔ<br><strong>Boletos:</strong> A partir de MXN $499.99 · Primera venta MXN $700 · Segunda venta MXN $900<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "VISIONARI",
+          "slug": "visionari-kookay-tulum-8jan2027",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
