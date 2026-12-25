@@ -1,7 +1,157 @@
 {
-  "syncedAt": "2026-12-25T01:31:36.123Z",
+  "syncedAt": "2026-12-25T01:43:37.263Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/nuhg0sbv",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $575",
+        "endDate": "2026-12-30T23:59",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b2b253d5-5cdf-4132-7663-08d44c838e00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "JOEZI",
+          "BATIKAN TANRIKULU",
+          "ULYSSES",
+          "YETTY",
+          "NICOLASPITTALUGA"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m2 0h2m1 0h1m3 0h1m2 0h2m2 0h1m4 0h7M0 1.5h1m5 0h1m2 0h2m2 0h2m4 0h2m1 0h1m3 0h1m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m1 0h3m1 0h1m2 0h4m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m5 0h2m2 0h1m4 0h1m2 0h2m4 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m2 0h1m6 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h1m1 0h2m6 0h1m1 0h2m1 0h1m4 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M8 7.5h1m1 0h2m1 0h4m2 0h1m2 0h1m2 0h1m1 0h2M0 8.5h2m1 0h2m1 0h1m2 0h3m2 0h1m2 0h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m5 0h1M0 9.5h2m1 0h2m4 0h1m2 0h3m3 0h2m3 0h1m2 0h2m3 0h2m2 0h1M1 10.5h6m2 0h3m3 0h2m1 0h1m1 0h4m3 0h3m1 0h6M5 11.5h1m2 0h1m2 0h2m4 0h1m1 0h2m5 0h6m2 0h1M0 12.5h1m1 0h1m2 0h2m1 0h1m2 0h2m3 0h1m2 0h2m5 0h2m2 0h1m2 0h1m1 0h2M9 13.5h1m3 0h4m1 0h1m1 0h2m5 0h2m3 0h4M0 14.5h1m2 0h1m2 0h2m1 0h1m1 0h5m2 0h4m3 0h3m1 0h4m2 0h2M3 15.5h2m2 0h1m3 0h1m15 0h1m1 0h1m1 0h1m2 0h1m1 0h1M2 16.5h2m1 0h2m3 0h1m3 0h3m3 0h1m3 0h2m2 0h3m2 0h4M4 17.5h2m1 0h2m2 0h3m1 0h1m2 0h4m4 0h1m4 0h1m1 0h1M1 18.5h3m2 0h1m1 0h1m2 0h1m3 0h3m1 0h1m1 0h1m1 0h5m1 0h2m5 0h1M0 19.5h3m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h1m5 0h1m2 0h1m2 0h1m1 0h1m2 0h1m2 0h1M1 20.5h7m2 0h1m1 0h3m1 0h2m1 0h1m6 0h1m1 0h5m2 0h2M2 21.5h2m1 0h1m1 0h1m1 0h1m4 0h2m3 0h1m2 0h2m3 0h1m1 0h1m2 0h4M0 22.5h1m1 0h1m3 0h4m2 0h1m1 0h5m2 0h3m1 0h3m1 0h3m1 0h1m2 0h1M0 23.5h1m2 0h1m3 0h1m6 0h1m2 0h2m4 0h1m8 0h5M0 24.5h1m3 0h1m1 0h1m1 0h2m3 0h3m3 0h2m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1M0 25.5h4m1 0h1m1 0h1m1 0h1m2 0h1m2 0h2m1 0h1m3 0h2m3 0h2m3 0h2m1 0h1M0 26.5h11m3 0h3m1 0h2m4 0h1m1 0h2m2 0h4m1 0h2M0 27.5h1m1 0h1m2 0h1m3 0h1m2 0h3m5 0h1m1 0h2m7 0h1m2 0h1m1 0h1M0 28.5h1m2 0h2m1 0h1m1 0h1m1 0h3m2 0h2m5 0h4m1 0h9M8 29.5h4m3 0h1m2 0h3m1 0h1m1 0h1m2 0h2m3 0h2m1 0h1M0 30.5h7m3 0h1m1 0h4m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h1M0 31.5h1m5 0h1m4 0h1m1 0h1m2 0h1m5 0h1m2 0h1m1 0h2m3 0h2M0 32.5h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m3 0h1m2 0h1m3 0h1m1 0h8M0 33.5h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h2m1 0h1m2 0h3m1 0h3m1 0h2m2 0h1m1 0h2M0 34.5h1m1 0h3m1 0h1m2 0h3m1 0h1m1 0h1m4 0h1m1 0h4m2 0h1m2 0h3m2 0h1M0 35.5h1m5 0h1m1 0h1m2 0h3m1 0h1m1 0h1m2 0h1m1 0h2m2 0h2m2 0h2m1 0h4M0 36.5h7m1 0h2m1 0h3m2 0h1m2 0h1m3 0h2m2 0h3m1 0h1m1 0h1m2 0h1<!--vb:37-->",
+        "seriesSlug": null,
+        "startDate": "2026-12-30",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_KXUGWM",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "JyQ0C3aegzZTn+nzRfl1SGx+jbGcejf45kKJ2yWId8UvW8Pg78zFY/5Wk3b7EzvHeM/ophgx3wFeafHZPeK8bg==",
+            "isTable": false,
+            "name": "GENERAL",
+            "price": 575,
+            "priceWithFees": 575,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "Ckzl6RsmEUFM67Yf6sd2NoEpLH676zVzaMog6iPrf+NjBJsnjuse9c1wSQDxjNHw1b2DsqNm0W4qoIIPMWhvHQ==",
+            "isTable": true,
+            "maxGuests": 18,
+            "minGuests": 10,
+            "name": "GOLD (20 pax)",
+            "price": 90000,
+            "priceWithFees": 90000,
+            "sortOrder": 2,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "0F3GGoVAxi2/xtauiuBohbKrTKEoK6gOUvcPvZGCQdgrt5ur3TkEoJ8W4O1w8TNNY8NvaeqjobdoZWCvpOQQGw==",
+            "isTable": false,
+            "name": "VIP",
+            "price": 862.5,
+            "priceWithFees": 862.5,
+            "sortOrder": 3,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "tB6uuqwvGfnz3lYIbKyyqTP2h7bkVbeN1qBY01jtEIKE3vmvjjLTAvIpAaO8vY+PWTwdeUgUZIYnlILrXdVQgA==",
+            "isTable": true,
+            "maxGuests": 12,
+            "minGuests": 10,
+            "name": "LOUNGE (12 PAX)",
+            "price": 45000,
+            "priceWithFees": 45000,
+            "sortOrder": 4,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "x9Mk13QdnElgLHqahZX886eZxE0LiaEkI/2Q+vUFwQVZ+wraGnhbqHJa5x2jSqmXVh6bcnUpb5fiMJdfxewd8w==",
+            "isTable": false,
+            "name": "BACKSTAGE",
+            "price": 1725,
+            "priceWithFees": 1725,
+            "sortOrder": 5,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "HuHdNfPJuHmAlWFB/FZR/nmGUoA13Hfq7kpUedb5xweUrtFFedmd4y0DsPjERXOR1Q+cJoktJ6bIsEh0OJbiVA==",
+            "isTable": true,
+            "maxGuests": 8,
+            "minGuests": 6,
+            "name": "VIP (8 PAX)",
+            "price": 35000,
+            "priceWithFees": 35000,
+            "sortOrder": 6,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          },
+          {
+            "currency": "MXN",
+            "id": "QBvr0OETXQwtcbhDq0CP4kuBIXyrKT0+uR2wWf9+K9mcVNtOk8uritf4gtsfhWJAKNcs9rdRyLsuyZzCaoCLpA==",
+            "isTable": true,
+            "maxGuests": 4,
+            "minGuests": 2,
+            "name": "BALCONY (4PAX)",
+            "price": 15000,
+            "priceWithFees": 15000,
+            "sortOrder": 7,
+            "status": "on_sale",
+            "symbol": "Mex$"
+          }
+        ],
+        "time": "18:00 - 01:00",
+        "url": "https://tf.link/nuhg0sbv",
+        "venueName": "Blue Venado Social Club",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j572b1vrjx1zfytts3y3dg5rp18mqswj",
+      "lastUpdated": "2026-12-25T01:42:53.372Z",
+      "locales": {
+        "en": {
+          "body": "<h2>A Greek-Mythology Night on the Sand</h2>\n<p>Exodus Session is an electronic music night built around Greek mythology and the world of Olympus. It is more than a DJ set: the room is dressed as a tribute to Tulum's land, jungle and coastline, with a stage and lighting production designed to match the theme. The night is produced by Aleckma Group, a company that specialises in music, live production and large-format events. This date, December 30, is the opening chapter of a three-night run, each with its own lineup and its own identity. You buy for this date alone — the ticket does not carry over to the other nights.</p>\n<p>The headliner is Joezi from France, leading an international lineup that reaches across several countries. Batikan Tanrikulu and Yetty travel from Turkey, Ulysses represents Mexico, and Nicolás Pittaluga comes from Argentina. The DJs play across a single beachfront stage, with the production — lights, staging, atmosphere — carrying the mythology theme through the whole night rather than leaving it to the music alone.</p>\n<h3>Dress for Olympus</h3>\n<p>The theme runs into what you wear. The recommended look is Tulum chic with a Greek touch: flowing garments, natural tones, golden details, and accessories that echo the aesthetic of the Greek gods. This is not a costume requirement, but guests who lean into it become part of the scene. It is one of the few Tulum nights where your outfit is treated as part of the night rather than an afterthought, and the crowd tends to reward the effort.</p>\n<h3>Blue Venado, Beachfront in the Hotel Zone</h3>\n<p>The night takes place at Blue Venado Social Club in Tulum's hotel zone, a beachfront setting directly on the sand. It is the kind of open-air room that suits a long electronic set and a heavy lighting rig, with the sea as the backdrop to the stage. The space hosts the full production — the staging, the lights and the themed build — so the room itself becomes part of the show rather than a plain floor to dance on.</p>\n<h3>Tiers, Tables and the Local Rate</h3>\n<p>General admission starts at 575 pesos. Beyond general entry, there are VIP and Backstage categories, each with its own access conditions and benefits, so it is worth reading the tier details before you choose. Tables are also available in four categories with limited availability, bookable online, which suits groups who want a set space for the night.</p>\n<p>There is a special rate for residents of Tulum, Playa del Carmen, Puerto Morelos and Cozumel. To use it, you need to present a valid government-issued ID proving local residency; without valid identification, the regular price applies. If you live on this stretch of coast, bring your ID and check the resident option before you pay the full door price.</p>\n<h3>Doors Five, Music Six, Close at One</h3>\n<p>Doors open at 5:00 PM and the DJs begin at 6:00 PM, so the night starts in daylight and runs through sunset into the dark. The music ends at 1:00 AM, which makes this an early-start, early-finish night rather than a sunrise party — you get a full evening of music and are out at a reasonable hour. Arrive near doors if you want the lighting and stage reveal from the start and time to settle into a table or spot before the floor fills. Secure your tickets through the buy button on this page.</p>",
+          "description": "Joezi headlines Exodus Session, a Greek-mythology-themed electronic night with Batikan Tanrikulu, Yetty, Ulysses and Nicolás Pittaluga across a beachfront stage.",
+          "hubBlurb": "<p><strong>Joezi headlines the Greek-myth Exodus Session at Blue Venado Social Club on December 30.</strong> A Greek-mythology-themed electronic night on the sand, with Joezi leading an international lineup of Batikan Tanrikulu, Yetty, Ulysses and Nicolás Pittaluga. Heavy lighting and stage production, a Tulum-chic dress theme, doors at 5pm and music running to 1am. General, VIP, Backstage and table options, plus a local-resident rate.</p><p><strong>Date:</strong> Wednesday, December 30, 2026, from 6:00 PM<br><strong>Lineup:</strong> JOEZI, BATIKAN TANRIKULU, ULYSSES, YETTY, NICOLASPITTALUGA<br><strong>Tickets:</strong> From MXN $575 · VIP MXN $862.5 · BACKSTAGE MXN $1,725<br><strong>Tables:</strong> From MXN $15,000<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Exodus Session - Tulum",
+          "slug": "exodus-session-tulum-30dec2026",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Una noche dedicada a la mitología griega en la arena</h2>\n<p>Exodus Session es una noche de música electrónica inspirada en la mitología griega y el mundo del Olimpo. Es más que una sesión de DJ: la sala está decorada como un homenaje a la tierra, la selva y la costa de Tulum, con un escenario y una iluminación diseñados para adaptarse a la temática. La noche está producida por Aleckma Group, una empresa especializada en música, producción en directo y eventos de gran formato. Esta fecha, el 30 de diciembre, es el primer capítulo de una serie de tres noches, cada una con su propio cartel y su propia identidad. La entrada es válida únicamente para esta fecha; no es válida para las demás noches.</p>\n<p>El cabeza de cartel es Joezi, de Francia, que encabeza un cartel internacional con artistas de varios países. Batikan Tanrikulu y Yetty viajan desde Turquía, Ulysses representa a México y Nicolás Pittaluga viene de Argentina. Los DJ pinchan en un único escenario frente al mar, y la puesta en escena —luces, escenografía, ambiente— mantiene la temática mitológica a lo largo de toda la noche, en lugar de dejarla solo en manos de la música.</p>\n<h3>Vístete para el Olimpo</h3>\n<p>La temática se extiende a la vestimenta. El look recomendado es el Tulum chic con un toque griego: prendas fluidas, tonos naturales, detalles dorados y accesorios que se hacen eco de la estética de los dioses griegos. No se trata de un requisito de disfraz, pero los asistentes que se sumen a la idea pasan a formar parte del ambiente. Es una de las pocas noches de Tulum en las que tu atuendo se considera parte de la velada, en lugar de un detalle secundario, y el público suele recompensar el esfuerzo.</p>\n<h3>Blue Venado, frente a la playa en la zona hotelera</h3>\n<p>La velada tiene lugar en el Blue Venado Social Club, en la zona hotelera de Tulum, un espacio frente al mar situado directamente sobre la arena. Es el tipo de sala al aire libre ideal para una larga sesión de música electrónica y una potente instalación de iluminación, con el mar como telón de fondo del escenario. El espacio acoge toda la producción —la puesta en escena, las luces y la decoración temática—, de modo que la propia sala se convierte en parte del espectáculo, en lugar de ser un simple suelo sobre el que bailar.</p>\n<h3>Categorías, mesas y tarifas locales</h3>\n<p>La entrada general cuesta a partir de 575 pesos. Además de la entrada general, hay categorías VIP y Backstage, cada una con sus propias condiciones de acceso y ventajas, por lo que vale la pena leer los detalles de cada categoría antes de elegir. También hay mesas disponibles en cuatro categorías con disponibilidad limitada, que se pueden reservar en línea, lo que resulta ideal para grupos que desean un espacio fijo para la noche.</p>\n<p>Existe una tarifa especial para los residentes de Tulum, Playa del Carmen, Puerto Morelos y Cozumel. Para beneficiarte de ella, debes presentar un documento de identidad válido expedido por el gobierno que acredite tu residencia local; sin una identificación válida, se aplicará el precio normal. Si vives en este tramo de costa, trae tu documento de identidad y comprueba la opción para residentes antes de pagar el precio completo en taquilla.</p>\n<h3>Apertura de puertas a las cinco, música a las seis, cierre a la una</h3>\n<p>Las puertas se abren a las 17:00 y los DJ empiezan a las 18:00, por lo que la noche comienza a la luz del día y se prolonga desde la puesta de sol hasta que oscurece. La música termina a la 1:00 de la madrugada, lo que convierte esta noche en una velada que empieza y termina temprano, en lugar de una fiesta hasta el amanecer: disfrutas de una noche completa de música y te vas a una hora razonable. Llega cuando se abran las puertas si quieres ver la iluminación y el escenario desde el principio y tener tiempo de acomodarte en una mesa o en un sitio antes de que se llene la pista. Consigue tus entradas a través del botón de compra de esta página.</p>",
+          "description": "Joezi encabeza el cartel de Exodus Session, una noche de música electrónica inspirada en la mitología griega en la que también participarán Batikan Tanrikulu, Yetty, Ulysses y Nicolás Pittaluga en un escenario frente al mar.",
+          "hubBlurb": "<p><strong>Joezi encabeza el cartel de la sesión Exodus, inspirada en la mitología griega, que tendrá lugar en el Blue Venado Social Club el 30 de diciembre.</strong> Una noche de música electrónica con temática de la mitología griega en la arena, en la que Joezi encabezará un cartel internacional formado por Batikan Tanrikulu, Yetty, Ulysses y Nicolás Pittaluga. Espectáculo con una impresionante iluminación y puesta en escena, código de vestimenta Tulum-chic, apertura de puertas a las 17:00 y música hasta la 01:00. Opciones de entradas generales, VIP, Backstage y mesas, además de una tarifa especial para residentes locales.</p><p><strong>Fecha:</strong> miércoles, 30 de diciembre de 2026, a partir de las 18:00 h<br><strong>Cartel:</strong> JOEZI, BATIKAN TANRIKULU, ULYSSES, YETTY, NICOLASPITTALUGA<br><strong>Entradas:</strong> desde 575 MXN · VIP 862,5 MXN · BACKSTAGE 1.725 MXN<br><strong>Mesas:</strong> desde 15 000 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Exodus Session - Tulum",
+          "slug": "exodus-session-tulum-30dec2026",
+          "tableInformation": ""
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
