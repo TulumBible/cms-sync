@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T01:49:01.209Z",
+  "syncedAt": "2026-12-25T01:52:39.334Z",
   "citySlug": "tulum",
   "events": [
     {
@@ -448,6 +448,81 @@
           "hubBlurb": "<p><strong>Siren clausura las Exodus Sessions en Blue Venado el 2 de enero.</strong> En la última noche de una serie de tres eventos de música electrónica inspirados en la mitología griega, Siren reúne a un cartel internacional de cinco DJ en una única pista frente al mar. Disfruta del estilo chic de Tulum con un toque dorado inspirado en el Olimpo, con entradas generales, VIP y de acceso al backstage, además de mesas reservadas.</p><p><strong>Fecha:</strong> sábado, 2 de enero de 2027, a partir de las 18:00 h<br><strong>Cartel:</strong> BENJA, PEOPLE LIKE US, ULYSSES, NICOLAS PITTALUGA, RODLARZ<br><strong>Entradas:</strong> desde 575 MXN · VIP 862,5 MXN · BACKSTAGE 1.725 MXN<br><strong>Mesas:</strong> desde 15 000 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
           "name": "Siren Session",
           "slug": "siren-session-tulum-2jan2027",
+          "tableInformation": ""
+        }
+      }
+    },
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://tf.link/fovfmcq4",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "USD $87",
+        "endDate": "2027-01-03T23:59",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/1e7d7278-94b7-482c-71a2-a6ed64470200/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": true,
+        "lineup": [
+          "LEE FOSS",
+          "RICHY AHMED",
+          "VITO UK",
+          "BOLTRON"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": "M0 0.5h7m1 0h1m1 0h1m1 0h2m2 0h6m1 0h1m2 0h1m1 0h1m1 0h7M0 1.5h1m5 0h1m2 0h4m1 0h1m2 0h2m1 0h1m1 0h5m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m1 0h3m2 0h4m1 0h3m1 0h1m1 0h2m4 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h4m4 0h1m1 0h1m1 0h5m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h3m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m3 0h2m5 0h4m1 0h1m1 0h1m5 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M10 7.5h1m1 0h1m1 0h5m3 0h3m2 0h2M0 8.5h4m2 0h1m1 0h1m1 0h3m1 0h2m1 0h5m1 0h1m2 0h4m2 0h3m1 0h1M2 9.5h1m1 0h2m2 0h3m1 0h2m1 0h2m1 0h6m4 0h2m1 0h1m1 0h3M1 10.5h7m3 0h2m3 0h1m3 0h1m1 0h3m3 0h1m2 0h1m2 0h2M0 11.5h2m1 0h2m4 0h2m2 0h1m4 0h1m1 0h1m2 0h6m1 0h1m1 0h1m1 0h3M4 12.5h1m1 0h2m2 0h1m1 0h3m2 0h1m4 0h2m1 0h1m1 0h4m1 0h3m1 0h1M2 13.5h2m3 0h6m1 0h4m1 0h3m1 0h3m1 0h8m1 0h1M0 14.5h1m2 0h2m1 0h1m4 0h1m1 0h2m4 0h2m3 0h3m2 0h1m1 0h3m1 0h1M0 15.5h1m1 0h1m1 0h2m2 0h1m1 0h2m2 0h3m3 0h3m3 0h1m1 0h1m2 0h1m1 0h1m2 0h1M0 16.5h2m1 0h2m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m3 0h1m1 0h2m5 0h2M1 17.5h1m1 0h1m1 0h1m1 0h1m1 0h1m5 0h1m1 0h1m2 0h2m1 0h4m3 0h1m2 0h1m1 0h2M1 18.5h3m1 0h2m1 0h1m1 0h1m2 0h3m4 0h3m1 0h1m2 0h3m1 0h2m1 0h3M0 19.5h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h2m1 0h4m2 0h3m3 0h1m2 0h1m1 0h1m1 0h1M2 20.5h3m1 0h1m1 0h1m1 0h1m2 0h7m1 0h1m2 0h1m1 0h4m1 0h3m1 0h1M0 21.5h2m2 0h1m2 0h1m1 0h1m6 0h1m2 0h3m1 0h1m2 0h1m1 0h1m6 0h1M0 22.5h2m1 0h2m1 0h4m4 0h1m1 0h2m4 0h5m2 0h1m1 0h1M0 23.5h6m1 0h2m1 0h5m4 0h1m4 0h2m3 0h6M1 24.5h1m1 0h4m1 0h2m1 0h1m3 0h3m4 0h1m3 0h5m1 0h5M1 25.5h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h2m1 0h4m2 0h1M1 26.5h3m1 0h2m5 0h1m1 0h1m1 0h1m2 0h1m1 0h1m4 0h1m4 0h2m2 0h1M0 27.5h1m3 0h1m4 0h1m2 0h2m1 0h2m4 0h1m1 0h1m2 0h8m2 0h1M2 28.5h6m1 0h1m1 0h1m4 0h1m1 0h1m2 0h3m1 0h1m2 0h5m1 0h3M8 29.5h2m2 0h2m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h2m3 0h2m2 0h1M0 30.5h7m4 0h2m2 0h2m1 0h1m1 0h3m2 0h1m2 0h1m1 0h1m1 0h5M0 31.5h1m5 0h1m3 0h1m1 0h1m3 0h4m2 0h3m2 0h2m3 0h2m1 0h2M0 32.5h1m1 0h3m1 0h1m4 0h3m1 0h1m1 0h2m1 0h2m4 0h1m1 0h5m3 0h1M0 33.5h1m1 0h3m1 0h1m1 0h3m1 0h3m3 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3M0 34.5h1m1 0h3m1 0h1m1 0h1m1 0h4m4 0h1m1 0h4m1 0h1m1 0h2m1 0h3M0 35.5h1m5 0h1m1 0h1m1 0h1m4 0h1m2 0h3m1 0h1m1 0h4m1 0h1m3 0h2M0 36.5h7m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h4m2 0h1m1 0h5<!--vb:37-->",
+        "seriesSlug": "zamna-on-the-beach",
+        "startDate": "2027-01-03",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_H9ZQ7U",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "USD",
+            "id": "QU5eh80NlkQiOt0YGt85Htb7uAu1saPfGEySbNcBs4AA1+DPCq97Itz9ydAG0HSy2wglOOd2newcqIkKDaTkxA==",
+            "isTable": false,
+            "name": "GA - Early Bird",
+            "price": 70,
+            "priceWithFees": 86.5,
+            "sortOrder": 1,
+            "status": "on_sale",
+            "symbol": "US$"
+          }
+        ],
+        "time": "18:00 - 01:00",
+        "url": "https://tf.link/fovfmcq4",
+        "venueName": "ODEA HOUSE OF MUSIC TULUM",
+        "venueSlug": null,
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j579e3f02mmzrb3ssbtz6vkq2x8mq346",
+      "lastUpdated": "2026-12-25T01:52:15.839Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Zamna Hits the Beach with Mixmag Latam</h2>\n<p>Zamna On The Beach arrives at LAB Tulum for a session built with Mixmag Latam, moving the festival away from its jungle clearing and onto the sand. The lineup pulls four names from the international house and techno scene: Lee Foss, Richy Ahmed, Vito UK and Boltron. It runs long, from late afternoon into the early hours, so you get both the beach hours and the late-night push. The setting is the beachfront at ODEA, part of UMusic Hotel and ODEA Beach Club. This is a dedicated beach edition of a series better known for its north-of-Tulum stages, and the change of scene is the point.</p>\n<h3>The Four Names on the Bill</h3>\n<p>Lee Foss and Richy Ahmed anchor the night, both long-standing figures in house and tech-house with deep catalogues behind them. Vito UK and Boltron fill out the rest of the bill, carrying the energy across the evening and into the dark. The music leans into house and techno, the genres the Zamna series is built on, with room for melodic and progressive moments as the hours stretch. With a run from 5:30pm to 1am, each name has space to play a real set rather than a short slot. Expect the mood to climb steadily as the light fades and the floor fills.</p>\n<h3>The Room: ODEA on the Sand</h3>\n<p>ODEA sits on the beach as part of UMusic Hotel and the ODEA Beach Club. A beachfront floor gives you the water on one side and the sound system in front of you, open-air for the full evening-to-night arc. It is a different frame from the jungle clearing the Zamna series usually works in, and the early start lets you settle in before the late crowd arrives. This is a single-location night, so you stay in one spot as the set times roll through.</p>\n<h3>Timings and the Long Arc</h3>\n<p>Doors open at 5:30pm and the music runs through to 1am, giving you roughly seven and a half hours across the four artists. Arriving at the start is worth it: the first sets land as the light drops over the beach, before the headline stretch takes over deep into the night. Plan your evening around a single room, with food and drink from the ODEA Beach Club side on hand throughout.</p>\n<h3>Before You Book</h3>\n<p>Entry starts at USD $87, and admission is for ages 18 and older. This event is not valid with a Zamna Multipass or 10-Year Pass, so you need a ticket for this specific beach edition. All sales are non-refundable. Secure your spot using the buy button on this page.</p>",
+          "description": "Lee Foss, Richy Ahmed, Vito UK and Boltron bring the Zamna series to the beach for a Mixmag Latam collaboration, a house and techno afternoon into night.",
+          "hubBlurb": "<p><strong>Zamna On The Beach brings Mixmag Latam to ODEA Tulum on January 3.</strong> A beach edition of the Zamna series built with Mixmag Latam, with Lee Foss, Richy Ahmed, Vito UK and Boltron playing house and techno from late afternoon into the early hours on the ODEA beachfront.</p><p><strong>Date:</strong> Sunday, January 3, 2027, from 6:00 PM<br><strong>Lineup:</strong> LEE FOSS, RICHY AHMED, VITO UK, BOLTRON<br><strong>Tickets:</strong> GA - Early Bird USD $70<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "January 3rd - on the Beach : Mixmag Lab Tulum",
+          "slug": "zamna-on-the-beach-presents-mixmag-lab-tulum",
+          "tableInformation": ""
+        },
+        "es": {
+          "body": "<h2>Zamna llega a la playa con Mixmag Latam</h2>\n<p>Zamna On The Beach llega a LAB Tulum para una sesión organizada junto con Mixmag Latam, trasladando el festival de su claro en la selva a la arena. El cartel cuenta con cuatro nombres de la escena internacional del house y el techno: Lee Foss, Richy Ahmed, Vito UK y Boltron. La sesión es larga, desde el final de la tarde hasta la madrugada, así que podrás disfrutar tanto de las horas de playa como de la energía de la noche. El escenario es la playa de ODEA, parte del UMusic Hotel y de ODEA Beach Club. Se trata de una edición especial en la playa de una serie más conocida por sus escenarios al norte de Tulum, y el cambio de escenario es precisamente el objetivo.</p>\n<h3>Los cuatro nombres del cartel</h3>\n<p>Lee Foss y Richy Ahmed son los pilares de la noche, ambos figuras de larga trayectoria en el house y el tech-house con extensos catálogos a sus espaldas. Vito UK y Boltron completan el cartel, manteniendo la energía a lo largo de la noche hasta bien entrada la madrugada. La música se inclina hacia el house y el techno, los géneros en los que se basa la serie Zamna, con espacio para momentos melódicos y progresivos a medida que pasan las horas. Con un horario de 5:30 p. m. a 1:00 a. m., cada artista tiene espacio para tocar un set completo en lugar de una breve participación. Es de esperarse que el ambiente vaya subiendo constantemente a medida que la luz se desvanece y la pista se llena.</p>\n<h3>El lugar: ODEA on the Sand</h3>\n<p>ODEA se encuentra en la playa como parte del UMusic Hotel y del ODEA Beach Club. Una pista frente al mar te ofrece el agua a un lado y el sistema de sonido frente a ti, al aire libre durante todo el arco de la tarde a la noche. Es un escenario diferente al claro de la selva en el que suele desarrollarse la serie Zamna, y el inicio temprano te permite acomodarte antes de que llegue el público de la madrugada. Esta es una noche en un solo lugar, así que te quedas en un mismo sitio mientras se suceden las sesiones.</p>\n<h3>Horarios y el arco prolongado</h3>\n<p>Las puertas se abren a las 5:30 p. m. y la música se extiende hasta la 1:00 a. m., lo que te da aproximadamente siete horas y media entre los cuatro artistas. Vale la pena llegar al inicio: las primeras sesiones comienzan cuando la luz se desvanece sobre la playa, antes de que los artistas principales tomen el relevo hasta bien entrada la noche. Planea tu noche en torno a un solo espacio, con comida y bebida disponibles en todo momento en el área Beach Club de ODEA.</p>\n<h3>Antes de reservar</h3>\n<p>La entrada cuesta a partir de USD $87 y es para mayores de 18 años. Este evento no es válido con el Zamna Multipass ni con el Pase de 10 Años, por lo que necesitas un boleto específico para esta edición en la playa. Todas las ventas son no reembolsables. Asegura tu lugar usando el botón de compra en esta página.</p>",
+          "description": "Lee Foss, Richy Ahmed, Vito UK y Boltron llevan la serie Zamna a la playa en una colaboración con Mixmag Latam: una tarde y noche de house y techno.",
+          "hubBlurb": "<p><strong>Zamna On The Beach presenta a Mixmag Latam en ODEA Tulum el 3 de enero.</strong> Una edición playera de la serie Zamna organizada en colaboración con Mixmag Latam, con Lee Foss, Richy Ahmed, Vito UK y Boltron pinchando house y techno desde el final de la tarde hasta la madrugada en la playa de ODEA.</p><p><strong>Fecha:</strong> domingo 3 de enero de 2027, a partir de las 6:00 p. m.<br><strong>Cartel:</strong> LEE FOSS, RICHY AHMED, VITO UK, BOLTRON<br><strong>Boletos:</strong> Entrada general - Venta anticipada USD $70<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "January 3rd - on the Beach : Mixmag Lab Tulum",
+          "slug": "zamna-on-the-beach-presents-mixmag-lab-tulum",
           "tableInformation": ""
         }
       }
