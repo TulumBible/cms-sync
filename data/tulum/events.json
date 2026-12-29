@@ -1,7 +1,158 @@
 {
-  "syncedAt": "2026-12-29T00:01:31.007Z",
+  "syncedAt": "2026-12-29T01:00:11.014Z",
   "citySlug": "tulum",
   "events": [
+    {
+      "base": {
+        "afterEnd": "archive",
+        "buyLink": "https://www.logintkt.com/eventos/ritmic-negrinm-beach-day-party-beach-club-tulumania-2027-01-04/3s9od8tka",
+        "categoryIds": [],
+        "cta": "Tickets",
+        "displayPrice": "MXN $350",
+        "endDate": "2027-01-05T01:00",
+        "eventType": "BeachClub",
+        "faqIds": [],
+        "flyerImage": {
+          "alt": "Rítmic x Negrinm flyer, Tulumania, January 4, 2027",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/4a000d52-0786-4908-3a4f-435b3448ab00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+        },
+        "gaLink": null,
+        "gaPrice": null,
+        "hubImage": null,
+        "isFeatured": false,
+        "isPublished": false,
+        "lineup": [
+          "Dahaman",
+          "Groover",
+          "Helen Álvarez",
+          "Jato",
+          "Karen Echev",
+          "KYD",
+          "Michelle",
+          "NIM",
+          "Sol-A-Eche",
+          "Swarllie",
+          "Toni B"
+        ],
+        "noPrice": false,
+        "promotion": "normal",
+        "publishedAt": null,
+        "qrCode": null,
+        "seriesSlug": null,
+        "startDate": "2027-01-04",
+        "status": "Live",
+        "tableLayoutImage": null,
+        "tbeId": "TBE_6WEXQV",
+        "ticketPrice": null,
+        "ticketTiers": [
+          {
+            "currency": "MXN",
+            "id": "manual-ritmic27-ga",
+            "isTable": false,
+            "name": "General Admission · Phase 1",
+            "price": 350,
+            "sortOrder": 0,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ritmic27-t-a",
+            "isTable": true,
+            "maxGuests": 2,
+            "name": "Table A · for 2",
+            "price": 4000,
+            "sortOrder": 1,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ritmic27-t-b",
+            "isTable": true,
+            "maxGuests": 4,
+            "name": "Table B · for 4",
+            "price": 4000,
+            "sortOrder": 2,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ritmic27-t-c",
+            "isTable": true,
+            "maxGuests": 2,
+            "name": "Table C · for 2",
+            "price": 5000,
+            "sortOrder": 3,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ritmic27-t-d",
+            "isTable": true,
+            "maxGuests": 4,
+            "name": "Table D · for 4",
+            "price": 5000,
+            "sortOrder": 4,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ritmic27-t-e",
+            "isTable": true,
+            "maxGuests": 2,
+            "name": "Table E · for 2",
+            "price": 6000,
+            "sortOrder": 5,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ritmic27-t-f",
+            "isTable": true,
+            "maxGuests": 5,
+            "name": "Table F · for 5",
+            "price": 6000,
+            "sortOrder": 6,
+            "status": "on_sale"
+          },
+          {
+            "currency": "MXN",
+            "id": "manual-ritmic27-t-g",
+            "isTable": true,
+            "maxGuests": 9,
+            "name": "Table G · VIP for 9",
+            "price": 8000,
+            "sortOrder": 7,
+            "status": "on_sale"
+          }
+        ],
+        "time": "11:00 - 01:00",
+        "url": null,
+        "venueName": "Tulumania",
+        "venueSlug": "tulumania",
+        "vipLink": null,
+        "vipPrice": null
+      },
+      "convexId": "j571erv3cabmfxhxgbq1fs2xbh8mzwzc",
+      "lastUpdated": "2026-12-28T21:42:00.926Z",
+      "locales": {
+        "en": {
+          "body": "<h2>Rítmic x Negrinm at Tulumania, Monday, January 4</h2><p>Rítmic and Negrinm host a beach day party at Tulumania on Monday, January 4, 2027. It starts at 11 AM and runs until 1 AM, so you can arrive for a day by the sea and stay into the night.</p><h3>Lineup</h3><p>Eleven DJs share the day, listed A to Z on the official poster: Dahaman, Groover, Helen Álvarez, Jato, Karen Echev, KYD, Michelle, NIM, Sol-A-Eche, Swarllie and Toni B. They come from Israel, Italy, Ecuador, Argentina, Mexico, Costa Rica and Paraguay. Set times have not been announced.</p><h3>Tickets</h3><p>General admission is MXN $350 in Phase 1. The price can change once that phase ends.</p><h3>Tables</h3><p>Tables are sold with a minimum spend. Tables for two are MXN $4,000, $5,000 or $6,000, depending on where you sit. Tables for four are MXN $4,000 or $5,000, and a table for five is MXN $6,000. The VIP tables seat nine, with a minimum spend of MXN $8,000. Several table types have only a few left.</p><h3>Getting there</h3><p>Tulumania is on the beach at km 7.5 of the Tulum to Boca Paila road, in the Hotel Zone. Book your ticket with the button on this page.</p>",
+          "description": "Rítmic x Negrinm brings 11 DJs to Tulumania in Tulum on Monday, January 4: a beach day party from 11 AM to 1 AM, with tickets from MXN $350.",
+          "hubBlurb": "<p><strong>Rítmic x Negrinm takes over Tulumania on Monday, January 4.</strong> A beach day party with 11 DJs that starts at 11 AM and runs until 1 AM.</p><p><strong>Date:</strong> Monday, January 4, 2027, 11 AM to 1 AM<br><strong>Venue:</strong> Tulumania<br><strong>Lineup:</strong> Dahaman, Groover, Helen Álvarez, Jato, Karen Echev, KYD and more<br><strong>Tickets:</strong> From MXN $350<br><strong>Tables:</strong> Minimum spend from MXN $4,000<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "Rítmic x Negrinm",
+          "slug": "ritmic-negrinm-tulumania-2027",
+          "tableInformation": "<p>The table price is your minimum spend for the day, per table. The table type sets your area and the number of guests.</p>"
+        },
+        "es": {
+          "body": "<h2>Rítmic x Negrinm en Tulumania, lunes 4 de enero</h2><p>Rítmic y Negrinm presentan una fiesta de día en la playa de Tulumania el lunes 4 de enero de 2027. Empieza a las 11:00 y sigue hasta la 1:00, así que puedes llegar a pasar el día junto al mar y quedarte hasta la noche.</p><h3>Cartel</h3><p>Once DJs comparten el día, en orden alfabético según el póster oficial: Dahaman, Groover, Helen Álvarez, Jato, Karen Echev, KYD, Michelle, NIM, Sol-A-Eche, Swarllie y Toni B. Vienen de Israel, Italia, Ecuador, Argentina, México, Costa Rica y Paraguay. Aún no se anuncian los horarios de cada set.</p><h3>Boletos</h3><p>La entrada general cuesta 350 MXN en la Fase 1. El precio puede cambiar cuando termine esa fase.</p><h3>Mesas</h3><p>Las mesas se venden con consumo mínimo. Las mesas para dos cuestan 4,000, 5,000 o 6,000 MXN, según la ubicación. Las mesas para cuatro cuestan 4,000 o 5,000 MXN, y la mesa para cinco, 6,000 MXN. Las mesas VIP son para nueve personas, con un consumo mínimo de 8,000 MXN. De varios tipos de mesa quedan pocas.</p><h3>Cómo llegar</h3><p>Tulumania está en la playa, en el km 7.5 de la carretera Tulum-Boca Paila, en la Zona Hotelera. Compra tu boleto con el botón de esta página.</p>",
+          "description": "Rítmic x Negrinm reúne a 11 DJs en Tulumania, Tulum, el lunes 4 de enero: fiesta de día en la playa de 11:00 a 1:00, con boletos desde 350 MXN.",
+          "hubBlurb": "<p><strong>Rítmic x Negrinm llega a Tulumania el lunes 4 de enero.</strong> Una fiesta de día en la playa con 11 DJs, desde las 11:00 hasta la 1:00.</p><p><strong>Fecha:</strong> lunes 4 de enero de 2027, de 11:00 a 1:00<br><strong>Lugar:</strong> Tulumania<br><strong>Cartel:</strong> Dahaman, Groover, Helen Álvarez, Jato, Karen Echev, KYD y más<br><strong>Boletos:</strong> Desde 350 MXN<br><strong>Mesas:</strong> Consumo mínimo desde 4,000 MXN<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
+          "name": "Rítmic x Negrinm",
+          "slug": "ritmic-negrinm-tulumania-2027",
+          "tableInformation": "<p>El precio de la mesa es tu consumo mínimo del día, por mesa. El tipo de mesa define tu zona y el número de personas.</p>"
+        }
+      }
+    },
     {
       "base": {
         "afterEnd": "archive",
