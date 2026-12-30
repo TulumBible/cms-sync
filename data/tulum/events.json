@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-30T05:42:22.597Z",
+  "syncedAt": "2026-12-30T06:12:49.794Z",
   "citySlug": "tulum",
   "events": [
     {
@@ -20848,60 +20848,91 @@
     {
       "base": {
         "afterEnd": "archive",
-        "buyLink": "https://www.7realms.mx/join?utm_source=tulumbible&utm_medium=event&utm_campaign=realm7",
+        "buyLink": "https://www.7realms.mx/realms/water?utm_source=tulumbible&utm_medium=event&utm_campaign=water",
         "categoryIds": [],
-        "cta": "Sign up",
-        "displayPrice": null,
-        "endDate": "2027-01-13T22:00",
+        "cta": "Tickets",
+        "displayPrice": "USD $200",
+        "endDate": "2027-01-13T21:00",
         "eventType": "Festival",
         "faqIds": [],
         "flyerImage": {
-          "alt": "7 Realms Tulum 2027: Realm 7 of 7 on January 13, 2027. Venue and lineup revealed soon.",
-          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/2ce7bfdb-b8e2-4ece-5bff-46e0cbcdcb00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          "alt": "7 Realms Water flyer: sunset catamaran experience, 13 January, private chef and open bar, 4 PM to 9 PM.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/b6eca36c-aae4-4de0-81e6-0794d2e30d00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
         },
         "gaLink": null,
         "gaPrice": null,
         "hubImage": {
-          "alt": "7 Realms Tulum 2027: Realm 7 of 7 on January 13, 2027. Venue and lineup revealed soon.",
-          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/69559ca2-551b-4e2b-913d-6d9bf1a16b00/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
+          "alt": "7 Realms Water: sunset catamaran experience from Tulum, 13 January, 4 PM to 9 PM.",
+          "url": "https://imagedelivery.net/v9pc3p-sJzYyrkkSBFC-Zg/7011431d-a88e-48dc-5f83-e5d06d31d200/format=auto,quality=79,sharpen=1,width=2560,fit=scale-down,metadata=none"
         },
         "isFeatured": false,
         "isPublished": true,
         "lineup": [],
         "noPrice": false,
         "promotion": "7-realms",
-        "publishedAt": "2026-12-14T05:41:01.868Z",
-        "qrCode": "M0 0.5h7m3 0h1m1 0h2m2 0h1m1 0h2m2 0h1m3 0h1m1 0h1m1 0h7M0 1.5h1m5 0h1m1 0h1m1 0h1m3 0h4m2 0h1m1 0h1m2 0h1m1 0h2m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m5 0h1m2 0h1m2 0h1m1 0h3m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h3m1 0h4m1 0h1m4 0h5m1 0h1m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h1m3 0h1m2 0h1m2 0h2m2 0h1m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h2m1 0h2m1 0h3m3 0h3m1 0h5m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h3m2 0h3m2 0h4m3 0h3M0 8.5h5m1 0h4m1 0h1m1 0h3m1 0h1m4 0h1m2 0h2m2 0h1m1 0h1m1 0h1m1 0h1M1 9.5h2m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m2 0h3m1 0h1m2 0h1m1 0h2m1 0h1m1 0h3M1 10.5h1m3 0h6m2 0h1m1 0h1m4 0h3m3 0h2m2 0h2m1 0h2m1 0h1M0 11.5h2m2 0h1m2 0h1m1 0h2m1 0h1m1 0h1m3 0h1m2 0h2m3 0h4m1 0h3m1 0h1M0 12.5h1m2 0h2m1 0h1m1 0h1m3 0h1m1 0h4m4 0h1m2 0h4m1 0h1m1 0h3m1 0h1M0 13.5h1m3 0h1m3 0h2m3 0h2m1 0h6m1 0h1m2 0h1m1 0h1m2 0h1m2 0h2M2 14.5h2m1 0h12m4 0h2m1 0h2m1 0h3m4 0h3M2 15.5h1m1 0h1m5 0h2m2 0h1m1 0h1m4 0h1m1 0h1m3 0h2m2 0h3m2 0h1M0 16.5h1m2 0h5m1 0h3m1 0h4m3 0h1m1 0h1m1 0h7m1 0h3m1 0h1M0 17.5h6m6 0h1m1 0h1m2 0h1m1 0h2m2 0h2m3 0h1m2 0h1m2 0h2M1 18.5h1m1 0h2m1 0h1m1 0h2m3 0h1m1 0h3m2 0h2m3 0h1m1 0h3m1 0h1m2 0h3M2 19.5h1m2 0h1m3 0h2m1 0h1m2 0h2m2 0h4m3 0h1m1 0h3m5 0h1M1 20.5h4m1 0h2m4 0h3m1 0h2m1 0h2m1 0h1m1 0h3m1 0h3m1 0h1m1 0h3M0 21.5h2m8 0h1m7 0h1m1 0h4m5 0h1m1 0h1m3 0h1M0 22.5h2m1 0h2m1 0h1m3 0h3m1 0h2m1 0h2m2 0h2m1 0h1m1 0h2m3 0h1m2 0h3M0 23.5h1m2 0h2m3 0h1m2 0h1m2 0h1m1 0h1m3 0h3m3 0h1m1 0h1m1 0h2m4 0h1M0 24.5h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h2m2 0h1m2 0h1m1 0h1m1 0h2m4 0h1m1 0h1m1 0h3M0 25.5h1m1 0h2m3 0h2m3 0h1m3 0h1m1 0h3m2 0h1m1 0h2m1 0h1m2 0h1m3 0h1M0 26.5h1m4 0h4m6 0h2m1 0h1m2 0h2m3 0h4m2 0h1m1 0h3M0 27.5h1m1 0h3m3 0h2m2 0h1m1 0h1m1 0h1m2 0h5m2 0h2m1 0h1m6 0h1M0 28.5h1m2 0h1m2 0h2m1 0h1m2 0h4m1 0h1m1 0h1m3 0h4m1 0h5m1 0h1M8 29.5h1m4 0h1m2 0h5m1 0h2m2 0h3m3 0h1M0 30.5h7m1 0h1m2 0h2m1 0h3m3 0h3m5 0h1m1 0h1m1 0h1m1 0h3M0 31.5h1m5 0h1m3 0h2m3 0h1m4 0h5m1 0h1m1 0h1m3 0h2m2 0h1M0 32.5h1m1 0h3m1 0h1m1 0h1m2 0h4m2 0h1m4 0h1m1 0h11m1 0h1M0 33.5h1m1 0h3m1 0h1m1 0h2m2 0h2m2 0h1m2 0h3m1 0h1m2 0h1m1 0h5m1 0h1M0 34.5h1m1 0h3m1 0h1m1 0h3m3 0h3m1 0h1m2 0h2m2 0h1m2 0h1m2 0h1m1 0h4M0 35.5h1m5 0h1m1 0h2m1 0h1m2 0h2m2 0h6m3 0h2m2 0h3m2 0h1M0 36.5h7m1 0h3m2 0h1m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m4 0h1m2 0h3<!--vb:37-->",
+        "publishedAt": "2026-12-24T22:34:16.361Z",
+        "qrCode": "M0 0.5h7m2 0h3m2 0h1m2 0h2m2 0h2m2 0h1m4 0h7M0 1.5h1m5 0h1m4 0h2m3 0h1m4 0h1m4 0h1m1 0h1m1 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m2 0h3m2 0h2m3 0h5m3 0h1m2 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h1m2 0h2m3 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m3 0h5m7 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m2 0h2m2 0h2m2 0h1m2 0h3m1 0h1m1 0h1m1 0h1m1 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M9 7.5h1m2 0h1m1 0h1m3 0h1m1 0h1m1 0h3m1 0h3M0 8.5h2m3 0h3m1 0h2m1 0h6m4 0h1m2 0h4m3 0h2M0 9.5h2m1 0h1m1 0h1m2 0h1m1 0h1m2 0h3m3 0h1m2 0h2m3 0h1m1 0h1m1 0h2m2 0h1M2 10.5h2m2 0h3m1 0h7m3 0h3m2 0h1m1 0h2m1 0h2m1 0h2m1 0h1M0 11.5h4m4 0h4m4 0h1m1 0h1m1 0h1m3 0h1m2 0h3m1 0h2m2 0h1M0 12.5h1m1 0h1m2 0h2m2 0h2m3 0h1m1 0h2m5 0h1m2 0h1m1 0h4m1 0h1m1 0h2M1 13.5h1m1 0h1m4 0h2m2 0h6m1 0h1m3 0h1m1 0h3m3 0h1m1 0h3M1 14.5h2m3 0h2m1 0h2m3 0h4m2 0h3m2 0h5m4 0h3M0 15.5h3m4 0h2m1 0h1m1 0h1m3 0h1m10 0h2m2 0h1m2 0h1m1 0h1M2 16.5h6m4 0h4m1 0h1m1 0h1m3 0h1m1 0h6m1 0h3m1 0h1M4 17.5h2m8 0h3m2 0h2m2 0h2m1 0h3m2 0h1m1 0h3M0 18.5h1m1 0h3m1 0h5m1 0h1m2 0h1m1 0h3m3 0h1m1 0h1m1 0h1m4 0h1m3 0h1M3 19.5h3m4 0h2m2 0h2m2 0h1m1 0h1m5 0h1m1 0h3m2 0h1m2 0h1M0 20.5h2m1 0h1m1 0h4m1 0h2m1 0h3m1 0h1m2 0h1m1 0h1m1 0h3m2 0h2m1 0h1m1 0h3M0 21.5h1m1 0h1m2 0h1m2 0h2m2 0h1m1 0h2m2 0h2m3 0h1m3 0h1m1 0h1m1 0h5M0 22.5h1m1 0h3m1 0h5m4 0h2m1 0h1m1 0h3m3 0h2m3 0h1m2 0h3M0 23.5h1m1 0h2m1 0h1m2 0h2m2 0h1m1 0h3m5 0h3m3 0h1m1 0h2m1 0h1m2 0h1M0 24.5h1m1 0h1m2 0h3m1 0h4m7 0h1m2 0h2m3 0h4m4 0h1M0 25.5h4m5 0h1m4 0h1m1 0h1m1 0h3m1 0h2m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1M0 26.5h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h4m3 0h2m1 0h1m1 0h4m2 0h1m1 0h3M0 27.5h1m2 0h1m5 0h3m2 0h1m7 0h3m3 0h2m2 0h3m1 0h1M0 28.5h1m2 0h2m1 0h2m2 0h2m1 0h2m2 0h1m4 0h1m3 0h7m1 0h1M8 29.5h3m1 0h1m2 0h2m1 0h4m1 0h1m1 0h2m1 0h1m3 0h2M0 30.5h7m1 0h2m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h1m3 0h1M0 31.5h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m3 0h3m3 0h1m2 0h1M0 32.5h1m1 0h3m1 0h1m2 0h1m2 0h7m2 0h2m2 0h11M0 33.5h1m1 0h3m1 0h1m3 0h1m4 0h1m2 0h2m1 0h1m1 0h1m3 0h5m1 0h1m1 0h2M0 34.5h1m1 0h3m1 0h1m4 0h3m1 0h3m2 0h1m1 0h1m2 0h1m3 0h1m1 0h1m1 0h4M0 35.5h1m5 0h1m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h2m2 0h1m1 0h1m1 0h3m3 0h1M0 36.5h7m1 0h2m2 0h4m4 0h1m3 0h1m3 0h2m2 0h1m3 0h1<!--vb:37-->",
         "seriesSlug": null,
         "startDate": "2027-01-13",
         "status": "Live",
         "tableLayoutImage": null,
         "tbeId": "TBE_4QCS3D",
         "ticketPrice": null,
-        "ticketTiers": null,
-        "time": "12:00 - 22:00",
-        "url": "https://www.7realms.mx/realms/realm7",
-        "venueName": "Coming soon",
+        "ticketTiers": [
+          {
+            "currency": "USD",
+            "id": "water-0",
+            "isTable": false,
+            "name": "Early Bird",
+            "price": 200,
+            "sortOrder": 0,
+            "status": "on_sale",
+            "symbol": "$"
+          },
+          {
+            "currency": "USD",
+            "id": "water-1",
+            "isTable": false,
+            "name": "Tier 1",
+            "price": 225,
+            "sortOrder": 1,
+            "status": "upcoming",
+            "symbol": "$"
+          },
+          {
+            "currency": "USD",
+            "id": "water-2",
+            "isTable": false,
+            "name": "Final Tier",
+            "price": 250,
+            "sortOrder": 2,
+            "status": "upcoming",
+            "symbol": "$"
+          }
+        ],
+        "time": "16:00 - 21:00",
+        "url": "https://www.7realms.mx/realms/water",
+        "venueName": "Mexican Caribbean",
         "venueSlug": null,
         "vipLink": null,
         "vipPrice": null
       },
       "convexId": "j578bmthe22k38b2qwfrex50198g31ny",
-      "lastUpdated": "2026-12-24T22:33:57.045Z",
+      "lastUpdated": "2026-12-30T06:12:28.841Z",
       "locales": {
         "en": {
-          "body": "<h2>Realm 7: The Final Party, January 13</h2><p>Realm 7 is the closing party of 7 Realms. It runs on Wednesday, January 13, 2027, from 12:00 to 22:00, two days after Mirage with Rockin Moroccin on January 11. Where it happens and who plays are still secret.</p><h3>What We Know So Far</h3><p>Like every realm, it is a daytime party with its own setting, lineup and ticket. The festival moves between beach clubs, rooftops, jungle and open water, and reveals each location one at a time, so Realm 7 is the last one to be announced.</p><h3>Sign Up Before the Reveal</h3><p>Signing up is free and puts you on the list for first access, ahead of the public. Your Passport collects 25 points per ticket, and you can keep earning and spending points during the festival. 100 points buys a free realm ticket.</p><h3>Good to Know</h3><p>18+ with photo ID. Tickets are sold only on 7realms.mx or through Fourvenues. Use the button on this page to sign up and hear when Realm 7 is revealed.</p>",
-          "description": "Realm 7 closes 7 Realms in Tulum on Wednesday, January 13, two days after Mirage. Venue and lineup are still secret; sign up free to hear first.",
-          "hubBlurb": "<p><strong>Realm 7 closes 7 Realms on Wednesday, January 13.</strong> The last of the seven daytime parties, from 12:00 to 22:00, after Mirage on January 11. Venue and lineup are still secret.</p><p><strong>Date:</strong> Wednesday, January 13, 2027, 12:00 to 22:00<br><strong>Lineup:</strong> To be revealed<br><strong>Tickets:</strong> Not on sale yet; sign up free for first access<br><strong>Book:</strong> Through Tulum Bible</p>",
-          "name": "7 Realms Tulum 2027: Realm 7",
+          "body": "<h2>Water: A Sunset Catamaran Trip from Tulum</h2><p>Water is Realm 7 of 7 Realms, the daytime festival made by Tulum Bible, and it closes the first edition. It runs on Wednesday, January 13, 2027, from 4 PM to 9 PM, aboard a 40-foot Bali catamaran on the Caribbean. The trip is made with The Yacht Experiences.</p><h3>A Slower Closing Night</h3><p>After six parties, this one slows down. Expect cocktails on deck, food cooked on board by a private chef and the sunset from the water. It is a small group rather than a boat party, and you can come alone or without having joined the other realms.</p><h3>What Your Ticket Includes</h3><ul><li>Five hours on the catamaran with a dedicated crew</li><li>Open bar</li><li>Food by a private chef</li><li>Return transport from Tulum</li><li>Service and the dock fee</li></ul><h3>Prices</h3><p>Early Bird is on sale at USD $200 per person. Tier 1 is USD $225 and the final tier is USD $250. Places are limited.</p><h3>Before You Go</h3><p>Pickup in Tulum is between 2:45 and 3 PM, and the boat leaves at 4 PM. The meeting point is shared after you book. Bring swimwear, sunglasses and something light for the evening. 18+ with photo ID. One entry per ticket. All sales are final.</p>",
+          "description": "Water, the last of the 7 Realms, is a sunset catamaran trip from Tulum on January 13: private chef, open bar and transport, from 4 PM to 9 PM.",
+          "hubBlurb": "<p><strong>Water closes 7 Realms with a sunset catamaran trip on January 13.</strong> Realm 7 of 7 Realms: five hours on the Caribbean with a private chef and open bar.</p><p><strong>Date:</strong> Wednesday, January 13, 2027, 4 PM to 9 PM<br><strong>Tickets:</strong> From USD $200 (Early Bird)<br><strong>Included:</strong> Food, open bar, return transport from Tulum, service and dock fee<br><strong>Book:</strong> Through Tulum Bible</p>",
+          "name": "7 Realms: Water Sunset Catamaran",
           "slug": "7-realms-tulum-2027-realm-7",
           "tableInformation": ""
         },
         "es": {
-          "body": "<h2>Realm 7: la fiesta final, 13 de enero</h2><p>El Realm 7 es la fiesta de cierre de 7 Realms. Es el miércoles 13 de enero de 2027, de 12:00 a 22:00, dos días después de Mirage con Rockin Moroccin el 11 de enero. Dónde será y quién toca sigue en secreto.</p><h3>Lo que sabemos hasta ahora</h3><p>Como cada realm, es una fiesta de día con su propio lugar, lineup y boleto. El festival se mueve entre beach clubs, rooftops, la selva y el mar abierto, y revela cada lugar uno a la vez, así que el Realm 7 es el último en anunciarse.</p><h3>Regístrate antes de la revelación</h3><p>Registrarte es gratis y te pone en la lista para tener acceso antes que el público. Tu Passport suma 25 puntos por boleto, y puedes seguir ganando y usando puntos durante el festival. Con 100 puntos obtienes un boleto gratis para un realm.</p><h3>Lo que debes saber</h3><p>Mayores de 18 con identificación oficial. Los boletos se venden solo en 7realms.mx o en Fourvenues. Usa el botón de esta página para registrarte y enterarte cuando se revele el Realm 7.</p>",
-          "description": "El Realm 7 cierra 7 Realms en Tulum el miércoles 13 de enero, dos días después de Mirage. Lugar y lineup, en secreto; regístrate gratis para saber primero.",
-          "hubBlurb": "<p><strong>El Realm 7 cierra 7 Realms el miércoles 13 de enero.</strong> La última de las siete fiestas de día, de 12:00 a 22:00, después de Mirage el 11 de enero. El lugar y el lineup siguen en secreto.</p><p><strong>Fecha:</strong> miércoles 13 de enero de 2027, de 12:00 a 22:00<br><strong>Lineup:</strong> Por revelar<br><strong>Boletos:</strong> Aún no a la venta; regístrate gratis para tener acceso primero<br><strong>Reservas:</strong> A través de Tulum Bible</p>",
-          "name": "7 Realms Tulum 2027: Realm 7",
+          "body": "<h2>Water: paseo en catamarán al atardecer desde Tulum</h2><p>Water es el Realm 7 de 7 Realms, el festival de día hecho por Tulum Bible, y cierra la primera edición. Es el miércoles 13 de enero de 2027, de 4 PM a 9 PM, a bordo de un catamarán Bali de 40 pies en el Caribe. El paseo se hace con The Yacht Experiences.</p><h3>Un cierre más tranquilo</h3><p>Después de seis fiestas, esta baja el ritmo. Habrá cocteles en cubierta, comida preparada a bordo por un chef privado y el atardecer desde el mar. Es un grupo pequeño, no una fiesta en barco, y puedes ir solo o sin haber ido a los otros realms.</p><h3>Qué incluye tu boleto</h3><ul><li>Cinco horas en el catamarán con tripulación dedicada</li><li>Barra libre</li><li>Comida de un chef privado</li><li>Transporte redondo desde Tulum</li><li>Servicio y cuota de muelle</li></ul><h3>Precios</h3><p>El Early Bird está a la venta en 200 USD por persona. El Tier 1 cuesta 225 USD y el último tier 250 USD. Los lugares son limitados.</p><h3>Antes de ir</h3><p>Te recogemos en Tulum entre 2:45 y 3 PM, y el barco sale a las 4 PM. El punto de encuentro se comparte después de reservar. Trae traje de baño, lentes de sol y algo ligero para la noche. Mayores de 18 con identificación oficial. Una entrada por boleto. Todas las ventas son finales.</p>",
+          "description": "Water, el último de los 7 Realms, es un paseo en catamarán al atardecer desde Tulum el 13 de enero: chef privado, barra libre y transporte, de 4 a 9 PM.",
+          "hubBlurb": "<p><strong>Water cierra 7 Realms con un paseo en catamarán al atardecer el 13 de enero.</strong> El Realm 7 de 7 Realms: cinco horas en el Caribe con chef privado y barra libre.</p><p><strong>Fecha:</strong> miércoles 13 de enero de 2027, de 4 PM a 9 PM<br><strong>Boletos:</strong> Desde 200 USD (Early Bird)<br><strong>Incluye:</strong> Comida, barra libre, transporte redondo desde Tulum, servicio y cuota de muelle<br><strong>Reserva:</strong> Con Tulum Bible</p>",
+          "name": "7 Realms: Water Sunset Catamaran",
           "slug": "7-realms-tulum-2027-realm-7",
           "tableInformation": ""
         }
